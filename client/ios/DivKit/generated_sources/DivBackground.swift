@@ -6,13 +6,16 @@ import Serialization
 import TemplatesSupport
 
 public enum DivBackground {
-  case divGradientBackground(DivGradientBackground)
+  case divLinearGradient(DivLinearGradient)
+  case divRadialGradient(DivRadialGradient)
   case divImageBackground(DivImageBackground)
   case divSolidBackground(DivSolidBackground)
 
   public var value: Serializable {
     switch self {
-    case let .divGradientBackground(value):
+    case let .divLinearGradient(value):
+      return value
+    case let .divRadialGradient(value):
       return value
     case let .divImageBackground(value):
       return value
@@ -26,7 +29,9 @@ public enum DivBackground {
 extension DivBackground: Equatable {
   public static func ==(lhs: DivBackground, rhs: DivBackground) -> Bool {
     switch (lhs, rhs) {
-    case let (.divGradientBackground(l), .divGradientBackground(r)):
+    case let (.divLinearGradient(l), .divLinearGradient(r)):
+      return l == r
+    case let (.divRadialGradient(l), .divRadialGradient(r)):
       return l == r
     case let (.divImageBackground(l), .divImageBackground(r)):
       return l == r

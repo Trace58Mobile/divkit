@@ -6,13 +6,16 @@ import Serialization
 import TemplatesSupport
 
 public enum DivBackgroundTemplate: TemplateValue {
-  case divGradientBackgroundTemplate(DivGradientBackgroundTemplate)
+  case divLinearGradientTemplate(DivLinearGradientTemplate)
+  case divRadialGradientTemplate(DivRadialGradientTemplate)
   case divImageBackgroundTemplate(DivImageBackgroundTemplate)
   case divSolidBackgroundTemplate(DivSolidBackgroundTemplate)
 
   public var value: Any {
     switch self {
-    case let .divGradientBackgroundTemplate(value):
+    case let .divLinearGradientTemplate(value):
+      return value
+    case let .divRadialGradientTemplate(value):
       return value
     case let .divImageBackgroundTemplate(value):
       return value
@@ -23,8 +26,10 @@ public enum DivBackgroundTemplate: TemplateValue {
 
   public func resolveParent(templates: Templates) throws -> DivBackgroundTemplate {
     switch self {
-    case let .divGradientBackgroundTemplate(value):
-      return .divGradientBackgroundTemplate(try value.resolveParent(templates: templates))
+    case let .divLinearGradientTemplate(value):
+      return .divLinearGradientTemplate(try value.resolveParent(templates: templates))
+    case let .divRadialGradientTemplate(value):
+      return .divRadialGradientTemplate(try value.resolveParent(templates: templates))
     case let .divImageBackgroundTemplate(value):
       return .divImageBackgroundTemplate(try value.resolveParent(templates: templates))
     case let .divSolidBackgroundTemplate(value):
@@ -42,11 +47,19 @@ public enum DivBackgroundTemplate: TemplateValue {
     }
 
     switch parent {
-    case let .divGradientBackgroundTemplate(value):
+    case let .divLinearGradientTemplate(value):
       let result = value.resolveValue(context: context, useOnlyLinks: useOnlyLinks)
       switch result {
-      case let .success(value): return .success(.divGradientBackground(value))
-      case let .partialSuccess(value, warnings): return .partialSuccess(.divGradientBackground(value), warnings: warnings)
+      case let .success(value): return .success(.divLinearGradient(value))
+      case let .partialSuccess(value, warnings): return .partialSuccess(.divLinearGradient(value), warnings: warnings)
+      case let .failure(errors): return .failure(errors)
+      case .noValue: return .noValue
+      }
+    case let .divRadialGradientTemplate(value):
+      let result = value.resolveValue(context: context, useOnlyLinks: useOnlyLinks)
+      switch result {
+      case let .success(value): return .success(.divRadialGradient(value))
+      case let .partialSuccess(value, warnings): return .partialSuccess(.divRadialGradient(value), warnings: warnings)
       case let .failure(errors): return .failure(errors)
       case .noValue: return .noValue
       }
@@ -75,11 +88,19 @@ public enum DivBackgroundTemplate: TemplateValue {
     }
 
     switch type {
-    case DivGradientBackground.type:
-      let result = DivGradientBackgroundTemplate.resolveValue(context: context, useOnlyLinks: useOnlyLinks)
+    case DivLinearGradient.type:
+      let result = DivLinearGradientTemplate.resolveValue(context: context, useOnlyLinks: useOnlyLinks)
       switch result {
-      case let .success(value): return .success(.divGradientBackground(value))
-      case let .partialSuccess(value, warnings): return .partialSuccess(.divGradientBackground(value), warnings: warnings)
+      case let .success(value): return .success(.divLinearGradient(value))
+      case let .partialSuccess(value, warnings): return .partialSuccess(.divLinearGradient(value), warnings: warnings)
+      case let .failure(errors): return .failure(errors)
+      case .noValue: return .noValue
+      }
+    case DivRadialGradient.type:
+      let result = DivRadialGradientTemplate.resolveValue(context: context, useOnlyLinks: useOnlyLinks)
+      switch result {
+      case let .success(value): return .success(.divRadialGradient(value))
+      case let .partialSuccess(value, warnings): return .partialSuccess(.divRadialGradient(value), warnings: warnings)
       case let .failure(errors): return .failure(errors)
       case .noValue: return .noValue
       }
@@ -110,8 +131,10 @@ extension DivBackgroundTemplate: TemplateDeserializable {
     let receivedType = try dictionary.getField("type") as String
     let blockType = templateToType[receivedType] ?? receivedType
     switch blockType {
-    case DivGradientBackgroundTemplate.type:
-      self = .divGradientBackgroundTemplate(try DivGradientBackgroundTemplate(dictionary: dictionary, templateToType: templateToType))
+    case DivLinearGradientTemplate.type:
+      self = .divLinearGradientTemplate(try DivLinearGradientTemplate(dictionary: dictionary, templateToType: templateToType))
+    case DivRadialGradientTemplate.type:
+      self = .divRadialGradientTemplate(try DivRadialGradientTemplate(dictionary: dictionary, templateToType: templateToType))
     case DivImageBackgroundTemplate.type:
       self = .divImageBackgroundTemplate(try DivImageBackgroundTemplate(dictionary: dictionary, templateToType: templateToType))
     case DivSolidBackgroundTemplate.type:
