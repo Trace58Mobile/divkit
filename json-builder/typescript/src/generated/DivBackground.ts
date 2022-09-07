@@ -5,12 +5,14 @@ import { TemplateBlock, Type } from '../template';
 import { DivExpression } from '../expression';
 
 import {
-    DivGradientBackground,
     DivImageBackground,
+    DivLinearGradient,
+    DivRadialGradient,
     DivSolidBackground,
 } from './';
 
 export type DivBackground =
-    | DivGradientBackground
+    | DivLinearGradient
+    | DivRadialGradient
     | DivImageBackground
     | DivSolidBackground;
