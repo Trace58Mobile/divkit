@@ -5,7 +5,7 @@
   "items": [
     {
       "type": "text",
-      "text": "Item with match_parent height",
+      "text": "It is a dark time for the Rebellion",
       "width": {
         "type": "wrap_content"
       },
