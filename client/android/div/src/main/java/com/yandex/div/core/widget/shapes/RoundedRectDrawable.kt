@@ -25,15 +25,14 @@ class RoundedRectDrawable(private val params: Params) : Drawable() {
         style = Paint.Style.FILL
         color = params.color
     }
-    private val strokePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        style = Paint.Style.STROKE
-        if (params.strokeColor != null) {
+    private val strokePaint = if (params.strokeColor != null && params.strokeWidth != null)
+        Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            style = Paint.Style.STROKE
             color = params.strokeColor
-        }
-        if (params.strokeWidth != null) {
             strokeWidth = params.strokeWidth
         }
-    }
+    else
+        null
 
     private val rect = RectF(0f, 0f, params.width, params.height)
     init {
@@ -52,7 +51,7 @@ class RoundedRectDrawable(private val params: Params) : Drawable() {
         mainPaint.color = params.color
         rect.set(bounds)
         canvas.drawRoundRect(rect, params.radius, params.radius, mainPaint)
-        if (params.strokeWidth != null && params.strokeColor != null) {
+        if (strokePaint != null) {
             canvas.drawRoundRect(rect, params.radius, params.radius, strokePaint)
         }
     }
