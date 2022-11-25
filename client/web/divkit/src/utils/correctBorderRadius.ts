@@ -1,4 +1,4 @@
-import { CornersRadius } from '../types/border';
+import type { CornersRadius } from '../types/border';
 import { borderRadius } from './borderRadius';
 import { isNonNegativeNumber } from './isNonNegativeNumber';
 
