@@ -23,4 +23,5 @@ import kotlin.collections.Map
 @Generated
 sealed interface ImageScale
 
+@Generated
 fun ImageScale.asList() = listOf(this)
