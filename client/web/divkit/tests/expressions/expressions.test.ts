@@ -16,6 +16,12 @@ function convertVals(val: EvalResult) {
             type: 'boolean',
             value: val.value ? 1 : 0
         };
+    } else if (val.type === 'integer') {
+        return {
+            type: 'integer',
+            // values in json is out of range already
+            value: Number(val.value)
+        };
     } else if (val.type === 'datetime' && val.value instanceof Date) {
         return {
             type: 'datetime',
@@ -49,11 +55,14 @@ function runCase(item: any) {
         }
         return;
     }
-    const result = evalExpression(vars, ast);
-    if (item.expected.value !== '' || result.type !== 'error') {
-        expect(convertVals(result)).toEqual(convertVals(item.expected));
+    const res = evalExpression(vars, ast);
+    if (item.expected.value !== '' || res.result.type !== 'error') {
+        expect(convertVals(res.result)).toEqual(convertVals(item.expected));
     } else {
-        expect(result.type).toEqual(item.expected.type);
+        expect(res.result.type).toEqual(item.expected.type);
+    }
+    if (res.warnings.length || item.expected_warnings) {
+        expect(res.warnings.map(it => it.message)).toEqual(item.expected_warnings);
     }
 }
 
