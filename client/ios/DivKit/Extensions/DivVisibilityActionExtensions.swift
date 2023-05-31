@@ -16,11 +16,11 @@ extension DivVisibilityAction {
     let logLimitValue = resolveLogLimit(expressionResolver)
     return VisibilityAction(
       uiAction: uiAction,
-      requiredVisibilityDuration: TimeInterval(
+      requiredDuration: TimeInterval(
         resolveVisibilityDuration(expressionResolver)
       ) / 1000,
       targetPercentage: resolveVisibilityPercentage(expressionResolver),
-      limiter: VisibilityAction.Limiter(
+      limiter: ActionLimiter(
         canSend: {
           logLimitValue == 0
             || context.visibilityCounter.visibilityCount(for: uiAction.path) < logLimitValue
@@ -28,7 +28,8 @@ extension DivVisibilityAction {
         markSent: {
           context.visibilityCounter.incrementCount(for: uiAction.path)
         }
-      )
+      ),
+      actionType: .appear
     )
   }
 
