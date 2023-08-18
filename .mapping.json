@@ -9668,6 +9668,8 @@
   "client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_bottomRight_68x37@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_bottomRight_68x37@3x.png",
   "client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_bottom_67x39@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_bottom_67x39@2x.png",
   "client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_bottom_67x39@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_bottom_67x39@3x.png",
+  "client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_center_67x43@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_center_67x43@2x.png",
+  "client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_center_67x43@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_center_67x43@3x.png",
   "client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_left_74x32@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_left_74x32@2x.png",
   "client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_left_74x32@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_left_74x32@3x.png",
   "client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_right_74x32@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/TooltipFactorySnapshotTests/Orientations_right_74x32@2x.png",
