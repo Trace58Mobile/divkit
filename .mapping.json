@@ -8377,6 +8377,8 @@
   "client/android/video-custom/src/main/java/com/yandex/div/video/custom/VideoUriHandler.kt":"divkit/public/client/android/video-custom/src/main/java/com/yandex/div/video/custom/VideoUriHandler.kt",
   "client/android/video-custom/src/main/java/com/yandex/div/video/custom/VideoView.kt":"divkit/public/client/android/video-custom/src/main/java/com/yandex/div/video/custom/VideoView.kt",
   "client/android/video-custom/src/main/java/com/yandex/div/video/custom/VideoViewModel.kt":"divkit/public/client/android/video-custom/src/main/java/com/yandex/div/video/custom/VideoViewModel.kt",
+  "client/ios/.swiftformat":"divkit/public/client/ios/.swiftformat",
+  "client/ios/.swiftlint.yml":"divkit/public/client/ios/.swiftlint.yml",
   "client/ios/Configurations/Debug.xcconfig":"divkit/public/client/ios/Configurations/Debug.xcconfig",
   "client/ios/Configurations/Default.xcconfig":"divkit/public/client/ios/Configurations/Default.xcconfig",
   "client/ios/Configurations/Release.xcconfig":"divkit/public/client/ios/Configurations/Release.xcconfig",
