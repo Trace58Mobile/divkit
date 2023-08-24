@@ -8890,6 +8890,8 @@
   "client/ios/DivKit/Variables/DivVariableUpdater.swift":"divkit/public/client/ios/DivKit/Variables/DivVariableUpdater.swift",
   "client/ios/DivKit/Variables/DivVariablesStorage.swift":"divkit/public/client/ios/DivKit/Variables/DivVariablesStorage.swift",
   "client/ios/DivKit/Views/DivView.swift":"divkit/public/client/ios/DivKit/Views/DivView.swift",
+  "client/ios/DivKit/generated_sources/ArrayVariable.swift":"divkit/public/client/ios/DivKit/generated_sources/ArrayVariable.swift",
+  "client/ios/DivKit/generated_sources/ArrayVariableTemplate.swift":"divkit/public/client/ios/DivKit/generated_sources/ArrayVariableTemplate.swift",
   "client/ios/DivKit/generated_sources/BooleanVariable.swift":"divkit/public/client/ios/DivKit/generated_sources/BooleanVariable.swift",
   "client/ios/DivKit/generated_sources/BooleanVariableTemplate.swift":"divkit/public/client/ios/DivKit/generated_sources/BooleanVariableTemplate.swift",
   "client/ios/DivKit/generated_sources/ColorVariable.swift":"divkit/public/client/ios/DivKit/generated_sources/ColorVariable.swift",
