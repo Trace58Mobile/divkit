@@ -8799,6 +8799,8 @@
   "client/ios/DivKit/Expressions/ExpressionError.swift":"divkit/public/client/ios/DivKit/Expressions/ExpressionError.swift",
   "client/ios/DivKit/Expressions/ExpressionLink.swift":"divkit/public/client/ios/DivKit/Expressions/ExpressionLink.swift",
   "client/ios/DivKit/Expressions/ExpressionResolver.swift":"divkit/public/client/ios/DivKit/Expressions/ExpressionResolver.swift",
+  "client/ios/DivKit/Expressions/Functions/AnyHashableExtensions.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/AnyHashableExtensions.swift",
+  "client/ios/DivKit/Expressions/Functions/ArrayFunctions.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/ArrayFunctions.swift",
   "client/ios/DivKit/Expressions/Functions/CastFunctions.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/CastFunctions.swift",
   "client/ios/DivKit/Expressions/Functions/ColorFunctions.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/ColorFunctions.swift",
   "client/ios/DivKit/Expressions/Functions/DatetimeFunctions.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/DatetimeFunctions.swift",
