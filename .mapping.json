@@ -14924,8 +14924,6 @@
   "test_data/regression_test_data/grid-with-weights.json":"divkit/public/test_data/regression_test_data/grid-with-weights.json",
   "test_data/regression_test_data/grid_layout.json":"divkit/public/test_data/regression_test_data/grid_layout.json",
   "test_data/regression_test_data/image_shimmer_preview.json":"divkit/public/test_data/regression_test_data/image_shimmer_preview.json",
-  "test_data/regression_test_data/images/large.json":"divkit/public/test_data/regression_test_data/images/large.json",
-  "test_data/regression_test_data/images/large_with_blur.json":"divkit/public/test_data/regression_test_data/images/large_with_blur.json",
   "test_data/regression_test_data/index.json":"divkit/public/test_data/regression_test_data/index.json",
   "test_data/regression_test_data/indicator_shapes.json":"divkit/public/test_data/regression_test_data/indicator_shapes.json",
   "test_data/regression_test_data/input.json":"divkit/public/test_data/regression_test_data/input.json",
