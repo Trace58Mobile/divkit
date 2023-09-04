@@ -431,6 +431,8 @@
   "api_generator/tests/test_api_generator.py":"divkit/public/api_generator/tests/test_api_generator.py",
   "api_generator/tests/utils.py":"divkit/public/api_generator/tests/utils.py",
   "client/android/.gitignore":"divkit/public/client/android/.gitignore",
+  "client/android/CODESTYLE.md":"divkit/public/client/android/CODESTYLE.md",
+  "client/android/CODESTYLE.resources.md":"divkit/public/client/android/CODESTYLE.resources.md",
   "client/android/README.md":"divkit/public/client/android/README.md",
   "client/android/api-generator-test/build.gradle.kts":"divkit/public/client/android/api-generator-test/build.gradle.kts",
   "client/android/api-generator-test/jacoco.excludes":"divkit/public/client/android/api-generator-test/jacoco.excludes",
