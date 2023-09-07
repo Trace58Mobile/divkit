@@ -896,6 +896,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/DivVisibilityChangeListener.java":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/DivVisibilityChangeListener.java",
   "client/android/div/src/main/java/com/yandex/div/core/ScrollDirection.java":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/ScrollDirection.java",
   "client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedArrayMutationHandler.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedArrayMutationHandler.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedFocusElementHandler.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedFocusElementHandler.kt",
   "client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedHandler.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedHandler.kt",
   "client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedHandlerCombiner.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedHandlerCombiner.kt",
   "client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedHandlerProxy.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/actions/DivActionTypedHandlerProxy.kt",
