@@ -14399,6 +14399,7 @@
   "schema/div-edge-insets.json":"divkit/public/schema/div-edge-insets.json",
   "schema/div-extension.json":"divkit/public/schema/div-extension.json",
   "schema/div-fade-transition.json":"divkit/public/schema/div-fade-transition.json",
+  "schema/div-filter-rtl-mirror.json":"divkit/public/schema/div-filter-rtl-mirror.json",
   "schema/div-filter.json":"divkit/public/schema/div-filter.json",
   "schema/div-fixed-count.json":"divkit/public/schema/div-fixed-count.json",
   "schema/div-fixed-length-input-mask.json":"divkit/public/schema/div-fixed-length-input-mask.json",
