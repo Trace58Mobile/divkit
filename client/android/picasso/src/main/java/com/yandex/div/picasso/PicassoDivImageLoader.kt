@@ -1,4 +1,4 @@
-package tech.divkit.sample
+package com.yandex.div.picasso
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -20,16 +20,23 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import okhttp3.Cache
 import okhttp3.OkHttpClient
 import okhttp3.Request
 
-class DemoDivImageLoader(
+
+class PicassoDivImageLoader(
     context: Context
 ) : DivImageLoader {
 
     private val appContext = context.applicationContext
     private val mainHandler = Handler(Looper.getMainLooper())
     private val picasso by lazy { createPicasso() }
+    private val targets = TargetList()
+    private val okHttp3 = OkHttpClient.Builder().cache(Cache(context.cacheDir, DISK_CACHE_SIZE)).build()
+
+    val isIdle: Boolean
+        get() = targets.size == 0
 
     private fun createPicasso(): Picasso {
         return Picasso.Builder(appContext)
@@ -40,22 +47,30 @@ class DemoDivImageLoader(
     override fun loadImage(imageUrl: String, callback: DivImageDownloadCallback): LoadReference {
         val imageUri = Uri.parse(imageUrl)
         val target = DownloadCallbackAdapter(imageUri, callback)
+        targets.addTarget(target)
 
         // Picasso requires starting download on the main thread
         mainHandler.post { picasso.load(imageUri).into(target) }
 
-        return LoadReference { picasso.cancelRequest(target) }
+        return LoadReference {
+            picasso.cancelRequest(target)
+            targets.removeTarget(target)
+        }
     }
 
     override fun loadImage(imageUrl: String, imageView: ImageView): LoadReference {
         val target = ImageViewAdapter(imageView)
+        targets.addTarget(target)
         picasso.load(Uri.parse(imageUrl)).into(target)
-        return LoadReference { picasso.cancelRequest(target) }
+        return LoadReference {
+            picasso.cancelRequest(target)
+            targets.removeTarget(target)
+        }
     }
 
     override fun loadImageBytes(imageUrl: String, callback: DivImageDownloadCallback): LoadReference {
         val request = Request.Builder().url(imageUrl).build()
-        val call = OkHttpClient.Builder().build().newCall(request)
+        val call = okHttp3.newCall(request)
         CoroutineScope(Dispatchers.Main).launch {
             withContext(Dispatchers.IO) {
                 val response = call.execute()
@@ -74,6 +89,11 @@ class DemoDivImageLoader(
         }
     }
 
+    fun resetIdle() {
+        //TODO(DIVKIT-290): Find out why picasso loses callbacks.
+        targets.clean()
+    }
+
     private companion object {
         const val DISK_CACHE_SIZE = 16_777_216L
     }
@@ -85,10 +105,12 @@ class DemoDivImageLoader(
 
         override fun onBitmapLoaded(bitmap: Bitmap, from: Picasso.LoadedFrom) {
             callback.onSuccess(CachedBitmap(bitmap, imageUri, from.toBitmapSource()))
+            targets.removeTarget(this)
         }
 
         override fun onBitmapFailed(e: Exception, errorDrawable: Drawable?) {
             callback.onError()
+            targets.removeTarget(this)
         }
 
         override fun onPrepareLoad(placeHolderDrawable: Drawable?) = Unit
@@ -100,13 +122,32 @@ class DemoDivImageLoader(
 
         override fun onBitmapLoaded(bitmap: Bitmap, from: Picasso.LoadedFrom) {
             imageView.setImageBitmap(bitmap)
+            targets.removeTarget(this)
         }
 
-        override fun onBitmapFailed(e: Exception, errorDrawable: Drawable?) = Unit
+        override fun onBitmapFailed(e: Exception, errorDrawable: Drawable?) {
+            targets.removeTarget(this)
+        }
 
         override fun onPrepareLoad(placeHolderDrawable: Drawable?) = Unit
     }
 
+    inner class TargetList {
+        private val activeTargets = ArrayList<Target>()
+        val size get() = activeTargets.size
+
+        fun addTarget(target: Target) {
+            activeTargets.add(target)
+        }
+
+        fun removeTarget(target: Target) {
+            activeTargets.remove(target)
+        }
+
+        fun clean() {
+            activeTargets.clear()
+        }
+    }
 }
 
 private fun Picasso.LoadedFrom.toBitmapSource(): BitmapSource {
