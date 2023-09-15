@@ -985,7 +985,6 @@
   "client/android/div/src/main/java/com/yandex/div/core/tooltip/DivTooltipAnimation.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/tooltip/DivTooltipAnimation.kt",
   "client/android/div/src/main/java/com/yandex/div/core/tooltip/DivTooltipController.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/tooltip/DivTooltipController.kt",
   "client/android/div/src/main/java/com/yandex/div/core/tooltip/DivTooltipWindow.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/tooltip/DivTooltipWindow.kt",
-  "client/android/div/src/main/java/com/yandex/div/core/util/ContainerLayoutUtils.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/ContainerLayoutUtils.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/DivTreeWalk.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/DivTreeWalk.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/DivUtil.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/DivUtil.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/Releasables.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/Releasables.kt",
