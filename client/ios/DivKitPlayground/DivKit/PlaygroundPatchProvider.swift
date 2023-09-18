@@ -4,7 +4,7 @@ import CommonCorePublic
 import DivKit
 import NetworkingPublic
 
-struct DemoPatchProvider: DivPatchProvider {
+struct PlaygroundPatchProvider: DivPatchProvider {
   private let downloader: DivPatchDownloader
 
   init() {
