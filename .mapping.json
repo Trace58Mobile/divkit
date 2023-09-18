@@ -14907,6 +14907,7 @@
   "test_data/regression_test_data/slider_presets.json":"divkit/public/test_data/regression_test_data/slider_presets.json",
   "test_data/regression_test_data/slider_shapes.json":"divkit/public/test_data/regression_test_data/slider_shapes.json",
   "test_data/regression_test_data/state/default_state_id.json":"divkit/public/test_data/regression_test_data/state/default_state_id.json",
+  "test_data/regression_test_data/state/state_variable.json":"divkit/public/test_data/regression_test_data/state/state_variable.json",
   "test_data/regression_test_data/states_default_state.json":"divkit/public/test_data/regression_test_data/states_default_state.json",
   "test_data/regression_test_data/stored_value.json":"divkit/public/test_data/regression_test_data/stored_value.json",
   "test_data/regression_test_data/tabs-item-actions.json":"divkit/public/test_data/regression_test_data/tabs-item-actions.json",
