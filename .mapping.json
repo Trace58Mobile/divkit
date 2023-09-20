@@ -1084,6 +1084,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivAnimator.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivAnimator.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivBorderDrawer.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivBorderDrawer.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivBorderSupports.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivBorderSupports.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivBorderSupportsMixin.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivBorderSupportsMixin.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivFrameLayout.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivFrameLayout.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivGifImageView.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivGifImageView.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivGridLayout.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivGridLayout.kt",
