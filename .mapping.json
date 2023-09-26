@@ -1324,7 +1324,6 @@
   "client/android/div/src/test/resources/robolectric.properties":"divkit/public/client/android/div/src/test/resources/robolectric.properties",
   "client/android/divkit-demo-app/YAOWNERS":"divkit/public/client/android/divkit-demo-app/YAOWNERS",
   "client/android/divkit-demo-app/build.gradle":"divkit/public/client/android/divkit-demo-app/build.gradle",
-  "client/android/divkit-demo-app/gradle.properties":"divkit/public/client/android/divkit-demo-app/gradle.properties",
   "client/android/divkit-demo-app/jacoco.excludes":"divkit/public/client/android/divkit-demo-app/jacoco.excludes",
   "client/android/divkit-demo-app/proguard-rules.pro":"divkit/public/client/android/divkit-demo-app/proguard-rules.pro",
   "client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/DivHistogramsTest.kt":"divkit/public/client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/DivHistogramsTest.kt",
