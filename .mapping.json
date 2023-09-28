@@ -8719,6 +8719,7 @@
   "client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/UnitTests.xcscheme":"divkit/public/client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/UnitTests.xcscheme",
   "client/ios/DivKit/Actions/ArrayInsertValueActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/ArrayInsertValueActionHandler.swift",
   "client/ios/DivKit/Actions/ArrayRemoveValueActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/ArrayRemoveValueActionHandler.swift",
+  "client/ios/DivKit/Actions/CopyToClipboardActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/CopyToClipboardActionHandler.swift",
   "client/ios/DivKit/Actions/DivActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/DivActionHandler.swift",
   "client/ios/DivKit/Actions/DivActionHandlingContext.swift":"divkit/public/client/ios/DivKit/Actions/DivActionHandlingContext.swift",
   "client/ios/DivKit/Actions/DivActionIntent.swift":"divkit/public/client/ios/DivKit/Actions/DivActionIntent.swift",
