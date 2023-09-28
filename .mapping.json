@@ -438,7 +438,6 @@
   "client/android/api-generator-test/jacoco.excludes":"divkit/public/client/android/api-generator-test/jacoco.excludes",
   "client/android/api-generator-test/lint.xml":"divkit/public/client/android/api-generator-test/lint.xml",
   "client/android/api-generator-test/proguard-rules.pro":"divkit/public/client/android/api-generator-test/proguard-rules.pro",
-  "client/android/api-generator-test/src/main/AndroidManifest.xml":"divkit/public/client/android/api-generator-test/src/main/AndroidManifest.xml",
   "client/android/api-generator-test/src/test/java/com/yandex/generator/ArrayOfNestedItemsTest.kt":"divkit/public/client/android/api-generator-test/src/test/java/com/yandex/generator/ArrayOfNestedItemsTest.kt",
   "client/android/api-generator-test/src/test/java/com/yandex/generator/ArrayTest.kt":"divkit/public/client/android/api-generator-test/src/test/java/com/yandex/generator/ArrayTest.kt",
   "client/android/api-generator-test/src/test/java/com/yandex/generator/ArrayWithTransformTest.kt":"divkit/public/client/android/api-generator-test/src/test/java/com/yandex/generator/ArrayWithTransformTest.kt",
