@@ -14632,6 +14632,7 @@
   "schema/div-typed-value.json":"divkit/public/schema/div-typed-value.json",
   "schema/div-variable-name.json":"divkit/public/schema/div-variable-name.json",
   "schema/div-variable.json":"divkit/public/schema/div-variable.json",
+  "schema/div-video-scale.json":"divkit/public/schema/div-video-scale.json",
   "schema/div-video-source.json":"divkit/public/schema/div-video-source.json",
   "schema/div-video.json":"divkit/public/schema/div-video.json",
   "schema/div-visibility-action.json":"divkit/public/schema/div-visibility-action.json",
