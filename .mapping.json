@@ -1140,7 +1140,6 @@
   "client/android/div/src/main/java/com/yandex/div/internal/util/Views.java":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/util/Views.java",
   "client/android/div/src/main/java/com/yandex/div/internal/viewpool/AdvanceViewPool.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/viewpool/AdvanceViewPool.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/viewpool/BatchBlockingQueue.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/viewpool/BatchBlockingQueue.kt",
-  "client/android/div/src/main/java/com/yandex/div/internal/viewpool/FrameProfiler.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/viewpool/FrameProfiler.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/viewpool/ProfilingSession.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/viewpool/ProfilingSession.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/viewpool/PseudoViewPool.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/viewpool/PseudoViewPool.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/viewpool/ViewCreator.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/viewpool/ViewCreator.kt",
