@@ -8740,6 +8740,7 @@
   "client/ios/DivKit/DivExtensionHandler.swift":"divkit/public/client/ios/DivKit/DivExtensionHandler.swift",
   "client/ios/DivKit/DivFlagsInfo.swift":"divkit/public/client/ios/DivKit/DivFlagsInfo.swift",
   "client/ios/DivKit/DivFontProvider.swift":"divkit/public/client/ios/DivKit/DivFontProvider.swift",
+  "client/ios/DivKit/DivImageHolderFactory.swift":"divkit/public/client/ios/DivKit/DivImageHolderFactory.swift",
   "client/ios/DivKit/DivKitComponents.swift":"divkit/public/client/ios/DivKit/DivKitComponents.swift",
   "client/ios/DivKit/DivKitInfo.swift":"divkit/public/client/ios/DivKit/DivKitInfo.swift",
   "client/ios/DivKit/DivKitLogger.swift":"divkit/public/client/ios/DivKit/DivKitLogger.swift",
