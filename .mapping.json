@@ -15051,6 +15051,7 @@
   "test_data/regression_test_data/variables/div_variable_trigger_modes.json":"divkit/public/test_data/regression_test_data/variables/div_variable_trigger_modes.json",
   "test_data/regression_test_data/variables/div_variable_triggers.json":"divkit/public/test_data/regression_test_data/variables/div_variable_triggers.json",
   "test_data/regression_test_data/video/fullscreen_video_in_recycler.json":"divkit/public/test_data/regression_test_data/video/fullscreen_video_in_recycler.json",
+  "test_data/regression_test_data/video/video_aspect.json":"divkit/public/test_data/regression_test_data/video/video_aspect.json",
   "test_data/regression_test_data/video/video_callbacks.json":"divkit/public/test_data/regression_test_data/video/video_callbacks.json",
   "test_data/regression_test_data/video/video_controls.json":"divkit/public/test_data/regression_test_data/video/video_controls.json",
   "test_data/regression_test_data/video/video_in_gallery.json":"divkit/public/test_data/regression_test_data/video/video_in_gallery.json",
