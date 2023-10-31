@@ -1123,6 +1123,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/widget/Views.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/Views.kt",
   "client/android/div/src/main/java/com/yandex/div/core/widget/wraplayout/WrapContainerLayout.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/wraplayout/WrapContainerLayout.kt",
   "client/android/div/src/main/java/com/yandex/div/core/widget/wraplayout/WrapDirection.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/wraplayout/WrapDirection.kt",
+  "client/android/div/src/main/java/com/yandex/div/internal/core/DivCollectionExtensions.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/core/DivCollectionExtensions.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/core/DivVisitor.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/core/DivVisitor.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/core/ExpressionSubscriber.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/core/ExpressionSubscriber.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/drawable/CircleDrawable.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/drawable/CircleDrawable.kt",
