@@ -578,6 +578,7 @@
   "client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/internal/Tokenizer.kt":"divkit/public/client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/internal/Tokenizer.kt",
   "client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/types/Color.kt":"divkit/public/client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/types/Color.kt",
   "client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/types/DateTime.kt":"divkit/public/client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/types/DateTime.kt",
+  "client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/types/Url.kt":"divkit/public/client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/types/Url.kt",
   "client/android/div-evaluable/src/test/java/com/yandex/div/evaluable/EvaluableTest.kt":"divkit/public/client/android/div-evaluable/src/test/java/com/yandex/div/evaluable/EvaluableTest.kt",
   "client/android/div-evaluable/src/test/java/com/yandex/div/evaluable/FunctionTest.kt":"divkit/public/client/android/div-evaluable/src/test/java/com/yandex/div/evaluable/FunctionTest.kt",
   "client/android/div-evaluable/src/test/java/com/yandex/div/evaluable/TokenizerTest.kt":"divkit/public/client/android/div-evaluable/src/test/java/com/yandex/div/evaluable/TokenizerTest.kt",
