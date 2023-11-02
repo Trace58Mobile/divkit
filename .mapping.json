@@ -11988,6 +11988,7 @@
   "client/web/divkit/package.json":"divkit/public/client/web/divkit/package.json",
   "client/web/divkit/server/package.json":"divkit/public/client/web/divkit/server/package.json",
   "client/web/divkit/src/actions/array.ts":"divkit/public/client/web/divkit/src/actions/array.ts",
+  "client/web/divkit/src/actions/copyToClipboard.ts":"divkit/public/client/web/divkit/src/actions/copyToClipboard.ts",
   "client/web/divkit/src/client-devtool.ts":"divkit/public/client/web/divkit/src/client-devtool.ts",
   "client/web/divkit/src/client.ts":"divkit/public/client/web/divkit/src/client.ts",
   "client/web/divkit/src/components.js":"divkit/public/client/web/divkit/src/components.js",
