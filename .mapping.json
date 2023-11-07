@@ -8756,7 +8756,6 @@
   "client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/DivKitTests.xcscheme":"divkit/public/client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/DivKitTests.xcscheme",
   "client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/LayoutKitSnapshotTests.xcscheme":"divkit/public/client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/LayoutKitSnapshotTests.xcscheme",
   "client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/LayoutKitTests.xcscheme":"divkit/public/client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/LayoutKitTests.xcscheme",
-  "client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/LayoutKit_iOSTests.xcscheme":"divkit/public/client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/LayoutKit_iOSTests.xcscheme",
   "client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/SnapshotTests.xcscheme":"divkit/public/client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/SnapshotTests.xcscheme",
   "client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/SnapshotTestsHostApp.xcscheme":"divkit/public/client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/SnapshotTestsHostApp.xcscheme",
   "client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/UnitTests.xcscheme":"divkit/public/client/ios/DivKit.xcodeproj/xcshareddata/xcschemes/UnitTests.xcscheme",
