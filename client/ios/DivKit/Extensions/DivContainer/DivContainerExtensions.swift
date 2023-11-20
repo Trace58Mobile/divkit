@@ -43,57 +43,6 @@ extension DivContainer: DivBlockModeling {
     return result.isEmpty ? nil : result
   }
 
-  private func getFallbackWidth(
-    orientation: Orientation,
-    context: DivBlockModelingContext
-  ) -> DivOverridenSize? {
-    if context.override(width: width).isIntrinsic {
-      switch orientation {
-      case .horizontal:
-        if items.hasHorizontallyMatchParent {
-          context.addWarning(
-            message: "Horizontal DivContainer with wrap_content width contains item with match_parent width"
-          )
-          return defaultFallbackSize
-        }
-      case .vertical, .overlap:
-        if items.allHorizontallyMatchParent {
-          context.addWarning(
-            message: "All items in DivContainer with wrap_content width has match_parent width"
-          )
-          return defaultFallbackSize
-        }
-      }
-    }
-
-    return nil
-  }
-
-  private func getFallbackHeight(
-    orientation: Orientation,
-    context: DivBlockModelingContext
-  ) -> DivOverridenSize? {
-    if context.override(height: height).isIntrinsic {
-      switch orientation {
-      case .horizontal, .overlap:
-        if items.allVerticallyMatchParent {
-          context.addWarning(
-            message: "All items in DivContainer with wrap_content height has match_parent height"
-          )
-          return defaultFallbackSize
-        }
-      case .vertical:
-        if items.hasVerticallyMatchParent {
-          context.addWarning(
-            message: "Vertical DivContainer with wrap_content height contains item with match_parent height"
-          )
-          return defaultFallbackSize
-        }
-      }
-    }
-    return nil
-  }
-
   private func makeOverlapBlock(context: DivBlockModelingContext) throws -> Block {
     let expressionResolver = context.expressionResolver
     let defaultAlignment = BlockAlignment2D(
@@ -101,16 +50,16 @@ extension DivContainer: DivBlockModeling {
       vertical: resolveContentAlignmentVertical(expressionResolver).alignment
     )
 
-    let fallbackWidth = getFallbackWidth(orientation: .overlap, context: context)
-    let fallbackHeight = getFallbackHeight(orientation: .overlap, context: context)
-
     let childrenContext = modified(context) {
       $0.errorsStorage = DivErrorsStorage(errors: [])
     }
     let children = items.makeBlocks(
       context: childrenContext,
-      overridenWidth: fallbackWidth,
-      overridenHeight: fallbackHeight,
+      sizeModifier: DivContainerSizeModifier(
+        context: context,
+        container: self,
+        orientation: .overlap
+      ),
       mappedBy: { div, block in
         LayeredBlock.Child(
           content: block,
@@ -170,16 +119,10 @@ extension DivContainer: DivBlockModeling {
       uiLayoutDirection: context.layoutDirection
     )
 
-    let fallbackWidth = getFallbackWidth(
-      orientation: orientation,
-      context: context
-    )
-    let fallbackHeight = getFallbackHeight(
-      orientation: orientation,
-      context: context
-    )
+    let childrenContext = modified(context) {
+      $0.errorsStorage = DivErrorsStorage(errors: [])
+    }
 
-    let childrenContext = modified(context) { $0.errorsStorage = DivErrorsStorage(errors: []) }
     // Before block's making we need to filter items and remove
     // what has "matchParent" for opposite directions
     let filtredItems = items.filter {
@@ -209,8 +152,11 @@ extension DivContainer: DivBlockModeling {
 
     let children = filtredItems.makeBlocks(
       context: childrenContext,
-      overridenWidth: fallbackWidth,
-      overridenHeight: fallbackHeight,
+      sizeModifier: DivContainerSizeModifier(
+        context: context,
+        container: self,
+        orientation: orientation
+      ),
       mappedBy: { div, block in
         ContainerBlock.Child(
           content: block,
@@ -495,11 +441,6 @@ extension Div {
     }
   }
 }
-
-private let defaultFallbackSize = DivOverridenSize(
-  original: .divMatchParentSize(DivMatchParentSize()),
-  overriden: .divWrapContentSize(DivWrapContentSize(constrained: .value(true)))
-)
 
 fileprivate func makeCrossAlignment(
   _ direction: ContainerBlock.LayoutDirection,
