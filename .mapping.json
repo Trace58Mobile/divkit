@@ -8862,7 +8862,6 @@
   "client/ios/DivKit/Extensions/DivDrawable/DivShapeExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivDrawable/DivShapeExtensions.swift",
   "client/ios/DivKit/Extensions/DivEdgeInsetsExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivEdgeInsetsExtensions.swift",
   "client/ios/DivKit/Extensions/DivExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivExtensions.swift",
-  "client/ios/DivKit/Extensions/DivFadeTransitionExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivFadeTransitionExtensions.swift",
   "client/ios/DivKit/Extensions/DivFilterExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivFilterExtensions.swift",
   "client/ios/DivKit/Extensions/DivFontWeightExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivFontWeightExtensions.swift",
   "client/ios/DivKit/Extensions/DivGallery/DivGalleryExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivGallery/DivGalleryExtensions.swift",
