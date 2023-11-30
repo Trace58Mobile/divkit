@@ -14746,6 +14746,7 @@
   "schema/div-change-set-transition.json":"divkit/public/schema/div-change-set-transition.json",
   "schema/div-change-transition.json":"divkit/public/schema/div-change-transition.json",
   "schema/div-circle-shape.json":"divkit/public/schema/div-circle-shape.json",
+  "schema/div-collection-item-builder.json":"divkit/public/schema/div-collection-item-builder.json",
   "schema/div-container.json":"divkit/public/schema/div-container.json",
   "schema/div-content-alignment-horizontal.json":"divkit/public/schema/div-content-alignment-horizontal.json",
   "schema/div-content-alignment-vertical.json":"divkit/public/schema/div-content-alignment-vertical.json",
