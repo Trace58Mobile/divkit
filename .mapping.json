@@ -15111,6 +15111,7 @@
   "test_data/expression_test_data/operations_sum_number.json":"divkit/public/test_data/expression_test_data/operations_sum_number.json",
   "test_data/expression_test_data/operations_sum_string.json":"divkit/public/test_data/expression_test_data/operations_sum_string.json",
   "test_data/expression_test_data/operations_ternary.json":"divkit/public/test_data/expression_test_data/operations_ternary.json",
+  "test_data/expression_test_data/operations_try.json":"divkit/public/test_data/expression_test_data/operations_try.json",
   "test_data/expression_test_data/operations_unsupported_datetime.json":"divkit/public/test_data/expression_test_data/operations_unsupported_datetime.json",
   "test_data/expression_test_data/operations_unsuppported.json":"divkit/public/test_data/expression_test_data/operations_unsuppported.json",
   "test_data/expression_test_data/string_escape.json":"divkit/public/test_data/expression_test_data/string_escape.json",
