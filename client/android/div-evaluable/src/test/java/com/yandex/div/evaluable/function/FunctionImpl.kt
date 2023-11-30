@@ -1,6 +1,8 @@
 package com.yandex.div.evaluable.function
 
 import com.yandex.div.evaluable.EvaluableType
+import com.yandex.div.evaluable.EvaluationContext
+import com.yandex.div.evaluable.ExpressionContext
 import com.yandex.div.evaluable.FunctionArgument
 import com.yandex.div.evaluable.Function
 
@@ -12,5 +14,9 @@ internal class FunctionImpl(
 
     override val resultType = EvaluableType.BOOLEAN
 
-    override fun evaluate(args: List<Any>, onWarning: (String) -> Unit) = true
+    override fun evaluate(
+        evaluationContext: EvaluationContext,
+        expressionContext: ExpressionContext,
+        args: List<Any>
+    ) = true
 }
