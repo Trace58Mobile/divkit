@@ -1,9 +1,10 @@
 {
     "platforms": [
+      "android",
       "ios",
       "web"
     ],
-    "description": "match_parent inside wrap_content on cross-axis of a container without known size should transform into the wrap_content with constrained",
+    "description": "match_parent inside wrap_content in vertical container without known size should transform into the wrap_content with constrained",
     "templates": {
         "my-card": {
             "type": "container",
@@ -30,10 +31,10 @@
                     "type": "container",
                     "orientation": "vertical",
                     "width": {
-                        "type": "match_parent"
+                        "type": "wrap_content"
                     },
                     "height": {
-                        "type": "match_parent"
+                        "type": "wrap_content"
                     },
                     "content_alignment_vertical": "space-between",
                     "background": [
@@ -71,17 +72,20 @@
                 "state_id": 0,
                 "div": {
                     "type": "container",
+                    "width": {
+                        "type": "wrap_content"
+                    },
                     "background": [
                         {
                             "type": "solid",
                             "color": "#ff0"
                         }
                     ],
-                    "orientation": "horizontal",
+                    "orientation": "vertical",
                     "items": [
                         {
                             "type": "my-card",
-                            "title_prop": "Card title\nmore",
+                            "title_prop": "Long card title",
                             "label_prop": "Label"
                         },
                         {
