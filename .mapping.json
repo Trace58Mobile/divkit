@@ -15057,6 +15057,7 @@
   "site/server/src/redis.js":"divkit/public/site/server/src/redis.js",
   "site/server/src/runTs.js":"divkit/public/site/server/src/runTs.js",
   "site/server/src/runTsWorker.js":"divkit/public/site/server/src/runTsWorker.js",
+  "test_data/expression_test_data/function_signatures_array.json":"divkit/public/test_data/expression_test_data/function_signatures_array.json",
   "test_data/expression_test_data/function_signatures_color.json":"divkit/public/test_data/expression_test_data/function_signatures_color.json",
   "test_data/expression_test_data/function_signatures_datetime.json":"divkit/public/test_data/expression_test_data/function_signatures_datetime.json",
   "test_data/expression_test_data/function_signatures_interval.json":"divkit/public/test_data/expression_test_data/function_signatures_interval.json",
