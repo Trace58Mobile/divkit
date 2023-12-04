@@ -16161,5 +16161,17 @@
   "test_data/unit_test_data/patches/pager/pager-patch-transactional.json":"divkit/public/test_data/unit_test_data/patches/pager/pager-patch-transactional.json",
   "test_data/unit_test_data/patches/pager/pager-success-partial.json":"divkit/public/test_data/unit_test_data/patches/pager/pager-success-partial.json",
   "test_data/unit_test_data/patches/pager/pager-success-transactional.json":"divkit/public/test_data/unit_test_data/patches/pager/pager-success-transactional.json",
+  "test_data/unit_test_data/patches/state/state-initial.json":"divkit/public/test_data/unit_test_data/patches/state/state-initial.json",
+  "test_data/unit_test_data/patches/state/state-patch-partial.json":"divkit/public/test_data/unit_test_data/patches/state/state-patch-partial.json",
+  "test_data/unit_test_data/patches/state/state-patch-transactional-broken.json":"divkit/public/test_data/unit_test_data/patches/state/state-patch-transactional-broken.json",
+  "test_data/unit_test_data/patches/state/state-patch-transactional-success.json":"divkit/public/test_data/unit_test_data/patches/state/state-patch-transactional-success.json",
+  "test_data/unit_test_data/patches/state/state-success-partial.json":"divkit/public/test_data/unit_test_data/patches/state/state-success-partial.json",
+  "test_data/unit_test_data/patches/state/state-success-transactional.json":"divkit/public/test_data/unit_test_data/patches/state/state-success-transactional.json",
+  "test_data/unit_test_data/patches/tabs/tabs-initial.json":"divkit/public/test_data/unit_test_data/patches/tabs/tabs-initial.json",
+  "test_data/unit_test_data/patches/tabs/tabs-patch-partial.json":"divkit/public/test_data/unit_test_data/patches/tabs/tabs-patch-partial.json",
+  "test_data/unit_test_data/patches/tabs/tabs-patch-transactional-broken.json":"divkit/public/test_data/unit_test_data/patches/tabs/tabs-patch-transactional-broken.json",
+  "test_data/unit_test_data/patches/tabs/tabs-patch-transactional-success.json":"divkit/public/test_data/unit_test_data/patches/tabs/tabs-patch-transactional-success.json",
+  "test_data/unit_test_data/patches/tabs/tabs-success-partial.json":"divkit/public/test_data/unit_test_data/patches/tabs/tabs-success-partial.json",
+  "test_data/unit_test_data/patches/tabs/tabs-success-transactional.json":"divkit/public/test_data/unit_test_data/patches/tabs/tabs-success-transactional.json",
   "version":"divkit/public/version"
 }
