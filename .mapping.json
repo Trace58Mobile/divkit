@@ -9091,6 +9091,8 @@
   "client/ios/DivKit/generated_sources/DivChangeTransitionTemplate.swift":"divkit/public/client/ios/DivKit/generated_sources/DivChangeTransitionTemplate.swift",
   "client/ios/DivKit/generated_sources/DivCircleShape.swift":"divkit/public/client/ios/DivKit/generated_sources/DivCircleShape.swift",
   "client/ios/DivKit/generated_sources/DivCircleShapeTemplate.swift":"divkit/public/client/ios/DivKit/generated_sources/DivCircleShapeTemplate.swift",
+  "client/ios/DivKit/generated_sources/DivCollectionItemBuilder.swift":"divkit/public/client/ios/DivKit/generated_sources/DivCollectionItemBuilder.swift",
+  "client/ios/DivKit/generated_sources/DivCollectionItemBuilderTemplate.swift":"divkit/public/client/ios/DivKit/generated_sources/DivCollectionItemBuilderTemplate.swift",
   "client/ios/DivKit/generated_sources/DivContainer.swift":"divkit/public/client/ios/DivKit/generated_sources/DivContainer.swift",
   "client/ios/DivKit/generated_sources/DivContainerTemplate.swift":"divkit/public/client/ios/DivKit/generated_sources/DivContainerTemplate.swift",
   "client/ios/DivKit/generated_sources/DivContentAlignmentHorizontal.swift":"divkit/public/client/ios/DivKit/generated_sources/DivContentAlignmentHorizontal.swift",
