@@ -15136,6 +15136,7 @@
   "test_data/expression_test_data/string_templates.json":"divkit/public/test_data/expression_test_data/string_templates.json",
   "test_data/expression_test_data/variables_names.json":"divkit/public/test_data/expression_test_data/variables_names.json",
   "test_data/expression_test_data/variables_values.json":"divkit/public/test_data/expression_test_data/variables_values.json",
+  "test_data/expression_test_data/whitespace.json":"divkit/public/test_data/expression_test_data/whitespace.json",
   "test_data/interactive_snapshot_test_data/div-action/array-variable-mutation.json":"divkit/public/test_data/interactive_snapshot_test_data/div-action/array-variable-mutation.json",
   "test_data/interactive_snapshot_test_data/div-action/base.json":"divkit/public/test_data/interactive_snapshot_test_data/div-action/base.json",
   "test_data/interactive_snapshot_test_data/div-action/set-variable.json":"divkit/public/test_data/interactive_snapshot_test_data/div-action/set-variable.json",
