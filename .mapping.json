@@ -12331,6 +12331,7 @@
   "client/web/divkit/tests/bundles/client.test.ts":"divkit/public/client/web/divkit/tests/bundles/client.test.ts",
   "client/web/divkit/tests/bundles/package.json":"divkit/public/client/web/divkit/tests/bundles/package.json",
   "client/web/divkit/tests/bundles/server.test.ts":"divkit/public/client/web/divkit/tests/bundles/server.test.ts",
+  "client/web/divkit/tests/expressions/expressions-integers.test.ts":"divkit/public/client/web/divkit/tests/expressions/expressions-integers.test.ts",
   "client/web/divkit/tests/expressions/expressions-with-out-bigint.test.ts":"divkit/public/client/web/divkit/tests/expressions/expressions-with-out-bigint.test.ts",
   "client/web/divkit/tests/expressions/expressions.test.ts":"divkit/public/client/web/divkit/tests/expressions/expressions.test.ts",
   "client/web/divkit/tests/expressions/nobigint/functions_arithmetic_integer.json":"divkit/public/client/web/divkit/tests/expressions/nobigint/functions_arithmetic_integer.json",
