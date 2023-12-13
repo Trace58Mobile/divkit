@@ -16049,7 +16049,6 @@
   "test_data/unit_test_data/div-container/horizontal_wrap_content_height_wrap_content_constrained_items.json":"divkit/public/test_data/unit_test_data/div-container/horizontal_wrap_content_height_wrap_content_constrained_items.json",
   "test_data/unit_test_data/div-container/horizontal_wrap_content_width_match_parent_item.json":"divkit/public/test_data/unit_test_data/div-container/horizontal_wrap_content_width_match_parent_item.json",
   "test_data/unit_test_data/div-container/horizontal_wrap_content_width_wrap_content_constrained_item.json":"divkit/public/test_data/unit_test_data/div-container/horizontal_wrap_content_width_wrap_content_constrained_item.json",
-  "test_data/unit_test_data/div-container/invalid_items.json":"divkit/public/test_data/unit_test_data/div-container/invalid_items.json",
   "test_data/unit_test_data/div-container/item_with_action.json":"divkit/public/test_data/unit_test_data/div-container/item_with_action.json",
   "test_data/unit_test_data/div-container/overlap_wrap_content_height_match_parent_items.json":"divkit/public/test_data/unit_test_data/div-container/overlap_wrap_content_height_match_parent_items.json",
   "test_data/unit_test_data/div-container/overlap_wrap_content_height_wrap_content_constrained_items.json":"divkit/public/test_data/unit_test_data/div-container/overlap_wrap_content_height_wrap_content_constrained_items.json",
