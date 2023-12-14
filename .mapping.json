@@ -14449,7 +14449,6 @@
   "json-builder/kotlin/ext.gradle":"divkit/public/json-builder/kotlin/ext.gradle",
   "json-builder/kotlin/ext.internal.gradle":"divkit/public/json-builder/kotlin/ext.internal.gradle",
   "json-builder/kotlin/generator-config.json":"divkit/public/json-builder/kotlin/generator-config.json",
-  "json-builder/kotlin/generator-divan-config.json":"divkit/public/json-builder/kotlin/generator-divan-config.json",
   "json-builder/kotlin/gradle/wrapper/gradle-wrapper.jar":"divkit/public/json-builder/kotlin/gradle/wrapper/gradle-wrapper.jar",
   "json-builder/kotlin/gradle/wrapper/gradle-wrapper.properties":"divkit/public/json-builder/kotlin/gradle/wrapper/gradle-wrapper.properties",
   "json-builder/kotlin/gradlew":"divkit/public/json-builder/kotlin/gradlew",
