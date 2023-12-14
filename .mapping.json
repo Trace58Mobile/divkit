@@ -535,6 +535,7 @@
   "client/android/div-evaluable/build.gradle":"divkit/public/client/android/div-evaluable/build.gradle",
   "client/android/div-evaluable/jacoco.excludes":"divkit/public/client/android/div-evaluable/jacoco.excludes",
   "client/android/div-evaluable/proguard-rules.pro":"divkit/public/client/android/div-evaluable/proguard-rules.pro",
+  "client/android/div-evaluable/src/generator/java/com/yandex/div/evaluable/function/BuiltinFunctionProviderGenerator.kt":"divkit/public/client/android/div-evaluable/src/generator/java/com/yandex/div/evaluable/function/BuiltinFunctionProviderGenerator.kt",
   "client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/Evaluable.kt":"divkit/public/client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/Evaluable.kt",
   "client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/EvaluableException.kt":"divkit/public/client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/EvaluableException.kt",
   "client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/EvaluableType.kt":"divkit/public/client/android/div-evaluable/src/main/java/com/yandex/div/evaluable/EvaluableType.kt",
