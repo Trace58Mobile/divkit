@@ -975,6 +975,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/util/mask/FixedLengthInputMask.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/mask/FixedLengthInputMask.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/mask/PhoneInputMask.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/mask/PhoneInputMask.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/mask/TextDiff.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/mask/TextDiff.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/util/text/DivBackgroundSpan.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/text/DivBackgroundSpan.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/text/DivTextRangesBackgroundHelper.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/text/DivTextRangesBackgroundHelper.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/text/DivTextRangesBackgroundRenderer.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/text/DivTextRangesBackgroundRenderer.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/validator/BaseValidator.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/validator/BaseValidator.kt",
