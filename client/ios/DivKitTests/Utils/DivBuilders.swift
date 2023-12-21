@@ -1,6 +1,8 @@
 @testable import DivKit
 
-func makeDivData(
+import Foundation
+
+func divData(
   logId: String = DivKitTests.cardId.rawValue,
   states: [DivData.State]
 ) -> DivData {
@@ -14,62 +16,73 @@ func makeDivData(
   )
 }
 
-func makeDivData(_ div: Div) -> DivData {
-  makeDivData(
+func divData(_ div: Div) -> DivData {
+  divData(
     states: [.init(div: div, stateId: 0)]
   )
 }
 
-func makeDivSeparator(
+func divImage(
+  height: DivSize? = nil,
+  imageUrl: String,
+  width: DivSize? = nil
+) -> Div {
+  .divImage(DivImage(
+    height: height,
+    imageUrl: .value(url(imageUrl)),
+    width: width
+  ))
+}
+
+func divText(
+  accessibility: DivAccessibility? = nil,
+  actions: [DivAction]? = nil,
+  fontSize: Int? = nil,
+  fontWeight: DivFontWeight? = nil,
+  id: String? = nil,
+  text: String,
+  width: DivSize? = nil
+) -> Div {
+  .divText(DivText(
+    accessibility: accessibility,
+    actions: actions,
+    fontSize: fontSize.map { .value($0) },
+    fontWeight: fontWeight.map { .value($0) },
+    id: id,
+    text: .value(NSString(string: text)),
+    width: width
+  ))
+}
+
+func divSeparator(
+  accessibility: DivAccessibility? = nil,
+  delimiterStyle: DivSeparator.DelimiterStyle? = nil,
   id: String? = nil,
   transitionIn: DivAppearanceTransition? = nil,
   transitionTriggers: [DivTransitionTrigger]? = nil,
   visibility: Expression<DivVisibility>? = nil
-) -> DivSeparator {
-  DivSeparator(
-    accessibility: nil,
-    action: nil,
-    actionAnimation: nil,
-    actions: nil,
-    alignmentHorizontal: nil,
-    alignmentVertical: nil,
-    alpha: nil,
-    background: nil,
-    border: nil,
-    columnSpan: nil,
-    delimiterStyle: nil,
-    doubletapActions: nil,
-    extensions: nil,
-    focus: nil,
-    height: nil,
+) -> Div {
+  .divSeparator(DivSeparator(
+    accessibility: accessibility,
+    delimiterStyle: delimiterStyle,
     id: id,
-    longtapActions: nil,
-    margins: nil,
-    paddings: nil,
-    rowSpan: nil,
-    selectedActions: nil,
-    tooltips: nil,
-    transitionChange: nil,
     transitionIn: transitionIn,
-    transitionOut: nil,
     transitionTriggers: transitionTriggers,
-    visibility: visibility,
-    visibilityAction: nil,
-    visibilityActions: nil,
-    width: nil
-  )
+    visibility: visibility
+  ))
 }
 
-func makeDivContainer(
+func divContainer(
+  actions: [DivAction]? = nil,
   height: DivSize? = nil,
   items: [Div],
   width: DivSize? = nil
-) -> DivContainer {
-  DivContainer(
+) -> Div {
+  .divContainer(DivContainer(
     accessibility: nil,
     action: nil,
     actionAnimation: nil,
-    actions: nil,
+    actions: actions,
     alignmentHorizontal: nil,
     alignmentVertical: nil,
     alpha: nil,
@@ -107,13 +120,13 @@ func makeDivContainer(
     visibilityAction: nil,
     visibilityActions: nil,
     width: width
-  )
+  ))
 }
 
-func makeDivGallery(
+func divGallery(
   items: [Div]
-) -> DivGallery {
-  DivGallery(
+) -> Div {
+  .divGallery(DivGallery(
     accessibility: nil,
     alignmentHorizontal: nil,
     alignmentVertical: nil,
@@ -150,14 +163,14 @@ func makeDivGallery(
     visibilityAction: nil,
     visibilityActions: nil,
     width: nil
-  )
+  ))
 }
 
-func makeDivGrid(
+func divGrid(
   columnCount: Int,
   items: [Div]
-) -> DivGrid {
-  DivGrid(
+) -> Div {
+  .divGrid(DivGrid(
     accessibility: nil,
     action: nil,
     actionAnimation: nil,
@@ -193,14 +206,14 @@ func makeDivGrid(
     visibilityAction: nil,
     visibilityActions: nil,
     width: nil
-  )
+  ))
 }
 
-func makeDivPager(
+func divPager(
   items: [Div],
   layoutMode: DivPagerLayoutMode
-) -> DivPager {
-  DivPager(
+) -> Div {
+  .divPager(DivPager(
     accessibility: nil,
     alignmentHorizontal: nil,
     alignmentVertical: nil,
@@ -234,14 +247,14 @@ func makeDivPager(
     visibilityAction: nil,
     visibilityActions: nil,
     width: nil
-  )
+  ))
 }
 
-func makeDivState(
+func divState(
   divId: String,
   states: [DivState.State]
-) -> DivState {
-  DivState(
+) -> Div {
+  .divState(DivState(
     accessibility: nil,
     alignmentHorizontal: nil,
     alignmentVertical: nil,
@@ -273,10 +286,10 @@ func makeDivState(
     visibilityAction: nil,
     visibilityActions: nil,
     width: nil
-  )
+  ))
 }
 
-func makeDivStateState(
+func divStateState(
   div: Div?,
   stateId: String
 ) -> DivState.State {
@@ -289,10 +302,10 @@ func makeDivStateState(
   )
 }
 
-func makeDivTabs(
+func divTabs(
   items: [DivTabs.Item]
-) -> DivTabs {
-  DivTabs(
+) -> Div {
+  .divTabs(DivTabs(
     accessibility: nil,
     alignmentHorizontal: nil,
     alignmentVertical: nil,
@@ -329,10 +342,10 @@ func makeDivTabs(
     visibilityAction: nil,
     visibilityActions: nil,
     width: nil
-  )
+  ))
 }
 
-func makeDivTabsItem(
+func divTabsItem(
   div: Div,
   title: String
 ) -> DivTabs.Item {
@@ -341,4 +354,8 @@ func makeDivTabsItem(
     title: .value(title),
     titleClickAction: nil
   )
+}
+
+func divFixedSize(_ value: Int) -> DivSize {
+  .divFixedSize(DivFixedSize(value: .value(value)))
 }
