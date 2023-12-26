@@ -9624,6 +9624,7 @@
   "client/ios/DivKitTests/Templates/TestData/gallery_without_template.json":"divkit/public/client/ios/DivKitTests/Templates/TestData/gallery_without_template.json",
   "client/ios/DivKitTests/Templates/TestData/text_card_with_template.json":"divkit/public/client/ios/DivKitTests/Templates/TestData/text_card_with_template.json",
   "client/ios/DivKitTests/Templates/TestData/text_card_without_template.json":"divkit/public/client/ios/DivKitTests/Templates/TestData/text_card_without_template.json",
+  "client/ios/DivKitTests/TestData/heavy.json":"divkit/public/client/ios/DivKitTests/TestData/heavy.json",
   "client/ios/DivKitTests/Timers/DivTimerControllerTests.swift":"divkit/public/client/ios/DivKitTests/Timers/DivTimerControllerTests.swift",
   "client/ios/DivKitTests/Timers/Utils.swift":"divkit/public/client/ios/DivKitTests/Timers/Utils.swift",
   "client/ios/DivKitTests/Utils/Assert.swift":"divkit/public/client/ios/DivKitTests/Utils/Assert.swift",
