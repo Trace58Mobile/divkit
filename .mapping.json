@@ -14830,6 +14830,7 @@
   "test_data/regression_test_data/gallery/gallery_swipe.json":"divkit/public/test_data/regression_test_data/gallery/gallery_swipe.json",
   "test_data/regression_test_data/gallery/gallery_swipe_disappear_action.json":"divkit/public/test_data/regression_test_data/gallery/gallery_swipe_disappear_action.json",
   "test_data/regression_test_data/gallery/gallery_swipe_paged.json":"divkit/public/test_data/regression_test_data/gallery/gallery_swipe_paged.json",
+  "test_data/regression_test_data/gallery/incompletely_filled_gallery_throws_taps.json":"divkit/public/test_data/regression_test_data/gallery/incompletely_filled_gallery_throws_taps.json",
   "test_data/regression_test_data/gallery/zoomable-gallery.json":"divkit/public/test_data/regression_test_data/gallery/zoomable-gallery.json",
   "test_data/regression_test_data/grid-with-weights.json":"divkit/public/test_data/regression_test_data/grid-with-weights.json",
   "test_data/regression_test_data/grid_layout.json":"divkit/public/test_data/regression_test_data/grid_layout.json",
