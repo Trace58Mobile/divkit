@@ -1,7 +1,6 @@
-package com.yandex.div.evaluable
+package com.yandex.div.evaluable.internal
 
-import com.yandex.div.evaluable.internal.Token
-import com.yandex.div.evaluable.internal.Tokenizer
+import com.yandex.div.evaluable.EvaluableException
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
@@ -15,19 +14,19 @@ class TokenizerTest {
     @Test
     fun `string # simple string with empty expression`() {
         assertTemplate("This is@{} a string",
-            ts, s("This is"), `@{`, `}`, s(" a string"), te)
+                ts, s("This is"), `@{`, `}`, s(" a string"), te)
     }
 
     @Test
     fun `string # two expression without any string`() {
         assertTemplate("@{}@{}",
-            ts, `@{`, `}`, `@{`, `}`, te)
+                ts, `@{`, `}`, `@{`, `}`, te)
     }
 
     @Test
     fun `string # simple string with single quoted part`() {
         assertTemplate("This is a 'string'",
-            s("This is a 'string'"))
+                s("This is a 'string'"))
     }
 
     @Test
@@ -143,24 +142,24 @@ class TokenizerTest {
     @Test
     fun `operators # ternary operator`() {
         assertExpression(
-            "true ? 1 : 0",
-            b(true),
-            ternIf, n(1), ternElse, n(0)
+                "true ? 1 : 0",
+                b(true),
+                ternIf, n(1), ternElse, n(0)
         )
         assertExpression(
-            "true ? false : 'str'",
-            b(true),
-            ternIf, b(false), ternElse, s("str")
+                "true ? false : 'str'",
+                b(true),
+                ternIf, b(false), ternElse, s("str")
         )
         assertExpression(
-            "2 > 0 ? 1 : 0",
-            n(2), greater, n(0),
-            ternIf, n(1), ternElse, n(0)
+                "2 > 0 ? 1 : 0",
+                n(2), greater, n(0),
+                ternIf, n(1), ternElse, n(0)
         )
         assertExpression(
-            "2 > (3 + 1) ? 1 : 'some string'",
-            n(2), greater, `(`, n(3), plus, n(1), `)`,
-            ternIf, n(1), ternElse, s("some string")
+                "2 > (3 + 1) ? 1 : 'some string'",
+                n(2), greater, `(`, n(3), plus, n(1), `)`,
+                ternIf, n(1), ternElse, s("some string")
         )
     }
 
@@ -198,7 +197,7 @@ class TokenizerTest {
         assertExpression("(", `(`)
         assertExpression(")", `)`)
         assertExpression("()", `(`, `)`)
-        assertExpression("(())",`(`, `(`, `)`, `)`)
+        assertExpression("(())", `(`, `(`, `)`, `)`)
         assertExpression("()()", `(`, `)`, `(`, `)`)
     }
 
@@ -247,7 +246,7 @@ class TokenizerTest {
         assertExpression("a(2.0, 'str', 1)", f("a"), `(`, n(2.0), `,`, s("str"), `,`, n(1), `)`)
         assertExpression("a(variable)", f("a"), `(`, v("variable"), `)`)
         assertExpression("a('str', 2.0, variable, 1)", f("a"), `(`,
-            s("str"), `,`, n(2.0), `,`, v("variable"), `,`, n(1), `)`)
+                s("str"), `,`, n(2.0), `,`, v("variable"), `,`, n(1), `)`)
     }
 
     @Test
@@ -256,9 +255,9 @@ class TokenizerTest {
         assertExpression("a(b, c())", f("a"), `(`, v("b"), `,`, f("c"), `(`, `)`, `)`)
         assertExpression("a(b(), c)", f("a"), `(`, f("b"), `(`, `)`, `,`, v("c"), `)`)
         assertExpression("a(b, c(e, f()))", f("a"), `(`, v("b"), `,`,
-            f("c"), `(`, v("e"), `,`, f("f"), `(`, `)`, `)`, `)`)
+                f("c"), `(`, v("e"), `,`, f("f"), `(`, `)`, `)`, `)`)
         assertExpression("a(b(e, f()), c)", f("a"), `(`, f("b"), `(`,
-            v("e"), `,`, f("f"), `(`, `)`, `)`, `,`, v("c"), `)`)
+                v("e"), `,`, f("f"), `(`, `)`, `)`, `,`, v("c"), `)`)
     }
 
     @Test
@@ -494,46 +493,6 @@ class TokenizerTest {
         assertExpression("'string", s("string"))
     }
 
-    @Test
-    fun `escaping # without escaping literals`() {
-        assertStringLiteralEscaping("Hello", "Hello")
-    }
-
-    @Test
-    fun `escaping # two backslashes`() {
-        assertStringLiteralEscaping("\\\\Hello", "\\Hello")
-    }
-
-    @Test
-    fun `escaping # escaping start expression literal`() {
-        assertStringLiteralEscaping("\\@{Hello", "@{Hello")
-    }
-
-    @Test
-    fun `escaping # escaping quote literal`() {
-        assertStringLiteralEscaping("\\'Hello", "'Hello")
-    }
-
-    @Test
-    fun `escaping # backslashes`() {
-        assertStringLiteralEscaping("\\\\", "\\")
-    }
-
-    @Test
-    fun `escaping # escaping quote literal with backslashes`() {
-        assertStringLiteralEscaping("\\\\\\'", "\\'")
-    }
-
-    @Test(expected = EvaluableException::class)
-    fun `escaping # alone backslashes 1`() {
-        assertStringLiteralEscaping("\\", "\\")
-    }
-
-    @Test(expected = EvaluableException::class)
-    fun `escaping # alone backslashes 2`() {
-        assertStringLiteralEscaping("\\\\\\ '", "\\ '")
-    }
-
     private fun assertUnsignedNumberLiteral(expr: String, value: Number) = assertExpression(expr, n(value))
     private fun assertPositiveNumberLiteral(expr: String, value: Number) = assertExpression(expr, uplus, n(value))
     private fun assertNegativeNumberLiteral(expr: String, value: Int) = assertExpression(expr, n(value))
@@ -543,7 +502,7 @@ class TokenizerTest {
     private fun assertFunctionName(expr: String, expected: String) = assertExpression(expr, f(expected), `(`, `)`)
     private fun assertSignedEquality(leftExpr: String, leftExpected: Token,
                                      rightExpr: String, rightExpected: Token) =
-        assertSignedEquality(leftExpr, listOf(leftExpected), rightExpr, listOf(rightExpected))
+            assertSignedEquality(leftExpr, listOf(leftExpected), rightExpr, listOf(rightExpected))
 
     private fun assertSignedEquality(leftExpr: String, leftExpected: List<Token>,
                                      rightExpr: String, rightExpected: List<Token>) {
@@ -553,7 +512,7 @@ class TokenizerTest {
 
     private fun assertUnsignedEquality(leftExpr: String, leftExpected: Token,
                                        rightExpr: String, rightExpected: Token) =
-        assertUnsignedEquality(leftExpr, listOf(leftExpected), rightExpr, listOf(rightExpected))
+            assertUnsignedEquality(leftExpr, listOf(leftExpected), rightExpr, listOf(rightExpected))
 
     private fun assertUnsignedEquality(leftExpr: String, leftExpected: List<Token>,
                                        rightExpr: String, rightExpected: List<Token>) {
@@ -566,55 +525,55 @@ class TokenizerTest {
                                       rightExpr: String, rightExpected: List<Token>) {
         assertOperation(leftExpr, leftExpected, operationExpr, operationExpected, rightExpr, rightExpected)
         assertOperation(
-            "+$leftExpr", listOf(uplus) + leftExpected,
-            operationExpr, operationExpected,
-            rightExpr, rightExpected
+                "+$leftExpr", listOf(uplus) + leftExpected,
+                operationExpr, operationExpected,
+                rightExpr, rightExpected
         )
         assertOperation(
-            leftExpr, leftExpected,
-            operationExpr, operationExpected,
-            "+$rightExpr", listOf(uplus) + rightExpected
+                leftExpr, leftExpected,
+                operationExpr, operationExpected,
+                "+$rightExpr", listOf(uplus) + rightExpected
         )
         assertOperation(
-            "+$leftExpr", listOf(uplus) + leftExpected,
-            operationExpr, operationExpected,
-            "+$rightExpr", listOf(uplus) + rightExpected
+                "+$leftExpr", listOf(uplus) + leftExpected,
+                operationExpr, operationExpected,
+                "+$rightExpr", listOf(uplus) + rightExpected
         )
 
         val leftExpectedWithUnaryMinus = addUnaryMinus(leftExpected)
         val rightExpectedWithUnaryMinus = addUnaryMinus(rightExpected)
 
         assertOperation(
-            "-$leftExpr", leftExpectedWithUnaryMinus,
-            operationExpr, operationExpected,
-            rightExpr, rightExpected
+                "-$leftExpr", leftExpectedWithUnaryMinus,
+                operationExpr, operationExpected,
+                rightExpr, rightExpected
         )
         assertOperation(
-            leftExpr, leftExpected,
-            operationExpr, operationExpected,
-            "-$rightExpr", rightExpectedWithUnaryMinus
+                leftExpr, leftExpected,
+                operationExpr, operationExpected,
+                "-$rightExpr", rightExpectedWithUnaryMinus
         )
         assertOperation(
-            "-$leftExpr", leftExpectedWithUnaryMinus,
-            operationExpr, operationExpected,
-            "-$rightExpr", rightExpectedWithUnaryMinus
+                "-$leftExpr", leftExpectedWithUnaryMinus,
+                operationExpr, operationExpected,
+                "-$rightExpr", rightExpectedWithUnaryMinus
         )
 
         assertOperation(
-            "-$leftExpr", leftExpectedWithUnaryMinus,
-            operationExpr, operationExpected,
-            "+$rightExpr", listOf(uplus) + rightExpected
+                "-$leftExpr", leftExpectedWithUnaryMinus,
+                operationExpr, operationExpected,
+                "+$rightExpr", listOf(uplus) + rightExpected
         )
         assertOperation(
-            "+$leftExpr", listOf(uplus) + leftExpected,
-            operationExpr, operationExpected,
-            "-$rightExpr", rightExpectedWithUnaryMinus
+                "+$leftExpr", listOf(uplus) + leftExpected,
+                operationExpr, operationExpected,
+                "-$rightExpr", rightExpectedWithUnaryMinus
         )
     }
 
     private fun addUnaryMinus(tokens: List<Token>) : List<Token> {
         val first = tokens.firstOrNull()
-            ?: throw EvaluableException("Non empty token list is expected for adding unary minus.")
+                ?: throw EvaluableException("Non empty token list is expected for adding unary minus.")
         return if (first is Token.Operand.Literal.Num) {
             val negativeValue = when (first.value) {
                 is Long -> first.value.unaryMinus()
@@ -636,7 +595,7 @@ class TokenizerTest {
 
     private fun assertSignedComparison(leftExpr: String, leftExpected: Token,
                                        rightExpr: String, rightExpected: Token) =
-        assertSignedComparison(leftExpr, listOf(leftExpected), rightExpr, listOf(rightExpected))
+            assertSignedComparison(leftExpr, listOf(leftExpected), rightExpr, listOf(rightExpected))
 
     private fun assertSignedComparison(leftExpr: String, leftExpected: List<Token>,
                                        rightExpr: String, rightExpected: List<Token>) {
@@ -648,7 +607,7 @@ class TokenizerTest {
 
     private fun assertUnsignedComparison(leftExpr: String, leftExpected: Token,
                                          rightExpr: String, rightExpected: Token) =
-        assertUnsignedComparison(leftExpr, listOf(leftExpected), rightExpr, listOf(rightExpected))
+            assertUnsignedComparison(leftExpr, listOf(leftExpected), rightExpr, listOf(rightExpected))
 
     private fun assertUnsignedComparison(leftExpr: String, leftExpected: List<Token>,
                                          rightExpr: String, rightExpected: List<Token>) {
@@ -674,14 +633,6 @@ class TokenizerTest {
 
     private fun expr(expr: String): List<Token> {
         return Tokenizer.tokenize(expr)
-    }
-
-    private fun assertStringLiteralEscaping(
-        stringLiteral: String,
-        expected: String
-    ) {
-        val actual = Tokenizer.replaceEscapingLiterals(stringLiteral)
-        assertEquals(expected, actual)
     }
 
     companion object {
