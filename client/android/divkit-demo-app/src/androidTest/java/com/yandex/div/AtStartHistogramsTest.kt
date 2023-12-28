@@ -12,7 +12,7 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 
-class DivHistogramsTest {
+class AtStartHistogramsTest {
 
     private val activityRule = ActivityTestRule(Div2BenchmarkActivity::class.java, false, false)
     private val dispatcher = TestHistogramDispatcher()
