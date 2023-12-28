@@ -11794,6 +11794,7 @@
   "client/web/divkit/src/types/text.d.ts":"divkit/public/client/web/divkit/src/types/text.d.ts",
   "client/web/divkit/src/types/video.d.ts":"divkit/public/client/web/divkit/src/types/video.d.ts",
   "client/web/divkit/src/types/webpack.d.ts":"divkit/public/client/web/divkit/src/types/webpack.d.ts",
+  "client/web/divkit/src/use/autoEllipsize.ts":"divkit/public/client/web/divkit/src/use/autoEllipsize.ts",
   "client/web/divkit/src/use/devtool.ts":"divkit/public/client/web/divkit/src/use/devtool.ts",
   "client/web/divkit/src/use/visibilityAction.ts":"divkit/public/client/web/divkit/src/use/visibilityAction.ts",
   "client/web/divkit/src/utils/applyTemplate.ts":"divkit/public/client/web/divkit/src/utils/applyTemplate.ts",
