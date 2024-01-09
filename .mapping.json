@@ -15605,6 +15605,7 @@
   "test_data/test_schema/entity_without_properties.json":"divkit/public/test_data/test_schema/entity_without_properties.json",
   "test_data/test_schema/enum_with_default_type.json":"divkit/public/test_data/test_schema/enum_with_default_type.json",
   "test_data/test_schema/translations.json":"divkit/public/test_data/test_schema/translations.json",
+  "test_data/ui_test_data/custom/div_custom_several_states_changing.json":"divkit/public/test_data/ui_test_data/custom/div_custom_several_states_changing.json",
   "test_data/ui_test_data/custom/div_custom_state_changing.json":"divkit/public/test_data/ui_test_data/custom/div_custom_state_changing.json",
   "test_data/ui_test_data/focus/actions.json":"divkit/public/test_data/ui_test_data/focus/actions.json",
   "test_data/ui_test_data/focus/snapshot_div_input_selection.json":"divkit/public/test_data/ui_test_data/focus/snapshot_div_input_selection.json",
