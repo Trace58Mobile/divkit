@@ -11867,6 +11867,7 @@
   "client/web/divkit/src/utils/isNonNegativeNumber.ts":"divkit/public/client/web/divkit/src/utils/isNonNegativeNumber.ts",
   "client/web/divkit/src/utils/isNumber.ts":"divkit/public/client/web/divkit/src/utils/isNumber.ts",
   "client/web/divkit/src/utils/isPositiveNumber.ts":"divkit/public/client/web/divkit/src/utils/isPositiveNumber.ts",
+  "client/web/divkit/src/utils/isPrefersReducedMotion.ts":"divkit/public/client/web/divkit/src/utils/isPrefersReducedMotion.ts",
   "client/web/divkit/src/utils/joinTemplateSizes.ts":"divkit/public/client/web/divkit/src/utils/joinTemplateSizes.ts",
   "client/web/divkit/src/utils/keyboard/codes.ts":"divkit/public/client/web/divkit/src/utils/keyboard/codes.ts",
   "client/web/divkit/src/utils/lerp.ts":"divkit/public/client/web/divkit/src/utils/lerp.ts",
