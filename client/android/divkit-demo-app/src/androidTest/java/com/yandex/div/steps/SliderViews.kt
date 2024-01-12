@@ -6,9 +6,9 @@ import androidx.test.espresso.matcher.ViewMatchers.withContentDescription
 import com.yandex.div.internal.widget.slider.SliderView
 import org.hamcrest.Matchers.allOf
 
-internal fun sliderPreferences(f: SliderPreferencesSteps.() -> Unit) = f(SliderPreferencesSteps())
+object SliderViews {
+    val commonSlider get() = onView(isAssignableFrom(SliderView::class.java))
 
-class SliderPreferencesSteps {
     val defaultSlider get() = onView(allOf(withContentDescription("Default slider"),
         isAssignableFrom(SliderView::class.java)))
 
