@@ -9578,7 +9578,7 @@
   "client/ios/DivKitSnapshotTests/ReferenceSet.swift":"divkit/public/client/ios/DivKitSnapshotTests/ReferenceSet.swift",
   "client/ios/DivKitSnapshotTests/RuntimeTestCase.swift":"divkit/public/client/ios/DivKitSnapshotTests/RuntimeTestCase.swift",
   "client/ios/DivKitSnapshotTests/SnapshotTestKit/Diff.swift":"divkit/public/client/ios/DivKitSnapshotTests/SnapshotTestKit/Diff.swift",
-  "client/ios/DivKitSnapshotTests/SnapshotTestKit/ScreenSize.swift":"divkit/public/client/ios/DivKitSnapshotTests/SnapshotTestKit/ScreenSize.swift",
+  "client/ios/DivKitSnapshotTests/SnapshotTestKit/Screen.swift":"divkit/public/client/ios/DivKitSnapshotTests/SnapshotTestKit/Screen.swift",
   "client/ios/DivKitSnapshotTests/SnapshotTestKit/Snapshot.swift":"divkit/public/client/ios/DivKitSnapshotTests/SnapshotTestKit/Snapshot.swift",
   "client/ios/DivKitSnapshotTests/SnapshotTestKit/SnapshotTestKit.swift":"divkit/public/client/ios/DivKitSnapshotTests/SnapshotTestKit/SnapshotTestKit.swift",
   "client/ios/DivKitSnapshotTests/YSFontProvider.swift":"divkit/public/client/ios/DivKitSnapshotTests/YSFontProvider.swift",
