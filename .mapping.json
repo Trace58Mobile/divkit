@@ -994,7 +994,6 @@
   "client/android/div/src/main/java/com/yandex/div/core/view2/Div2Builder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/Div2Builder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/Div2View.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/Div2View.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivAccessibilityBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivAccessibilityBinder.kt",
-  "client/android/div/src/main/java/com/yandex/div/core/view2/DivAccessibilityVisitor.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivAccessibilityVisitor.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivGestureListener.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivGestureListener.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivImagePreloader.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivImagePreloader.kt",
