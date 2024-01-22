@@ -9896,6 +9896,7 @@
   "client/ios/LayoutKit/LayoutKit/Blocks/Video/Player.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/Video/Player.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/Video/PlayerFactory.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/Video/PlayerFactory.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/Video/PlayerView.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/Video/PlayerView.swift",
+  "client/ios/LayoutKit/LayoutKit/Blocks/Video/PlayersItemProvider.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/Video/PlayersItemProvider.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/Video/VideoBlock.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/Video/VideoBlock.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/Video/VideoData.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/Video/VideoData.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/Video/VideoScale.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/Video/VideoScale.swift",
