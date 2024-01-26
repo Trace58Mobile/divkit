@@ -8886,6 +8886,7 @@
   "client/android/divkit-regression-testing/src/main/res/drawable/previous.xml":"divkit/public/client/android/divkit-regression-testing/src/main/res/drawable/previous.xml",
   "client/android/divkit-regression-testing/src/main/res/drawable/rounded_top_corners.xml":"divkit/public/client/android/divkit-regression-testing/src/main/res/drawable/rounded_top_corners.xml",
   "client/android/divkit-regression-testing/src/main/res/drawable/scenario_list_divider.xml":"divkit/public/client/android/divkit-regression-testing/src/main/res/drawable/scenario_list_divider.xml",
+  "client/android/divkit-regression-testing/src/main/res/drawable/scrollbar_color.xml":"divkit/public/client/android/divkit-regression-testing/src/main/res/drawable/scrollbar_color.xml",
   "client/android/divkit-regression-testing/src/main/res/layout/metadata_bottomsheet.xml":"divkit/public/client/android/divkit-regression-testing/src/main/res/layout/metadata_bottomsheet.xml",
   "client/android/divkit-regression-testing/src/main/res/layout/regression_activity.xml":"divkit/public/client/android/divkit-regression-testing/src/main/res/layout/regression_activity.xml",
   "client/android/divkit-regression-testing/src/main/res/layout/scenario_activity.xml":"divkit/public/client/android/divkit-regression-testing/src/main/res/layout/scenario_activity.xml",
