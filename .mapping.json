@@ -9751,6 +9751,7 @@
   "client/ios/DivKitTests/Extensions/DivGifImageExtensionsTests.swift":"divkit/public/client/ios/DivKitTests/Extensions/DivGifImageExtensionsTests.swift",
   "client/ios/DivKitTests/Extensions/DivGridExtensionsTests.swift":"divkit/public/client/ios/DivKitTests/Extensions/DivGridExtensionsTests.swift",
   "client/ios/DivKitTests/Extensions/DivImageExtensionsTests.swift":"divkit/public/client/ios/DivKitTests/Extensions/DivImageExtensionsTests.swift",
+  "client/ios/DivKitTests/Extensions/DivInputExtentionsTests.swift":"divkit/public/client/ios/DivKitTests/Extensions/DivInputExtentionsTests.swift",
   "client/ios/DivKitTests/Extensions/DivSeparatorExtensionsTests.swift":"divkit/public/client/ios/DivKitTests/Extensions/DivSeparatorExtensionsTests.swift",
   "client/ios/DivKitTests/Extensions/DivStateExtensionsTests.swift":"divkit/public/client/ios/DivKitTests/Extensions/DivStateExtensionsTests.swift",
   "client/ios/DivKitTests/Extensions/DivTabsExtensionsTests.swift":"divkit/public/client/ios/DivKitTests/Extensions/DivTabsExtensionsTests.swift",
