@@ -9123,6 +9123,7 @@
   "client/ios/DivKit/Actions/CopyToClipboardActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/CopyToClipboardActionHandler.swift",
   "client/ios/DivKit/Actions/DivActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/DivActionHandler.swift",
   "client/ios/DivKit/Actions/DivActionHandlingContext.swift":"divkit/public/client/ios/DivKit/Actions/DivActionHandlingContext.swift",
+  "client/ios/DivKit/Actions/DivActionInfo.swift":"divkit/public/client/ios/DivKit/Actions/DivActionInfo.swift",
   "client/ios/DivKit/Actions/DivActionIntent.swift":"divkit/public/client/ios/DivKit/Actions/DivActionIntent.swift",
   "client/ios/DivKit/Actions/DivActionLogger.swift":"divkit/public/client/ios/DivKit/Actions/DivActionLogger.swift",
   "client/ios/DivKit/Actions/DivActionURLHandler.swift":"divkit/public/client/ios/DivKit/Actions/DivActionURLHandler.swift",
