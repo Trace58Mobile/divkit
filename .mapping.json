@@ -1138,6 +1138,8 @@
   "client/android/div/src/main/java/com/yandex/div/core/widget/DivExtendableView.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/DivExtendableView.kt",
   "client/android/div/src/main/java/com/yandex/div/core/widget/DivViewDelegate.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/DivViewDelegate.kt",
   "client/android/div/src/main/java/com/yandex/div/core/widget/DivViewWrapper.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/DivViewWrapper.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/widget/FixedLineHeightHelper.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/FixedLineHeightHelper.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/widget/FixedLineHeightView.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/FixedLineHeightView.kt",
   "client/android/div/src/main/java/com/yandex/div/core/widget/GridContainer.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/GridContainer.kt",
   "client/android/div/src/main/java/com/yandex/div/core/widget/LinearContainerLayout.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/LinearContainerLayout.kt",
   "client/android/div/src/main/java/com/yandex/div/core/widget/LoadableImageView.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/widget/LoadableImageView.kt",
