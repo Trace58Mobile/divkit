@@ -9687,6 +9687,7 @@
   "client/ios/DivKitSnapshotTests/YSFontProvider.swift":"divkit/public/client/ios/DivKitSnapshotTests/YSFontProvider.swift",
   "client/ios/DivKitTests/Actions/DivActionHandlerTests.swift":"divkit/public/client/ios/DivKitTests/Actions/DivActionHandlerTests.swift",
   "client/ios/DivKitTests/Actions/DivActionIntentTests.swift":"divkit/public/client/ios/DivKitTests/Actions/DivActionIntentTests.swift",
+  "client/ios/DivKitTests/Actions/DivActionURLHandlerTests.swift":"divkit/public/client/ios/DivKitTests/Actions/DivActionURLHandlerTests.swift",
   "client/ios/DivKitTests/DivBlockModelingContextTests.swift":"divkit/public/client/ios/DivKitTests/DivBlockModelingContextTests.swift",
   "client/ios/DivKitTests/DivBlockStateStorageTests.swift":"divkit/public/client/ios/DivKitTests/DivBlockStateStorageTests.swift",
   "client/ios/DivKitTests/DivDeserializationErrorsTests.swift":"divkit/public/client/ios/DivKitTests/DivDeserializationErrorsTests.swift",
