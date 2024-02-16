@@ -9687,6 +9687,7 @@
   "client/ios/DivKitTests/DivSerializationTests.swift":"divkit/public/client/ios/DivKitTests/DivSerializationTests.swift",
   "client/ios/DivKitTests/DivStateManagementTests.swift":"divkit/public/client/ios/DivKitTests/DivStateManagementTests.swift",
   "client/ios/DivKitTests/DivStateManagerTests.swift":"divkit/public/client/ios/DivKitTests/DivStateManagerTests.swift",
+  "client/ios/DivKitTests/DivViewTests.swift":"divkit/public/client/ios/DivKitTests/DivViewTests.swift",
   "client/ios/DivKitTests/Entities/ArrayOfEnums.swift":"divkit/public/client/ios/DivKitTests/Entities/ArrayOfEnums.swift",
   "client/ios/DivKitTests/Entities/ArrayOfNestedItemsTests.swift":"divkit/public/client/ios/DivKitTests/Entities/ArrayOfNestedItemsTests.swift",
   "client/ios/DivKitTests/Entities/ArrayTests.swift":"divkit/public/client/ios/DivKitTests/Entities/ArrayTests.swift",
