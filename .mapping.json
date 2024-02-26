@@ -511,6 +511,7 @@
   "client/android/buildSrc/build.gradle":"divkit/public/client/android/buildSrc/build.gradle",
   "client/android/buildSrc/src/main/java/com/yandex/div/gradle/FileExtensions.kt":"divkit/public/client/android/buildSrc/src/main/java/com/yandex/div/gradle/FileExtensions.kt",
   "client/android/buildSrc/src/main/java/com/yandex/div/gradle/PublicationType.kt":"divkit/public/client/android/buildSrc/src/main/java/com/yandex/div/gradle/PublicationType.kt",
+  "client/android/buildSrc/src/main/java/com/yandex/div/gradle/Utils.kt":"divkit/public/client/android/buildSrc/src/main/java/com/yandex/div/gradle/Utils.kt",
   "client/android/buildSrc/src/main/java/com/yandex/div/gradle/Version.kt":"divkit/public/client/android/buildSrc/src/main/java/com/yandex/div/gradle/Version.kt",
   "client/android/coil/build.gradle":"divkit/public/client/android/coil/build.gradle",
   "client/android/coil/jacoco.excludes":"divkit/public/client/android/coil/jacoco.excludes",
