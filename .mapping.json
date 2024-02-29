@@ -15087,6 +15087,7 @@
   "test_data/regression_test_data/auto-ellipsize.json":"divkit/public/test_data/regression_test_data/auto-ellipsize.json",
   "test_data/regression_test_data/button_actions.json":"divkit/public/test_data/regression_test_data/button_actions.json",
   "test_data/regression_test_data/container/aspect.json":"divkit/public/test_data/regression_test_data/container/aspect.json",
+  "test_data/regression_test_data/container/item_builder.json":"divkit/public/test_data/regression_test_data/container/item_builder.json",
   "test_data/regression_test_data/currency_input_mask.json":"divkit/public/test_data/regression_test_data/currency_input_mask.json",
   "test_data/regression_test_data/custom-card.json":"divkit/public/test_data/regression_test_data/custom-card.json",
   "test_data/regression_test_data/custom-container.json":"divkit/public/test_data/regression_test_data/custom-container.json",
