@@ -1430,6 +1430,7 @@
   "client/android/divkit-demo-app/src/main/assets/div2-perf/news-without-templates.json":"divkit/public/client/android/divkit-demo-app/src/main/assets/div2-perf/news-without-templates.json",
   "client/android/divkit-demo-app/src/main/assets/div2-perf/rebind-multiple-structure-changes.json":"divkit/public/client/android/divkit-demo-app/src/main/assets/div2-perf/rebind-multiple-structure-changes.json",
   "client/android/divkit-demo-app/src/main/assets/div2-perf/rebind-no-structure-changes.json":"divkit/public/client/android/divkit-demo-app/src/main/assets/div2-perf/rebind-no-structure-changes.json",
+  "client/android/divkit-demo-app/src/main/assets/div2-perf/rebind-original-layout.json":"divkit/public/client/android/divkit-demo-app/src/main/assets/div2-perf/rebind-original-layout.json",
   "client/android/divkit-demo-app/src/main/assets/div2-perf/rebind-single-structure-change.json":"divkit/public/client/android/divkit-demo-app/src/main/assets/div2-perf/rebind-single-structure-change.json",
   "client/android/divkit-demo-app/src/main/assets/div2-perf/state-benchmark-multiple-change.json":"divkit/public/client/android/divkit-demo-app/src/main/assets/div2-perf/state-benchmark-multiple-change.json",
   "client/android/divkit-demo-app/src/main/assets/div2-perf/state-benchmark-single-change.json":"divkit/public/client/android/divkit-demo-app/src/main/assets/div2-perf/state-benchmark-single-change.json",
