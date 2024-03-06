@@ -14597,7 +14597,6 @@
   "json-builder/typescript/.prettierignore":"divkit/public/json-builder/typescript/.prettierignore",
   "json-builder/typescript/.prettierrc.js":"divkit/public/json-builder/typescript/.prettierrc.js",
   "json-builder/typescript/README.md":"divkit/public/json-builder/typescript/README.md",
-  "json-builder/typescript/README.ru.md":"divkit/public/json-builder/typescript/README.ru.md",
   "json-builder/typescript/ci/.npmrc":"divkit/public/json-builder/typescript/ci/.npmrc",
   "json-builder/typescript/ci/auth.js":"divkit/public/json-builder/typescript/ci/auth.js",
   "json-builder/typescript/ci/checks.js":"divkit/public/json-builder/typescript/ci/checks.js",
