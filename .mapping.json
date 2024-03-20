@@ -14472,6 +14472,7 @@
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/Action.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/Action.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionArrayInsertValue.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionArrayInsertValue.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionArrayRemoveValue.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionArrayRemoveValue.kt",
+  "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionClearFocus.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionClearFocus.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionCopyToClipboard.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionCopyToClipboard.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionCopyToClipboardContent.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionCopyToClipboardContent.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionFocusElement.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionFocusElement.kt",

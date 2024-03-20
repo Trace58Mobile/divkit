@@ -18,7 +18,7 @@ import kotlin.collections.List
 import kotlin.collections.Map
 
 /**
- * Possible values: [ActionArrayInsertValue], [ActionArrayRemoveValue], [ActionSetVariable], [ActionFocusElement], [ActionCopyToClipboard].
+ * Possible values: [ActionArrayInsertValue], [ActionArrayRemoveValue], [ActionSetVariable], [ActionFocusElement], [ActionClearFocus], [ActionCopyToClipboard].
  */
 @Generated
 sealed interface ActionTyped
