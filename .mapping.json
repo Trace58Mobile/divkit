@@ -15133,6 +15133,7 @@
   "test_data/regression_test_data/action_animation/button_press_action_animations.json":"divkit/public/test_data/regression_test_data/action_animation/button_press_action_animations.json",
   "test_data/regression_test_data/action_animation/image_loading_animation.json":"divkit/public/test_data/regression_test_data/action_animation/image_loading_animation.json",
   "test_data/regression_test_data/action_animation/nested_change_bounds.json":"divkit/public/test_data/regression_test_data/action_animation/nested_change_bounds.json",
+  "test_data/regression_test_data/actions/clear-focus.json":"divkit/public/test_data/regression_test_data/actions/clear-focus.json",
   "test_data/regression_test_data/actions/copy-to-clipboard.json":"divkit/public/test_data/regression_test_data/actions/copy-to-clipboard.json",
   "test_data/regression_test_data/actions/focus-element-mobile.json":"divkit/public/test_data/regression_test_data/actions/focus-element-mobile.json",
   "test_data/regression_test_data/actions/focus-element.json":"divkit/public/test_data/regression_test_data/actions/focus-element.json",
