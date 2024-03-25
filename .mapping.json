@@ -9636,6 +9636,7 @@
   "client/ios/DivKitExtensions/Shimmer/ShimmerImagePreviewExtensions.swift":"divkit/public/client/ios/DivKitExtensions/Shimmer/ShimmerImagePreviewExtensions.swift",
   "client/ios/DivKitExtensions/Shimmer/ShimmerStyle.swift":"divkit/public/client/ios/DivKitExtensions/Shimmer/ShimmerStyle.swift",
   "client/ios/DivKitExtensions/Shimmer/ShimmerView.swift":"divkit/public/client/ios/DivKitExtensions/Shimmer/ShimmerView.swift",
+  "client/ios/DivKitExtensions/Shimmer/ShimmerViewProvider.swift":"divkit/public/client/ios/DivKitExtensions/Shimmer/ShimmerViewProvider.swift",
   "client/ios/DivKitExtensions/SizeProvider/SizeProviderBlock+UIViewRenderable.swift":"divkit/public/client/ios/DivKitExtensions/SizeProvider/SizeProviderBlock+UIViewRenderable.swift",
   "client/ios/DivKitExtensions/SizeProvider/SizeProviderBlock.swift":"divkit/public/client/ios/DivKitExtensions/SizeProvider/SizeProviderBlock.swift",
   "client/ios/DivKitExtensions/SizeProvider/SizeProviderExtensionHandler.swift":"divkit/public/client/ios/DivKitExtensions/SizeProvider/SizeProviderExtensionHandler.swift",
