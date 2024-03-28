@@ -9395,6 +9395,7 @@
   "client/ios/DivKit/Timers/DivTimerController.swift":"divkit/public/client/ios/DivKit/Timers/DivTimerController.swift",
   "client/ios/DivKit/Timers/DivTimerStorage.swift":"divkit/public/client/ios/DivKit/Timers/DivTimerStorage.swift",
   "client/ios/DivKit/Timers/TimeIntervalMeasuring.swift":"divkit/public/client/ios/DivKit/Timers/TimeIntervalMeasuring.swift",
+  "client/ios/DivKit/Tooltips/DivTooltipViewFactory.swift":"divkit/public/client/ios/DivKit/Tooltips/DivTooltipViewFactory.swift",
   "client/ios/DivKit/Variables/DivTriggersStorage.swift":"divkit/public/client/ios/DivKit/Variables/DivTriggersStorage.swift",
   "client/ios/DivKit/Variables/DivVariableName.swift":"divkit/public/client/ios/DivKit/Variables/DivVariableName.swift",
   "client/ios/DivKit/Variables/DivVariableStorage.swift":"divkit/public/client/ios/DivKit/Variables/DivVariableStorage.swift",
