@@ -15317,6 +15317,7 @@
   "test_data/regression_test_data/indicator_shapes.json":"divkit/public/test_data/regression_test_data/indicator_shapes.json",
   "test_data/regression_test_data/input.json":"divkit/public/test_data/regression_test_data/input.json",
   "test_data/regression_test_data/input_inside_pager.json":"divkit/public/test_data/regression_test_data/input_inside_pager.json",
+  "test_data/regression_test_data/input_is_enabled.json":"divkit/public/test_data/regression_test_data/input_is_enabled.json",
   "test_data/regression_test_data/input_password.json":"divkit/public/test_data/regression_test_data/input_password.json",
   "test_data/regression_test_data/logging.json":"divkit/public/test_data/regression_test_data/logging.json",
   "test_data/regression_test_data/long_tap.json":"divkit/public/test_data/regression_test_data/long_tap.json",
