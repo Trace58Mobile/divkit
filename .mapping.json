@@ -14655,6 +14655,7 @@
   "json-builder/kotlin/src/main/kotlin/divkit/dsl/core/Resolution.kt":"divkit/public/json-builder/kotlin/src/main/kotlin/divkit/dsl/core/Resolution.kt",
   "json-builder/kotlin/src/main/kotlin/divkit/dsl/core/Supplements.kt":"divkit/public/json-builder/kotlin/src/main/kotlin/divkit/dsl/core/Supplements.kt",
   "json-builder/kotlin/src/main/kotlin/divkit/dsl/scope/DivScope.kt":"divkit/public/json-builder/kotlin/src/main/kotlin/divkit/dsl/scope/DivScope.kt",
+  "json-builder/kotlin/src/main/kotlin/divkit/dsl/scope/EmptyScope.kt":"divkit/public/json-builder/kotlin/src/main/kotlin/divkit/dsl/scope/EmptyScope.kt",
   "json-builder/kotlin/src/main/kotlin/divkit/dsl/scope/TemplateScope.kt":"divkit/public/json-builder/kotlin/src/main/kotlin/divkit/dsl/scope/TemplateScope.kt",
   "json-builder/kotlin/src/test/kotlin/com/yandex/div/dsl/CardWithTemplatesTest.kt":"divkit/public/json-builder/kotlin/src/test/kotlin/com/yandex/div/dsl/CardWithTemplatesTest.kt",
   "json-builder/kotlin/src/test/kotlin/com/yandex/div/dsl/DistrictCardTest.kt":"divkit/public/json-builder/kotlin/src/test/kotlin/com/yandex/div/dsl/DistrictCardTest.kt",
