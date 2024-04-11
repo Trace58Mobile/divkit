@@ -9234,6 +9234,7 @@
   "client/ios/DivKit/Expressions/CalcExpression/AnyCalcExpression.swift":"divkit/public/client/ios/DivKit/Expressions/CalcExpression/AnyCalcExpression.swift",
   "client/ios/DivKit/Expressions/CalcExpression/CalcExpression.swift":"divkit/public/client/ios/DivKit/Expressions/CalcExpression/CalcExpression.swift",
   "client/ios/DivKit/Expressions/CalcExpression/CalcExpressionError.swift":"divkit/public/client/ios/DivKit/Expressions/CalcExpression/CalcExpressionError.swift",
+  "client/ios/DivKit/Expressions/CalcExpression/CalcExpressionSymbol.swift":"divkit/public/client/ios/DivKit/Expressions/CalcExpression/CalcExpressionSymbol.swift",
   "client/ios/DivKit/Expressions/CalcExpression/Value.swift":"divkit/public/client/ios/DivKit/Expressions/CalcExpression/Value.swift",
   "client/ios/DivKit/Expressions/Expression.swift":"divkit/public/client/ios/DivKit/Expressions/Expression.swift",
   "client/ios/DivKit/Expressions/ExpressionError.swift":"divkit/public/client/ios/DivKit/Expressions/ExpressionError.swift",
