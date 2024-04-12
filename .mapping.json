@@ -530,6 +530,7 @@
   "client/android/div-core/src/main/java/com/yandex/div/core/CompositeDisposable.kt":"divkit/public/client/android/div-core/src/main/java/com/yandex/div/core/CompositeDisposable.kt",
   "client/android/div-core/src/main/java/com/yandex/div/core/Disposable.kt":"divkit/public/client/android/div-core/src/main/java/com/yandex/div/core/Disposable.kt",
   "client/android/div-core/src/main/java/com/yandex/div/core/ObserverList.java":"divkit/public/client/android/div-core/src/main/java/com/yandex/div/core/ObserverList.java",
+  "client/android/div-core/src/main/java/com/yandex/div/core/annotations/InternalApi.kt":"divkit/public/client/android/div-core/src/main/java/com/yandex/div/core/annotations/InternalApi.kt",
   "client/android/div-core/src/main/java/com/yandex/div/core/annotations/Mockable.kt":"divkit/public/client/android/div-core/src/main/java/com/yandex/div/core/annotations/Mockable.kt",
   "client/android/div-core/src/main/java/com/yandex/div/core/annotations/PublicApi.kt":"divkit/public/client/android/div-core/src/main/java/com/yandex/div/core/annotations/PublicApi.kt",
   "client/android/div-core/src/main/java/com/yandex/div/core/font/DivTypefaceProvider.java":"divkit/public/client/android/div-core/src/main/java/com/yandex/div/core/font/DivTypefaceProvider.java",
