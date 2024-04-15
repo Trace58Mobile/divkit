@@ -1015,6 +1015,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/util/SafeAlertDialogBuilder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/SafeAlertDialogBuilder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/SafePopupWindow.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/SafePopupWindow.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/SparseArrays.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/SparseArrays.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/util/SynchronizedWeakHashMap.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/SynchronizedWeakHashMap.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/TypeConverter.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/TypeConverter.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/Views.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/Views.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/mask/BaseInputMask.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/mask/BaseInputMask.kt",
