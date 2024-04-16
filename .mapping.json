@@ -11961,6 +11961,8 @@
   "client/web/divkit/src/components/indicator/Indicator.svelte":"divkit/public/client/web/divkit/src/components/indicator/Indicator.svelte",
   "client/web/divkit/src/components/input/Input.module.css":"divkit/public/client/web/divkit/src/components/input/Input.module.css",
   "client/web/divkit/src/components/input/Input.svelte":"divkit/public/client/web/divkit/src/components/input/Input.svelte",
+  "client/web/divkit/src/components/menu/Menu.module.css":"divkit/public/client/web/divkit/src/components/menu/Menu.module.css",
+  "client/web/divkit/src/components/menu/Menu.svelte":"divkit/public/client/web/divkit/src/components/menu/Menu.svelte",
   "client/web/divkit/src/components/pager/Pager.module.css":"divkit/public/client/web/divkit/src/components/pager/Pager.module.css",
   "client/web/divkit/src/components/pager/Pager.svelte":"divkit/public/client/web/divkit/src/components/pager/Pager.svelte",
   "client/web/divkit/src/components/select/Select.module.css":"divkit/public/client/web/divkit/src/components/select/Select.module.css",
