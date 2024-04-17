@@ -16095,6 +16095,7 @@
   "test_data/ui_test_data/focus/snapshot_with_focused_border.json":"divkit/public/test_data/ui_test_data/focus/snapshot_with_focused_border.json",
   "test_data/ui_test_data/input/div_input_email.json":"divkit/public/test_data/ui_test_data/input/div_input_email.json",
   "test_data/ui_test_data/input/div_input_highlight.json":"divkit/public/test_data/ui_test_data/input/div_input_highlight.json",
+  "test_data/ui_test_data/input/div_input_is_enabled.json":"divkit/public/test_data/ui_test_data/input/div_input_is_enabled.json",
   "test_data/ui_test_data/input/div_input_multi_line_text.json":"divkit/public/test_data/ui_test_data/input/div_input_multi_line_text.json",
   "test_data/ui_test_data/input/div_input_number.json":"divkit/public/test_data/ui_test_data/input/div_input_number.json",
   "test_data/ui_test_data/input/div_input_phone.json":"divkit/public/test_data/ui_test_data/input/div_input_phone.json",
