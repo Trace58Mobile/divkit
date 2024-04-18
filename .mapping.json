@@ -1131,6 +1131,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivViewVisitor.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivViewVisitor.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivWrapLayout.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/DivWrapLayout.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/LoadableImage.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/LoadableImage.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/MediaReleaseViewVisitor.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/MediaReleaseViewVisitor.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ParentScrollRestrictor.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ParentScrollRestrictor.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ReleaseUtils.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ReleaseUtils.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ReleaseViewVisitor.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ReleaseViewVisitor.kt",
