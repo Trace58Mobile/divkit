@@ -15151,6 +15151,7 @@
   "test_data/expression_test_data/operations_mod_number.json":"divkit/public/test_data/expression_test_data/operations_mod_number.json",
   "test_data/expression_test_data/operations_mul_integer.json":"divkit/public/test_data/expression_test_data/operations_mul_integer.json",
   "test_data/expression_test_data/operations_mul_number.json":"divkit/public/test_data/expression_test_data/operations_mul_number.json",
+  "test_data/expression_test_data/operations_sign.json":"divkit/public/test_data/expression_test_data/operations_sign.json",
   "test_data/expression_test_data/operations_sub_integer.json":"divkit/public/test_data/expression_test_data/operations_sub_integer.json",
   "test_data/expression_test_data/operations_sub_number.json":"divkit/public/test_data/expression_test_data/operations_sub_number.json",
   "test_data/expression_test_data/operations_sum_integer.json":"divkit/public/test_data/expression_test_data/operations_sum_integer.json",
