@@ -9709,7 +9709,6 @@
   "client/ios/DivKitExtensions/ExtensionHandlers/PinchToZoomExtensionHandler.swift":"divkit/public/client/ios/DivKitExtensions/ExtensionHandlers/PinchToZoomExtensionHandler.swift",
   "client/ios/DivKitExtensions/ExtensionHandlers/TextExtensionHandler.swift":"divkit/public/client/ios/DivKitExtensions/ExtensionHandlers/TextExtensionHandler.swift",
   "client/ios/DivKitExtensions/ExtensionHandlers/VideoDurationExtensionHandler.swift":"divkit/public/client/ios/DivKitExtensions/ExtensionHandlers/VideoDurationExtensionHandler.swift",
-  "client/ios/DivKitExtensions/Shimmer/DefaultShimmerViewFactory.swift":"divkit/public/client/ios/DivKitExtensions/Shimmer/DefaultShimmerViewFactory.swift",
   "client/ios/DivKitExtensions/Shimmer/ShimmerImagePreviewExtensions.swift":"divkit/public/client/ios/DivKitExtensions/Shimmer/ShimmerImagePreviewExtensions.swift",
   "client/ios/DivKitExtensions/Shimmer/ShimmerStyle.swift":"divkit/public/client/ios/DivKitExtensions/Shimmer/ShimmerStyle.swift",
   "client/ios/DivKitExtensions/Shimmer/ShimmerView.swift":"divkit/public/client/ios/DivKitExtensions/Shimmer/ShimmerView.swift",
