@@ -2,8 +2,29 @@ import Foundation
 
 import CommonCorePublic
 
-extension CalcExpression {
-  @usableFromInline
+enum ExpressionValueConverter {
+  static func cast<T>(_ anyValue: Any) -> T? {
+    if let value = anyValue as? T {
+      return value
+    }
+
+    var type: Any.Type = T.self
+    if let optionalType = type as? _Optional.Type {
+      type = optionalType.wrappedType
+    }
+    switch type {
+    case is String.Type:
+      return stringify(anyValue) as? T
+    case let numericType as _Numeric.Type:
+      if anyValue is Bool {
+        return nil
+      }
+      return (anyValue as? NSNumber).map { numericType.init(truncating: $0) as! T }
+    default:
+      return nil
+    }
+  }
+
   static func stringify(_ value: Any) -> String {
     switch value {
     case let bool as Bool:
@@ -45,6 +66,21 @@ private func formatValue(_ value: Any) -> String {
   case let string as String:
     "\"\(string)\""
   default:
-    CalcExpression.stringify(value)
+    ExpressionValueConverter.stringify(value)
   }
+}
+
+private protocol _Numeric {
+  init(truncating: NSNumber)
+}
+
+extension Int: _Numeric {}
+extension Double: _Numeric {}
+
+private protocol _Optional {
+  static var wrappedType: Any.Type { get }
+}
+
+extension Optional: _Optional {
+  fileprivate static var wrappedType: Any.Type { Wrapped.self }
 }
