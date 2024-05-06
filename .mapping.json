@@ -9386,7 +9386,6 @@
   "client/ios/DivKit/Patches/DivPatchProvider.swift":"divkit/public/client/ios/DivKit/Patches/DivPatchProvider.swift",
   "client/ios/DivKit/RawDivData.swift":"divkit/public/client/ios/DivKit/RawDivData.swift",
   "client/ios/DivKit/RunLoopCardUpdateAggregator.swift":"divkit/public/client/ios/DivKit/RunLoopCardUpdateAggregator.swift",
-  "client/ios/DivKit/States/DivStateInterceptor.swift":"divkit/public/client/ios/DivKit/States/DivStateInterceptor.swift",
   "client/ios/DivKit/States/DivStateLifetime.swift":"divkit/public/client/ios/DivKit/States/DivStateLifetime.swift",
   "client/ios/DivKit/States/DivStateManagement.swift":"divkit/public/client/ios/DivKit/States/DivStateManagement.swift",
   "client/ios/DivKit/States/DivStateManager.swift":"divkit/public/client/ios/DivKit/States/DivStateManager.swift",
