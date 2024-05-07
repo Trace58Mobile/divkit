@@ -15485,6 +15485,8 @@
   "test_data/regression_test_data/rebind/container/un_removed.json":"divkit/public/test_data/regression_test_data/rebind/container/un_removed.json",
   "test_data/regression_test_data/rebind/container/un_replaced_text.json":"divkit/public/test_data/regression_test_data/rebind/container/un_replaced_text.json",
   "test_data/regression_test_data/rebind/container/un_size_change.json":"divkit/public/test_data/regression_test_data/rebind/container/un_size_change.json",
+  "test_data/regression_test_data/rebind/custom/custom-container-rebound.json":"divkit/public/test_data/regression_test_data/rebind/custom/custom-container-rebound.json",
+  "test_data/regression_test_data/rebind/custom/custom-container.json":"divkit/public/test_data/regression_test_data/rebind/custom/custom-container.json",
   "test_data/regression_test_data/rebind/gallery/added.json":"divkit/public/test_data/regression_test_data/rebind/gallery/added.json",
   "test_data/regression_test_data/rebind/gallery/removed.json":"divkit/public/test_data/regression_test_data/rebind/gallery/removed.json",
   "test_data/regression_test_data/rebind/gallery/replaced_text.json":"divkit/public/test_data/regression_test_data/rebind/gallery/replaced_text.json",
