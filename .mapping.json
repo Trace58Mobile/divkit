@@ -1161,6 +1161,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ParentScrollRestrictor.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ParentScrollRestrictor.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ReleaseUtils.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ReleaseUtils.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ReleaseViewVisitor.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/widgets/ReleaseViewVisitor.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/view2/drawable/NoOpDrawable.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/drawable/NoOpDrawable.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/drawable/ScaleDrawable.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/drawable/ScaleDrawable.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/errors/ErrorCollector.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/errors/ErrorCollector.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/errors/ErrorCollectors.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/errors/ErrorCollectors.kt",
