@@ -14557,6 +14557,7 @@
   "compat_data/div-text.json":"divkit/public/compat_data/div-text.json",
   "compat_data/div-video.json":"divkit/public/compat_data/div-video.json",
   "compat_data/expressions.json":"divkit/public/compat_data/expressions.json",
+  "compat_data/extensions.json":"divkit/public/compat_data/extensions.json",
   "compat_data/methods.json":"divkit/public/compat_data/methods.json",
   "compat_data/other.json":"divkit/public/compat_data/other.json",
   "compat_data/rtl.json":"divkit/public/compat_data/rtl.json",
