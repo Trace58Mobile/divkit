@@ -5,18 +5,20 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as path;
 
-/// Modified [LocalFileComparator] for golden tests on CI.
+/// Enhanced [LocalFileComparator].
+///
+/// Can be used for basic golden tests CI setup.
 ///
 /// Differences:
 ///
 ///  1. Adds this Wiki page to error output
-///     https://wiki.yandex-team.ru/taxi/backend/logistics/pro-mobile/cargo-v-platforme/prorabotka-golden-testov/how-to-golden-test/
+///     https://nda.ya.ru/t/sRTKjxUm74yiwQ
 ///
 ///  2. When adding new test (that didn't have expectations yet), instead of just failing,
 ///     will produce failure output, to be able to use them as new expectations.
 ///
-class CIFileComparator extends LocalFileComparator {
-  CIFileComparator(String testFile)
+class EnhancedLocalFileComparator extends LocalFileComparator {
+  EnhancedLocalFileComparator(String testFile)
       : _path = _getPath(null),
         super(Uri.parse(testFile));
 
@@ -28,8 +30,7 @@ class CIFileComparator extends LocalFileComparator {
   static path.Context _getPath(path.Style? style) =>
       path.Context(style: style ?? path.Style.platform);
 
-  static const _wikiPageLink =
-      'https://wiki.yandex-team.ru/taxi/backend/logistics/pro-mobile/cargo-v-platforme/prorabotka-golden-testov/how-to-golden-test/';
+  static const _infoLink = 'https://nda.ya.ru/t/sRTKjxUm74yiwQ';
 
   @override
   Future<bool> compare(Uint8List imageBytes, Uri golden) async {
@@ -48,7 +49,7 @@ class CIFileComparator extends LocalFileComparator {
           },
           error: 'No expectations provided. This may be a new test. '
               'If this is an expected result, you will need to update the expetations. '
-              'Check $_wikiPageLink',
+              'Check $_infoLink',
         ),
         golden,
         basedir,
@@ -69,7 +70,7 @@ class CIFileComparator extends LocalFileComparator {
           passed: result.passed,
           diffs: result.diffs,
           error: '${result.error}\n'
-              'For useful info, check $_wikiPageLink',
+              'Check $_infoLink',
         ),
         golden,
         basedir,

@@ -4,8 +4,8 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:path/path.dart' as path_package;
 
-import 'models/snapshot_test_model.dart';
-import 'models/test_files.dart';
+import '../models/snapshot_test_model.dart';
+import '../models/test_files.dart';
 import 'skipped_tests.dart';
 import 'test_data_paths.dart';
 
