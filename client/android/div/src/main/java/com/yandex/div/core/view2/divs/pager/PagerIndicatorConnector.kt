@@ -1,9 +1,9 @@
-package com.yandex.div.core.view2.divs
+package com.yandex.div.core.view2.divs.pager
 
 import com.yandex.div.core.dagger.DivScope
 import com.yandex.div.core.view2.divs.widgets.DivPagerIndicatorView
 import com.yandex.div.core.view2.divs.widgets.DivPagerView
-import java.util.*
+import java.util.WeakHashMap
 import javax.inject.Inject
 
 @DivScope

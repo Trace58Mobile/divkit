@@ -1,4 +1,4 @@
-package com.yandex.div.core.view2.divs
+package com.yandex.div.core.view2.divs.gallery
 
 import android.view.View
 import androidx.core.view.ViewCompat
@@ -7,7 +7,6 @@ import androidx.recyclerview.widget.OrientationHelper
 import androidx.recyclerview.widget.PagerSnapHelper
 import androidx.recyclerview.widget.RecyclerView
 import com.yandex.div.core.util.isLayoutRtl
-import com.yandex.div.core.view2.divs.gallery.DivGalleryItemHelper
 
 internal class PagerSnapStartHelper(var itemSpacing: Int) : PagerSnapHelper() {
     private var _verticalHelper: OrientationHelper? = null

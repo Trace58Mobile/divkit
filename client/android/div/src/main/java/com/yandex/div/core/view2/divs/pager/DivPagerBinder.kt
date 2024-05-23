@@ -1,9 +1,9 @@
-package com.yandex.div.core.view2.divs
+package com.yandex.div.core.view2.divs.pager
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.util.SparseArray
 import android.view.View
-import android.view.ViewGroup
 import androidx.core.view.children
 import androidx.core.view.doOnPreDraw
 import androidx.core.view.get
@@ -29,18 +29,29 @@ import com.yandex.div.core.view2.DivBinder
 import com.yandex.div.core.view2.DivViewBinder
 import com.yandex.div.core.view2.DivViewCreator
 import com.yandex.div.core.view2.animations.DivComparator
+import com.yandex.div.core.view2.divs.DivActionBinder
+import com.yandex.div.core.view2.divs.DivBaseBinder
+import com.yandex.div.core.view2.divs.DivCollectionAdapterHelper
+import com.yandex.div.core.view2.divs.DivPatchableAdapterHelper
+import com.yandex.div.core.view2.divs.ReleasingViewPool
+import com.yandex.div.core.view2.divs.dpToPxF
+import com.yandex.div.core.view2.divs.hasSightActions
+import com.yandex.div.core.view2.divs.toPxF
 import com.yandex.div.core.view2.divs.widgets.DivPagerView
 import com.yandex.div.core.view2.divs.widgets.ParentScrollRestrictor
 import com.yandex.div.core.view2.divs.widgets.ReleaseUtils.releaseAndRemoveChildren
 import com.yandex.div.core.view2.reuse.util.tryRebindRecycleContainerChildren
 import com.yandex.div.core.widget.makeUnspecifiedSpec
 import com.yandex.div.internal.KAssert
+import com.yandex.div.internal.core.DivItemBuilderResult
+import com.yandex.div.internal.core.build
 import com.yandex.div.internal.core.nonNullItems
 import com.yandex.div.internal.widget.DivLayoutParams
 import com.yandex.div.internal.widget.FrameContainerLayout
 import com.yandex.div.internal.widget.PageItemDecoration
 import com.yandex.div.json.expressions.ExpressionResolver
 import com.yandex.div2.Div
+import com.yandex.div2.DivCollectionItemBuilder
 import com.yandex.div2.DivPager
 import com.yandex.div2.DivPagerLayoutMode
 import javax.inject.Inject
@@ -73,8 +84,8 @@ internal class DivPagerBinder @Inject constructor(
         val resolver = context.expressionResolver
         val oldDiv = view.div
         if (div === oldDiv) {
-            val adapter = view.viewPager.adapter as PagerAdapter
-            if (!adapter.applyPatch(view.getRecyclerView(), divPatchCache)) {
+            val adapter = view.viewPager.adapter as? PagerPatchableAdapter ?: return
+            if (!adapter.applyPatch(view.getRecyclerView(), divPatchCache, context)) {
                 adapter.notifyItemRangeChanged(0, adapter.itemCount)
             }
             return
@@ -100,23 +111,21 @@ internal class DivPagerBinder @Inject constructor(
             }
             divItems = newDivItems
         }
-        view.viewPager.adapter = PagerAdapter(
-            divs = divItems,
-            bindingContext = context,
-            divBinder = divBinder.get(),
-            translationBinder = { holder: PagerViewHolder, position: Int ->
-                pageTranslations[position]?.let {
-                    if (div.orientation.evaluate(resolver) == DivPager.Orientation.HORIZONTAL) {
-                        holder.itemView.translationX = it
-                    } else {
-                        holder.itemView.translationY = it
-                    }
+        val translationBinder: (PagerViewHolder, Int) -> Unit = { holder, position ->
+            pageTranslations[position]?.let {
+                if (div.orientation.evaluate(resolver) == DivPager.Orientation.HORIZONTAL) {
+                    holder.itemView.translationX = it
+                } else {
+                    holder.itemView.translationY = it
                 }
-            },
-            viewCreator = viewCreator,
-            path = path,
-            accessibilityEnabled = a11yEnabled,
-        )
+            }
+        }
+        val itemBuilder = div.itemBuilder
+        view.viewPager.adapter = if (div.items != null || itemBuilder == null) {
+            PagerPatchableAdapter(divItems, context, divBinder.get(), translationBinder, viewCreator, path, a11yEnabled)
+        } else {
+            PagerCollectionAdapter(itemBuilder, context, divBinder.get(), translationBinder, viewCreator, path, a11yEnabled)
+        }
 
         val reusableObserver = { _: Any ->
             applyDecorations(view, div, resolver)
@@ -147,7 +156,7 @@ internal class DivPagerBinder @Inject constructor(
             } else {
                 ViewPager2.ORIENTATION_VERTICAL
             }
-            (view.viewPager.adapter as PagerAdapter).orientation = view.orientation
+            (view.viewPager.adapter as DivPagerAdapter<*>).orientation = view.orientation
 
             updatePageTransformer(view, div, resolver, pageTranslations)
             applyDecorations(view, div, resolver)
@@ -516,39 +525,47 @@ internal class DivPagerBinder @Inject constructor(
         }
     }
 
-    private class PagerAdapter(
+    private class PagerPatchableAdapter(
         divs: List<Div>,
         private val bindingContext: BindingContext,
-        private val divBinder: DivBinder,
-        private val translationBinder: (holder: PagerViewHolder, position: Int) -> Unit,
-        private val viewCreator: DivViewCreator,
+        divBinder: DivBinder,
+        translationBinder: (holder: PagerViewHolder, position: Int) -> Unit,
+        viewCreator: DivViewCreator,
         private val path: DivStatePath,
-        private val accessibilityEnabled: Boolean,
-    ) : DivPatchableAdapter<PagerViewHolder>(divs, bindingContext) {
+        accessibilityEnabled: Boolean,
+    ) : DivPagerAdapter<Div>(divs, bindingContext, divBinder, translationBinder, viewCreator, accessibilityEnabled),
+        DivPatchableAdapterHelper<PagerViewHolder> {
 
-        override val subscriptions = mutableListOf<Disposable>()
-
-        var orientation = ViewPager2.ORIENTATION_HORIZONTAL
-
-        override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): PagerViewHolder {
-            val view = PageLayout(bindingContext.divView.context) { orientation }
-            view.layoutParams =
-                ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
-
-            return PagerViewHolder(bindingContext, view, divBinder, viewCreator, accessibilityEnabled)
+        override fun PagerViewHolder.bindItem(position: Int) {
+            bind(bindingContext, items[position], path, position)
         }
-
-        override fun getItemCount() = items.size
-
-        override fun onBindViewHolder(holder: PagerViewHolder, position: Int) {
-            val div = items[position]
-            holder.bind(bindingContext, div, path, position)
-            translationBinder.invoke(holder, position)
-        }
-
     }
 
-    private class PageLayout(
+    internal class PagerCollectionAdapter(
+        itemBuilder: DivCollectionItemBuilder,
+        private val bindingContext: BindingContext,
+        divBinder: DivBinder,
+        translationBinder: (holder: PagerViewHolder, position: Int) -> Unit,
+        viewCreator: DivViewCreator,
+        private val path: DivStatePath,
+        accessibilityEnabled: Boolean,
+    ) : DivPagerAdapter<DivItemBuilderResult>(
+        itemBuilder.build(bindingContext.expressionResolver),
+        bindingContext,
+        divBinder,
+        translationBinder,
+        viewCreator,
+        accessibilityEnabled,
+    ), DivCollectionAdapterHelper<PagerViewHolder> {
+
+        override fun PagerViewHolder.bindItem(position: Int) {
+            val item = visibleItems[position]
+            bind(BindingContext(bindingContext.divView, item.expressionResolver), item.div, path, position)
+        }
+    }
+
+    @SuppressLint("ViewConstructor")
+    internal class PageLayout(
         context: Context,
         private val orientationProvider: () -> Int
     ) : FrameContainerLayout(context) {
@@ -579,7 +596,7 @@ internal class DivPagerBinder @Inject constructor(
         }
     }
 
-    private class PagerViewHolder(
+    internal class PagerViewHolder(
         bindingContext: BindingContext,
         val frameLayout: PageLayout,
         private val divBinder: DivBinder,

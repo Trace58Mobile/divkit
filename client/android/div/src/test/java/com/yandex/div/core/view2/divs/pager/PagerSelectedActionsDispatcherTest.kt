@@ -1,9 +1,12 @@
-package com.yandex.div.core.view2.divs
+package com.yandex.div.core.view2.divs.pager
 
 import androidx.test.core.app.ApplicationProvider
 import androidx.viewpager2.widget.ViewPager2
 import com.yandex.div.core.view2.BindingContext
 import com.yandex.div.core.view2.Div2View
+import com.yandex.div.core.view2.divs.DivActionBinder
+import com.yandex.div.core.view2.divs.UnitTestData
+import com.yandex.div.core.view2.divs.divView
 import com.yandex.div.json.expressions.ExpressionResolver
 import com.yandex.div2.DivAction
 import com.yandex.div2.DivPager

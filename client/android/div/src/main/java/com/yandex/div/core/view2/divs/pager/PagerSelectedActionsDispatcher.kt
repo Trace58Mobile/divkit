@@ -1,10 +1,11 @@
-package com.yandex.div.core.view2.divs
+package com.yandex.div.core.view2.divs.pager
 
 import androidx.annotation.VisibleForTesting
 import androidx.recyclerview.widget.RecyclerView
 import androidx.viewpager2.widget.ViewPager2
 import com.yandex.div.core.DivActionHandler.DivActionReason
 import com.yandex.div.core.view2.BindingContext
+import com.yandex.div.core.view2.divs.DivActionBinder
 import com.yandex.div.internal.KLog
 import com.yandex.div2.Div
 import com.yandex.div2.DivPager
