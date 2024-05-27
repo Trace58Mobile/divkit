@@ -13127,6 +13127,7 @@
   "client/web/divkit/src/expressions/utils.ts":"divkit/public/client/web/divkit/src/expressions/utils.ts",
   "client/web/divkit/src/expressions/variable.ts":"divkit/public/client/web/divkit/src/expressions/variable.ts",
   "client/web/divkit/src/expressions/walk.ts":"divkit/public/client/web/divkit/src/expressions/walk.ts",
+  "client/web/divkit/src/extensions/gesture.ts":"divkit/public/client/web/divkit/src/extensions/gesture.ts",
   "client/web/divkit/src/extensions/lottie.ts":"divkit/public/client/web/divkit/src/extensions/lottie.ts",
   "client/web/divkit/src/extensions/sizeProvider.ts":"divkit/public/client/web/divkit/src/extensions/sizeProvider.ts",
   "client/web/divkit/src/server.ts":"divkit/public/client/web/divkit/src/server.ts",
