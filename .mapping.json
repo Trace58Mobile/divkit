@@ -16529,6 +16529,7 @@
   "test_data/regression_test_data/pager/pager.json":"divkit/public/test_data/regression_test_data/pager/pager.json",
   "test_data/regression_test_data/pager/pager_default_item_states.json":"divkit/public/test_data/regression_test_data/pager/pager_default_item_states.json",
   "test_data/regression_test_data/pager/pager_infinite_scroll.json":"divkit/public/test_data/regression_test_data/pager/pager_infinite_scroll.json",
+  "test_data/regression_test_data/pager/pagers-with-page-transformation.json":"divkit/public/test_data/regression_test_data/pager/pagers-with-page-transformation.json",
   "test_data/regression_test_data/patch/container.json":"divkit/public/test_data/regression_test_data/patch/container.json",
   "test_data/regression_test_data/patch/gallery.json":"divkit/public/test_data/regression_test_data/patch/gallery.json",
   "test_data/regression_test_data/patch/grid.json":"divkit/public/test_data/regression_test_data/patch/grid.json",
