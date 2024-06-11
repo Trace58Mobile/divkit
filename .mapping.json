@@ -10148,6 +10148,7 @@
   "client/flutter/divkit/lib/src/utils/content_alignment_converters.dart":"divkit/public/client/flutter/divkit/lib/src/utils/content_alignment_converters.dart",
   "client/flutter/divkit/lib/src/utils/converters.dart":"divkit/public/client/flutter/divkit/lib/src/utils/converters.dart",
   "client/flutter/divkit/lib/src/utils/div_focus_node.dart":"divkit/public/client/flutter/divkit/lib/src/utils/div_focus_node.dart",
+  "client/flutter/divkit/lib/src/utils/div_scaling_model.dart":"divkit/public/client/flutter/divkit/lib/src/utils/div_scaling_model.dart",
   "client/flutter/divkit/lib/src/utils/duration_helper.dart":"divkit/public/client/flutter/divkit/lib/src/utils/duration_helper.dart",
   "client/flutter/divkit/lib/src/utils/parsing_utils.dart":"divkit/public/client/flutter/divkit/lib/src/utils/parsing_utils.dart",
   "client/flutter/divkit/lib/src/utils/provider.dart":"divkit/public/client/flutter/divkit/lib/src/utils/provider.dart",
