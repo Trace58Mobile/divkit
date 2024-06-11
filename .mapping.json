@@ -10346,6 +10346,7 @@
   "client/flutter/divkit/test/unit/clockwork_test.dart":"divkit/public/client/flutter/divkit/test/unit/clockwork_test.dart",
   "client/flutter/divkit/test/unit/expression_analyzer_test.dart":"divkit/public/client/flutter/divkit/test/unit/expression_analyzer_test.dart",
   "client/flutter/divkit/test/unit/models_test.dart":"divkit/public/client/flutter/divkit/test/unit/models_test.dart",
+  "client/flutter/divkit/test/unit/parsing_test.dart":"divkit/public/client/flutter/divkit/test/unit/parsing_test.dart",
   "client/flutter/divkit/test/unit/state_manager_test.dart":"divkit/public/client/flutter/divkit/test/unit/state_manager_test.dart",
   "client/flutter/divkit/test/unit/templating_test.dart":"divkit/public/client/flutter/divkit/test/unit/templating_test.dart",
   "client/flutter/divkit/test/unit/timer_test.dart":"divkit/public/client/flutter/divkit/test/unit/timer_test.dart",
