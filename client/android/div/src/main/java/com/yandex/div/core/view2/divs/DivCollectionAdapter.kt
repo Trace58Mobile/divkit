@@ -4,15 +4,12 @@ import androidx.recyclerview.widget.RecyclerView
 import com.yandex.div.core.downloader.DivPatchApply
 import com.yandex.div.core.downloader.DivPatchCache
 import com.yandex.div.core.view2.BindingContext
-import com.yandex.div.core.view2.divs.VisibilityAwareAdapter.Companion.getVisibility
-import com.yandex.div.core.view2.divs.VisibilityAwareAdapter.Companion.isVisible
-import com.yandex.div2.Div
+import com.yandex.div.internal.core.DivItemBuilderResult
+import com.yandex.div.internal.core.toDivItemBuilderResult
 
-internal interface DivPatchableAdapterHelper<VH: RecyclerView.ViewHolder> : DivAdapter<VH, Div> {
-
-    override val visibleDivs get() = visibleItems
-
-    override fun getItemDiv(position: Int) = items[position]
+internal abstract class DivCollectionAdapter<VH: RecyclerView.ViewHolder>(
+    items: List<DivItemBuilderResult>,
+) : VisibilityAwareAdapter<VH>(items) {
 
     fun applyPatch(
         recyclerView: RecyclerView?,
@@ -24,35 +21,35 @@ internal interface DivPatchableAdapterHelper<VH: RecyclerView.ViewHolder> : DivA
 
         val appliedToListPatchIds = mutableSetOf<String>()
         var index = 0
-        var activeIndex = 0
+        var visibleIndex = 0
 
         while (index < items.size) {
-            val childDiv = items[index]
-            val patchId = childDiv.value().id
+            val childItem = items[index]
+            val patchId = childItem.div.value().id
             val patchDivs = patchId?.let {
                 divPatchCache.getPatchDivListById(bindingContext.divView.dataTag, it)
             }
 
-            val isActive = visibilityMap[childDiv] == true
-
             if (patchDivs != null) {
                 items.removeAt(index)
-                if (isActive) {
-                    notifyItemRemoved(activeIndex)
+                if (childItem.isVisible) {
+                    notifyRawItemRemoved(visibleIndex)
                 }
 
-                items.addAll(index, patchDivs)
+                items.addAll(index, patchDivs.toDivItemBuilderResult(bindingContext.expressionResolver))
 
-                val activeItemsInserted = patchDivs.count { it.getVisibility(bindingContext).isVisible }
-                notifyItemRangeInserted(activeIndex, activeItemsInserted)
+                val activeItemsInserted = patchDivs.count {
+                    it.value().visibility.evaluate(bindingContext.expressionResolver).isVisible
+                }
+                notifyRawItemRangeInserted(visibleIndex, activeItemsInserted)
 
                 index += patchDivs.size - 1
-                activeIndex += activeItemsInserted - 1
+                visibleIndex += activeItemsInserted - 1
                 appliedToListPatchIds.add(patchId)
             }
 
-            if (isActive) {
-                activeIndex++
+            if (childItem.isVisible) {
+                visibleIndex++
             }
 
             index++
@@ -61,14 +58,14 @@ internal interface DivPatchableAdapterHelper<VH: RecyclerView.ViewHolder> : DivA
         // Apply patch inside items if needed
         patch.patches.keys.filter { it !in appliedToListPatchIds }.forEach { idToFind ->
             for (i in 0 until items.size) {
-                val childDiv = items[i]
+                val childDiv = items[i].div
                 divPatchApply.patchDivChild(
                     parentView = recyclerView ?: bindingContext.divView,
                     childDiv,
                     idToFind,
                     bindingContext.expressionResolver
                 )?.let { newDiv ->
-                    items[i] = newDiv
+                    items[i] = DivItemBuilderResult(newDiv, bindingContext.expressionResolver)
                     return@forEach
                 }
             }
@@ -76,6 +73,10 @@ internal interface DivPatchableAdapterHelper<VH: RecyclerView.ViewHolder> : DivA
 
         updateVisibleItems()
 
-        return appliedToListPatchIds.isNotEmpty()
+        if (appliedToListPatchIds.isEmpty()) return false
+
+        closeAllSubscription()
+        subscribeOnElements()
+        return true
     }
 }
