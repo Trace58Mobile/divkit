@@ -10372,6 +10372,7 @@
   "client/flutter/divkit/test/goldens/goldens/div-text.fixed-size-with-paddings.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-text.fixed-size-with-paddings.png",
   "client/flutter/divkit/test/goldens/goldens/div-text.font_feature_ranges.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-text.font_feature_ranges.png",
   "client/flutter/divkit/test/goldens/goldens/div-text.font_features.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-text.font_features.png",
+  "client/flutter/divkit/test/goldens/goldens/div-text.font_weight.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-text.font_weight.png",
   "client/flutter/divkit/test/goldens/goldens/div-text.gradient-background.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-text.gradient-background.png",
   "client/flutter/divkit/test/goldens/goldens/div-text.gradient-color-text.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-text.gradient-color-text.png",
   "client/flutter/divkit/test/goldens/goldens/div-text.images_hyphenation.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-text.images_hyphenation.png",
