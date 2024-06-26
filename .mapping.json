@@ -15712,6 +15712,8 @@
   "compat_data/div-image.json":"divkit/public/compat_data/div-image.json",
   "compat_data/div-input.json":"divkit/public/compat_data/div-input.json",
   "compat_data/div-pager.json":"divkit/public/compat_data/div-pager.json",
+  "compat_data/div-select.json":"divkit/public/compat_data/div-select.json",
+  "compat_data/div-slider.json":"divkit/public/compat_data/div-slider.json",
   "compat_data/div-tabs.json":"divkit/public/compat_data/div-tabs.json",
   "compat_data/div-text.json":"divkit/public/compat_data/div-text.json",
   "compat_data/div-video.json":"divkit/public/compat_data/div-video.json",
