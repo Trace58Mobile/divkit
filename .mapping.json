@@ -11163,6 +11163,7 @@
   "client/ios/LayoutKit/LayoutKit/Base/TextInputValidator.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Base/TextInputValidator.swift",
   "client/ios/LayoutKit/LayoutKit/Base/TimeMeasure.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Base/TimeMeasure.swift",
   "client/ios/LayoutKit/LayoutKit/Base/UILink.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Base/UILink.swift",
+  "client/ios/LayoutKit/LayoutKit/Base/UIViewExtensions.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Base/UIViewExtensions.swift",
   "client/ios/LayoutKit/LayoutKit/Binding.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Binding.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/AccessibilityContaining.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/AccessibilityContaining.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/ActionAnimation.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/ActionAnimation.swift",
