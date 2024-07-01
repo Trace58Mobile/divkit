@@ -11040,6 +11040,7 @@
   "client/ios/DivKitTests/DivBlockStateStorageTests.swift":"divkit/public/client/ios/DivKitTests/DivBlockStateStorageTests.swift",
   "client/ios/DivKitTests/DivDataParsingTests.swift":"divkit/public/client/ios/DivKitTests/DivDataParsingTests.swift",
   "client/ios/DivKitTests/DivDeserializationErrorsTests.swift":"divkit/public/client/ios/DivKitTests/DivDeserializationErrorsTests.swift",
+  "client/ios/DivKitTests/DivFontProviderTests.swift":"divkit/public/client/ios/DivKitTests/DivFontProviderTests.swift",
   "client/ios/DivKitTests/DivKitTests.swift":"divkit/public/client/ios/DivKitTests/DivKitTests.swift",
   "client/ios/DivKitTests/DivLastVisibleBoundsCacheTests.swift":"divkit/public/client/ios/DivKitTests/DivLastVisibleBoundsCacheTests.swift",
   "client/ios/DivKitTests/DivPersistentValuesStorageTests.swift":"divkit/public/client/ios/DivKitTests/DivPersistentValuesStorageTests.swift",
