@@ -13317,6 +13317,7 @@
   "client/web/divkit/src/expressions/funcs/strings.ts":"divkit/public/client/web/divkit/src/expressions/funcs/strings.ts",
   "client/web/divkit/src/expressions/globalVariablesController.ts":"divkit/public/client/web/divkit/src/expressions/globalVariablesController.ts",
   "client/web/divkit/src/expressions/json.ts":"divkit/public/client/web/divkit/src/expressions/json.ts",
+  "client/web/divkit/src/expressions/parserCache.ts":"divkit/public/client/web/divkit/src/expressions/parserCache.ts",
   "client/web/divkit/src/expressions/simpleUnescapeString.ts":"divkit/public/client/web/divkit/src/expressions/simpleUnescapeString.ts",
   "client/web/divkit/src/expressions/utils.ts":"divkit/public/client/web/divkit/src/expressions/utils.ts",
   "client/web/divkit/src/expressions/variable.ts":"divkit/public/client/web/divkit/src/expressions/variable.ts",
