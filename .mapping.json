@@ -10546,7 +10546,6 @@
   "client/ios/DivKit/Extensions/DivAppearanceTransitionExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivAppearanceTransitionExtensions.swift",
   "client/ios/DivKit/Extensions/DivAspectExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivAspectExtensions.swift",
   "client/ios/DivKit/Extensions/DivBackgroundExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivBackgroundExtensions.swift",
-  "client/ios/DivKit/Extensions/DivBase/BasePropertiesOptions.swift":"divkit/public/client/ios/DivKit/Extensions/DivBase/BasePropertiesOptions.swift",
   "client/ios/DivKit/Extensions/DivBase/DivBaseExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivBase/DivBaseExtensions.swift",
   "client/ios/DivKit/Extensions/DivChangeTransitionExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivChangeTransitionExtensions.swift",
   "client/ios/DivKit/Extensions/DivContainer/DivCollectionItemsBuilderExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivContainer/DivCollectionItemsBuilderExtensions.swift",
