@@ -10094,6 +10094,8 @@
   "client/flutter/divkit/lib/src/core/widgets/state/div_state_widget.dart":"divkit/public/client/flutter/divkit/lib/src/core/widgets/state/div_state_widget.dart",
   "client/flutter/divkit/lib/src/core/widgets/text/div_text_model.dart":"divkit/public/client/flutter/divkit/lib/src/core/widgets/text/div_text_model.dart",
   "client/flutter/divkit/lib/src/core/widgets/text/div_text_widget.dart":"divkit/public/client/flutter/divkit/lib/src/core/widgets/text/div_text_widget.dart",
+  "client/flutter/divkit/lib/src/core/widgets/text/utils/div_range_helper.dart":"divkit/public/client/flutter/divkit/lib/src/core/widgets/text/utils/div_range_helper.dart",
+  "client/flutter/divkit/lib/src/core/widgets/text/utils/div_text_range_model.dart":"divkit/public/client/flutter/divkit/lib/src/core/widgets/text/utils/div_text_range_model.dart",
   "client/flutter/divkit/lib/src/core/widgets/widgets.dart":"divkit/public/client/flutter/divkit/lib/src/core/widgets/widgets.dart",
   "client/flutter/divkit/lib/src/generated_sources/array_value.dart":"divkit/public/client/flutter/divkit/lib/src/generated_sources/array_value.dart",
   "client/flutter/divkit/lib/src/generated_sources/array_variable.dart":"divkit/public/client/flutter/divkit/lib/src/generated_sources/array_variable.dart",
