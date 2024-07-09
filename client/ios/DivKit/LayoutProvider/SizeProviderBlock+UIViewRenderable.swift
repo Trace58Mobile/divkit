@@ -12,7 +12,7 @@ extension SizeProviderBlock {
     view is SizeProviderBlockView
   }
 
-  public func configureBlockView(
+  func configureBlockView(
     _ view: BlockView,
     observer: ElementStateObserver?,
     overscrollDelegate: ScrollDelegate?,
