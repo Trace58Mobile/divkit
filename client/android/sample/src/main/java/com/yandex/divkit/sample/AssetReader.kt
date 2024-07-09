@@ -1,4 +1,4 @@
-package tech.divkit.sample
+package com.yandex.divkit.sample
 
 import android.content.Context
 import com.yandex.div.internal.util.IOUtils
