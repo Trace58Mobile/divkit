@@ -15951,6 +15951,7 @@
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/InputValidatorRegex.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/InputValidatorRegex.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/IntegerValue.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/IntegerValue.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/IntegerVariable.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/IntegerVariable.kt",
+  "json-builder/kotlin/src/generated/kotlin/divkit/dsl/LayoutProvider.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/LayoutProvider.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/LineStyle.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/LineStyle.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/LinearGradient.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/LinearGradient.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/MatchParentSize.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/MatchParentSize.kt",
