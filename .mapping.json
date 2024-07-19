@@ -11295,6 +11295,7 @@
   "client/ios/LayoutKit/LayoutKit/Blocks/MaskedBlock.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/MaskedBlock.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/PageControlBlock.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/PageControlBlock.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/PagerBlock.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/PagerBlock.swift",
+  "client/ios/LayoutKit/LayoutKit/Blocks/PathHolder.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/PathHolder.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/PinchToZoomBlock.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/PinchToZoomBlock.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/ResizableBlockMeasure.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/ResizableBlockMeasure.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/RoundedRect.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/RoundedRect.swift",
