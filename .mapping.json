@@ -10217,6 +10217,7 @@
   "client/flutter/divkit/lib/src/generated_sources/div_input_validator_base.dart":"divkit/public/client/flutter/divkit/lib/src/generated_sources/div_input_validator_base.dart",
   "client/flutter/divkit/lib/src/generated_sources/div_input_validator_expression.dart":"divkit/public/client/flutter/divkit/lib/src/generated_sources/div_input_validator_expression.dart",
   "client/flutter/divkit/lib/src/generated_sources/div_input_validator_regex.dart":"divkit/public/client/flutter/divkit/lib/src/generated_sources/div_input_validator_regex.dart",
+  "client/flutter/divkit/lib/src/generated_sources/div_layout_provider.dart":"divkit/public/client/flutter/divkit/lib/src/generated_sources/div_layout_provider.dart",
   "client/flutter/divkit/lib/src/generated_sources/div_line_style.dart":"divkit/public/client/flutter/divkit/lib/src/generated_sources/div_line_style.dart",
   "client/flutter/divkit/lib/src/generated_sources/div_linear_gradient.dart":"divkit/public/client/flutter/divkit/lib/src/generated_sources/div_linear_gradient.dart",
   "client/flutter/divkit/lib/src/generated_sources/div_match_parent_size.dart":"divkit/public/client/flutter/divkit/lib/src/generated_sources/div_match_parent_size.dart",
