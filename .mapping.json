@@ -11504,6 +11504,7 @@
   "client/ios/LayoutKit/LayoutKitTests/Blocks/ContainerBlockLayoutTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/ContainerBlockLayoutTests.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/ContainerBlockTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/ContainerBlockTests.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/GalleryBlockTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/GalleryBlockTests.swift",
+  "client/ios/LayoutKit/LayoutKitTests/Blocks/GenericViewBlockTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/GenericViewBlockTests.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/GridBlockTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/GridBlockTests.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/LayeredBlockLayoutTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/LayeredBlockLayoutTests.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/LayeredBlockTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/LayeredBlockTests.swift",
