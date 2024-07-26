@@ -1124,6 +1124,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivImageBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivImageBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivIndicatorBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivIndicatorBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivInputBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivInputBinder.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivLayoutProviderVariablesHolder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivLayoutProviderVariablesHolder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivSelectBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivSelectBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivSeparatorBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivSeparatorBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivSightExtensions.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivSightExtensions.kt",
