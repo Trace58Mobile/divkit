@@ -11216,6 +11216,7 @@
   "client/ios/DivKitTests/Variables/DivVariableStorageWithOuterStorageTests.swift":"divkit/public/client/ios/DivKitTests/Variables/DivVariableStorageWithOuterStorageTests.swift",
   "client/ios/DivKitTests/Variables/DivVariableTrackerTests.swift":"divkit/public/client/ios/DivKitTests/Variables/DivVariableTrackerTests.swift",
   "client/ios/DivKitTests/Variables/DivVariablesStorageTests.swift":"divkit/public/client/ios/DivKitTests/Variables/DivVariablesStorageTests.swift",
+  "client/ios/DivKitTests/ViewSizeTests.swift":"divkit/public/client/ios/DivKitTests/ViewSizeTests.swift",
   "client/ios/LayoutKit/Interface/ActionsAttribute.swift":"divkit/public/client/ios/LayoutKit/Interface/ActionsAttribute.swift",
   "client/ios/LayoutKit/Interface/CommonHandler.swift":"divkit/public/client/ios/LayoutKit/Interface/CommonHandler.swift",
   "client/ios/LayoutKit/Interface/Menu.swift":"divkit/public/client/ios/LayoutKit/Interface/Menu.swift",
