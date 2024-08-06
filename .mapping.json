@@ -13552,6 +13552,7 @@
   "client/web/divkit/tests/expressions/nobigint/operations_div_integer.json":"divkit/public/client/web/divkit/tests/expressions/nobigint/operations_div_integer.json",
   "client/web/divkit/tests/expressions/nobigint/operations_mul_integer.json":"divkit/public/client/web/divkit/tests/expressions/nobigint/operations_mul_integer.json",
   "client/web/divkit/tests/expressions/nobigint/operations_sub_integer.json":"divkit/public/client/web/divkit/tests/expressions/nobigint/operations_sub_integer.json",
+  "client/web/divkit/tests/expressions/perf.ts":"divkit/public/client/web/divkit/tests/expressions/perf.ts",
   "client/web/divkit/tests/expressions/signatures.test.ts":"divkit/public/client/web/divkit/tests/expressions/signatures.test.ts",
   "client/web/divkit/tests/expressions/simpleUnescapeString.test.ts":"divkit/public/client/web/divkit/tests/expressions/simpleUnescapeString.test.ts",
   "client/web/divkit/tests/hermione/commands/page-expectations/expectations/no-client-errors.js":"divkit/public/client/web/divkit/tests/hermione/commands/page-expectations/expectations/no-client-errors.js",
