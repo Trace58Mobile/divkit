@@ -10464,6 +10464,7 @@
   "client/flutter/divkit/test/goldens/goldens/div-container.wrap.vertical-orientation-wrap-content.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-container.wrap.vertical-orientation-wrap-content.png",
   "client/flutter/divkit/test/goldens/goldens/div-gallery.horizontal-grid-gallery-wrapped-item-spacing.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-gallery.horizontal-grid-gallery-wrapped-item-spacing.png",
   "client/flutter/divkit/test/goldens/goldens/div-gallery.rtl_gallery.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-gallery.rtl_gallery.png",
+  "client/flutter/divkit/test/goldens/goldens/div-gallery.vertical-gallery-height-wrap-content.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-gallery.vertical-gallery-height-wrap-content.png",
   "client/flutter/divkit/test/goldens/goldens/div-input.all-attributes.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-input.all-attributes.png",
   "client/flutter/divkit/test/goldens/goldens/div-input.min-height.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-input.min-height.png",
   "client/flutter/divkit/test/goldens/goldens/div-input.rtl-input.png":"divkit/public/client/flutter/divkit/test/goldens/goldens/div-input.rtl-input.png",
