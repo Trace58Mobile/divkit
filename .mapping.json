@@ -16417,6 +16417,7 @@
   "schema/div-stretch-indicator-item-placement.json":"divkit/public/schema/div-stretch-indicator-item-placement.json",
   "schema/div-stroke.json":"divkit/public/schema/div-stroke.json",
   "schema/div-tabs.json":"divkit/public/schema/div-tabs.json",
+  "schema/div-text-alignment-vertical.json":"divkit/public/schema/div-text-alignment-vertical.json",
   "schema/div-text-gradient.json":"divkit/public/schema/div-text-gradient.json",
   "schema/div-text-range-background.json":"divkit/public/schema/div-text-range-background.json",
   "schema/div-text-range-border.json":"divkit/public/schema/div-text-range-border.json",
