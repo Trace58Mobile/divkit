@@ -16173,6 +16173,7 @@
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/Stroke.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/Stroke.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/Tabs.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/Tabs.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/Text.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/Text.kt",
+  "json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextAlignmentVertical.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextAlignmentVertical.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextGradient.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextGradient.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextRangeBackground.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextRangeBackground.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextRangeBorder.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextRangeBorder.kt",
