@@ -1476,7 +1476,6 @@
   "client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/DivTabsSteps.kt":"divkit/public/client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/DivTabsSteps.kt",
   "client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/DivTestAssetSteps.kt":"divkit/public/client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/DivTestAssetSteps.kt",
   "client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/DivTooltipSteps.kt":"divkit/public/client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/DivTooltipSteps.kt",
-  "client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/DivViewSteps.kt":"divkit/public/client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/DivViewSteps.kt",
   "client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/EllipsizedTextViewSteps.kt":"divkit/public/client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/EllipsizedTextViewSteps.kt",
   "client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/GalleryFeedSteps.kt":"divkit/public/client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/GalleryFeedSteps.kt",
   "client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/IncludedActionsTestSteps.kt":"divkit/public/client/android/divkit-demo-app/src/androidTest/java/com/yandex/div/steps/IncludedActionsTestSteps.kt",
