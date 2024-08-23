@@ -17694,6 +17694,7 @@
   "test_data/ui_test_data/input/div_input_phone.json":"divkit/public/test_data/ui_test_data/input/div_input_phone.json",
   "test_data/ui_test_data/input/div_input_single_line_text.json":"divkit/public/test_data/ui_test_data/input/div_input_single_line_text.json",
   "test_data/ui_test_data/input/div_input_uri.json":"divkit/public/test_data/ui_test_data/input/div_input_uri.json",
+  "test_data/ui_test_data/pinch-to-zoom-longtap-actions.json":"divkit/public/test_data/ui_test_data/pinch-to-zoom-longtap-actions.json",
   "test_data/ui_test_data/select/select_with_default.json":"divkit/public/test_data/ui_test_data/select/select_with_default.json",
   "test_data/ui_test_data/tooltips/div_tooltips.json":"divkit/public/test_data/ui_test_data/tooltips/div_tooltips.json",
   "test_data/ui_test_data/tooltips/templates.json":"divkit/public/test_data/ui_test_data/tooltips/templates.json",
