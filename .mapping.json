@@ -1020,6 +1020,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/player/DivVideoResolution.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/player/DivVideoResolution.kt",
   "client/android/div/src/main/java/com/yandex/div/core/player/DivVideoSource.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/player/DivVideoSource.kt",
   "client/android/div/src/main/java/com/yandex/div/core/player/DivVideoViewMapper.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/player/DivVideoViewMapper.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/player/PlayerViewsVisibilityChangeListener.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/player/PlayerViewsVisibilityChangeListener.kt",
   "client/android/div/src/main/java/com/yandex/div/core/resources/ContextThemeWrapperWithResourceCache.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/resources/ContextThemeWrapperWithResourceCache.kt",
   "client/android/div/src/main/java/com/yandex/div/core/resources/PrimitiveResourceCache.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/resources/PrimitiveResourceCache.kt",
   "client/android/div/src/main/java/com/yandex/div/core/resources/ResourcesWrapper.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/resources/ResourcesWrapper.kt",
