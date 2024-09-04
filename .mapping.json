@@ -1724,6 +1724,7 @@
   "client/android/divkit-demo-app/src/main/res/layout/apply_patch_edit_text.xml":"divkit/public/client/android/divkit-demo-app/src/main/res/layout/apply_patch_edit_text.xml",
   "client/android/divkit-demo-app/src/main/res/layout/div2_metadata_bottomsheet.xml":"divkit/public/client/android/divkit-demo-app/src/main/res/layout/div2_metadata_bottomsheet.xml",
   "client/android/divkit-demo-app/src/main/res/layout/div2_view.xml":"divkit/public/client/android/divkit-demo-app/src/main/res/layout/div2_view.xml",
+  "client/android/divkit-demo-app/src/main/res/layout/load_div_json_dialog.xml":"divkit/public/client/android/divkit-demo-app/src/main/res/layout/load_div_json_dialog.xml",
   "client/android/divkit-demo-app/src/main/res/layout/pager_item.xml":"divkit/public/client/android/divkit-demo-app/src/main/res/layout/pager_item.xml",
   "client/android/divkit-demo-app/src/main/res/layout/samples_activity.xml":"divkit/public/client/android/divkit-demo-app/src/main/res/layout/samples_activity.xml",
   "client/android/divkit-demo-app/src/main/res/layout/settings_activity.xml":"divkit/public/client/android/divkit-demo-app/src/main/res/layout/settings_activity.xml",
