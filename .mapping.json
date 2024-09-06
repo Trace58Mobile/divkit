@@ -16847,6 +16847,7 @@
   "test_data/regression_test_data/animations/scale_pivot_dst.json":"divkit/public/test_data/regression_test_data/animations/scale_pivot_dst.json",
   "test_data/regression_test_data/animations/scale_pivot_src.json":"divkit/public/test_data/regression_test_data/animations/scale_pivot_src.json",
   "test_data/regression_test_data/animations/tab_titles_animations.json":"divkit/public/test_data/regression_test_data/animations/tab_titles_animations.json",
+  "test_data/regression_test_data/animations/transient_div_with_clip_and_shadow.json":"divkit/public/test_data/regression_test_data/animations/transient_div_with_clip_and_shadow.json",
   "test_data/regression_test_data/animations/transition/change_bounds_diff_ids_dst.json":"divkit/public/test_data/regression_test_data/animations/transition/change_bounds_diff_ids_dst.json",
   "test_data/regression_test_data/animations/transition/change_bounds_diff_ids_src.json":"divkit/public/test_data/regression_test_data/animations/transition/change_bounds_diff_ids_src.json",
   "test_data/regression_test_data/animations/transition/change_bounds_diff_sizes_dst.json":"divkit/public/test_data/regression_test_data/animations/transition/change_bounds_diff_sizes_dst.json",
