@@ -17982,7 +17982,7 @@
   "visual-editor/.npmrc":"divkit/public/visual-editor/.npmrc",
   "visual-editor/CHANGELOG.md":"divkit/public/visual-editor/CHANGELOG.md",
   "visual-editor/README.md":"divkit/public/visual-editor/README.md",
-  "visual-editor/ci/auth.js":"divkit/public/visual-editor/ci/auth.js",
+  "visual-editor/ci/auth.cjs":"divkit/public/visual-editor/ci/auth.cjs",
   "visual-editor/index.html":"divkit/public/visual-editor/index.html",
   "visual-editor/package-lock.json":"divkit/public/visual-editor/package-lock.json",
   "visual-editor/package.json":"divkit/public/visual-editor/package.json",
