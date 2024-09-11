@@ -606,6 +606,7 @@
   "client/android/div-data/src/main/java/com/yandex/div/serialization/Parser.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/serialization/Parser.kt",
   "client/android/div-data/src/main/java/com/yandex/div/serialization/ParsingContext.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/serialization/ParsingContext.kt",
   "client/android/div-data/src/main/java/com/yandex/div/serialization/Serializer.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/serialization/Serializer.kt",
+  "client/android/div-data/src/main/java/com/yandex/div/serialization/Serializers.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/serialization/Serializers.kt",
   "client/android/div-data/src/main/java/com/yandex/div/serialization/TemplateDeserializer.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/serialization/TemplateDeserializer.kt",
   "client/android/div-data/src/main/java/com/yandex/div/serialization/TemplateParser.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/serialization/TemplateParser.kt",
   "client/android/div-data/src/main/java/com/yandex/div/serialization/TemplateResolver.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/serialization/TemplateResolver.kt",
