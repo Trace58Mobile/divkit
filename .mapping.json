@@ -17063,6 +17063,7 @@
   "test_data/regression_test_data/patch/inside_pager.json":"divkit/public/test_data/regression_test_data/patch/inside_pager.json",
   "test_data/regression_test_data/patch/pager.json":"divkit/public/test_data/regression_test_data/patch/pager.json",
   "test_data/regression_test_data/patch/patchable_card_with_visibility_actions.json":"divkit/public/test_data/regression_test_data/patch/patchable_card_with_visibility_actions.json",
+  "test_data/regression_test_data/patch/root.json":"divkit/public/test_data/regression_test_data/patch/root.json",
   "test_data/regression_test_data/patch/state_partial.json":"divkit/public/test_data/regression_test_data/patch/state_partial.json",
   "test_data/regression_test_data/patch/state_transactional_broken.json":"divkit/public/test_data/regression_test_data/patch/state_transactional_broken.json",
   "test_data/regression_test_data/patch/state_transactional_success.json":"divkit/public/test_data/regression_test_data/patch/state_transactional_success.json",
