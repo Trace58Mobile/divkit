@@ -16202,6 +16202,8 @@
   "compat_data/methods.json":"divkit/public/compat_data/methods.json",
   "compat_data/other.json":"divkit/public/compat_data/other.json",
   "compat_data/rtl.json":"divkit/public/compat_data/rtl.json",
+  "json-builder/json-validator/json_validator.py":"divkit/public/json-builder/json-validator/json_validator.py",
+  "json-builder/json-validator/json_validator_tests.py":"divkit/public/json-builder/json-validator/json_validator_tests.py",
   "json-builder/kotlin/README.md":"divkit/public/json-builder/kotlin/README.md",
   "json-builder/kotlin/build.gradle":"divkit/public/json-builder/kotlin/build.gradle",
   "json-builder/kotlin/buildSrc/build.gradle.kts":"divkit/public/json-builder/kotlin/buildSrc/build.gradle.kts",
