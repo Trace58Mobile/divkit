@@ -16329,6 +16329,7 @@
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionCopyToClipboard.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionCopyToClipboard.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionCopyToClipboardContent.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionCopyToClipboardContent.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionDictSetValue.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionDictSetValue.kt",
+  "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionDownload.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionDownload.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionFocusElement.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionFocusElement.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionHideTooltip.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionHideTooltip.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionSetState.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionSetState.kt",
