@@ -13604,6 +13604,8 @@
   "client/ios/Tests/reference_snapshots/div-text/line-height/single-line-text-with-size-range_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/line-height/single-line-text-with-size-range_414@3x.png",
   "client/ios/Tests/reference_snapshots/div-text/markdown-extension_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/markdown-extension_375@2x.png",
   "client/ios/Tests/reference_snapshots/div-text/markdown-extension_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/markdown-extension_414@3x.png",
+  "client/ios/Tests/reference_snapshots/div-text/maxwidth-tight-text_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/maxwidth-tight-text_375@2x.png",
+  "client/ios/Tests/reference_snapshots/div-text/maxwidth-tight-text_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/maxwidth-tight-text_414@3x.png",
   "client/ios/Tests/reference_snapshots/div-text/multiline-text_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/multiline-text_375@2x.png",
   "client/ios/Tests/reference_snapshots/div-text/multiline-text_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/multiline-text_414@3x.png",
   "client/ios/Tests/reference_snapshots/div-text/one-line-text_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/one-line-text_375@2x.png",
