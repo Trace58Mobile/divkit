@@ -10526,7 +10526,7 @@
   "client/flutter/divkit/lib/src/core/runtime/members.dart":"divkit/public/client/flutter/divkit/lib/src/core/runtime/members.dart",
   "client/flutter/divkit/lib/src/core/runtime/parser.dart":"divkit/public/client/flutter/divkit/lib/src/core/runtime/parser.dart",
   "client/flutter/divkit/lib/src/core/runtime/runtime.dart":"divkit/public/client/flutter/divkit/lib/src/core/runtime/runtime.dart",
-  "client/flutter/divkit/lib/src/core/runtime/sync_runtime.dart":"divkit/public/client/flutter/divkit/lib/src/core/runtime/sync_runtime.dart",
+  "client/flutter/divkit/lib/src/core/runtime/runtime_sync.dart":"divkit/public/client/flutter/divkit/lib/src/core/runtime/runtime_sync.dart",
   "client/flutter/divkit/lib/src/core/state/state.dart":"divkit/public/client/flutter/divkit/lib/src/core/state/state.dart",
   "client/flutter/divkit/lib/src/core/state/state_id.dart":"divkit/public/client/flutter/divkit/lib/src/core/state/state_id.dart",
   "client/flutter/divkit/lib/src/core/state/state_manager.dart":"divkit/public/client/flutter/divkit/lib/src/core/state/state_manager.dart",
