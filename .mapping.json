@@ -11228,6 +11228,7 @@
   "client/ios/DivKit/Fonts/DivFontProvider.swift":"divkit/public/client/ios/DivKit/Fonts/DivFontProvider.swift",
   "client/ios/DivKit/Fonts/DivFontWeightExtensions.swift":"divkit/public/client/ios/DivKit/Fonts/DivFontWeightExtensions.swift",
   "client/ios/DivKit/Fonts/FontParams.swift":"divkit/public/client/ios/DivKit/Fonts/FontParams.swift",
+  "client/ios/DivKit/IdToPath.swift":"divkit/public/client/ios/DivKit/IdToPath.swift",
   "client/ios/DivKit/LayoutProvider/DivLayoutProviderHandler.swift":"divkit/public/client/ios/DivKit/LayoutProvider/DivLayoutProviderHandler.swift",
   "client/ios/DivKit/LayoutProvider/SizeProviderBlock+UIViewRenderable.swift":"divkit/public/client/ios/DivKit/LayoutProvider/SizeProviderBlock+UIViewRenderable.swift",
   "client/ios/DivKit/LayoutProvider/SizeProviderBlock.swift":"divkit/public/client/ios/DivKit/LayoutProvider/SizeProviderBlock.swift",
