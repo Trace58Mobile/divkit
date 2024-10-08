@@ -16712,6 +16712,7 @@
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionSetStoredValue.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionSetStoredValue.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionSetVariable.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionSetVariable.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionShowTooltip.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionShowTooltip.kt",
+  "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionSubmit.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionSubmit.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionTimer.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionTimer.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionTyped.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionTyped.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionVideo.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ActionVideo.kt",
