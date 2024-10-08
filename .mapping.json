@@ -10220,7 +10220,6 @@
   "client/android/sample/src/main/res/values/themes.xml":"divkit/public/client/android/sample/src/main/res/values/themes.xml",
   "client/android/sample/src/test/java/tech/divkit/sample/ExampleUnitTest.kt":"divkit/public/client/android/sample/src/test/java/tech/divkit/sample/ExampleUnitTest.kt",
   "client/android/screenshot-test-plugin/build.gradle":"divkit/public/client/android/screenshot-test-plugin/build.gradle",
-  "client/android/screenshot-test-plugin/gradle/wrapper/gradle-wrapper.properties":"divkit/public/client/android/screenshot-test-plugin/gradle/wrapper/gradle-wrapper.properties",
   "client/android/screenshot-test-plugin/settings.gradle":"divkit/public/client/android/screenshot-test-plugin/settings.gradle",
   "client/android/screenshot-test-plugin/src/main/java/com/yandex/test/screenshot/ScreenshotTestPlugin.kt":"divkit/public/client/android/screenshot-test-plugin/src/main/java/com/yandex/test/screenshot/ScreenshotTestPlugin.kt",
   "client/android/screenshot-test-plugin/src/main/java/com/yandex/test/screenshot/ScreenshotTestPluginExtension.kt":"divkit/public/client/android/screenshot-test-plugin/src/main/java/com/yandex/test/screenshot/ScreenshotTestPluginExtension.kt",
