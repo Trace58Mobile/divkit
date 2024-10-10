@@ -17104,6 +17104,7 @@
   "schema/div-change-set-transition.json":"divkit/public/schema/div-change-set-transition.json",
   "schema/div-change-transition.json":"divkit/public/schema/div-change-transition.json",
   "schema/div-circle-shape.json":"divkit/public/schema/div-circle-shape.json",
+  "schema/div-cloud-background.json":"divkit/public/schema/div-cloud-background.json",
   "schema/div-collection-item-builder.json":"divkit/public/schema/div-collection-item-builder.json",
   "schema/div-color-animator.json":"divkit/public/schema/div-color-animator.json",
   "schema/div-container.json":"divkit/public/schema/div-container.json",
