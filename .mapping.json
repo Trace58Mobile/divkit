@@ -12176,6 +12176,7 @@
   "client/ios/LayoutKit/LayoutKit/UI/Actions/AnalyticsUrlEventHandling.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/UI/Actions/AnalyticsUrlEventHandling.swift",
   "client/ios/LayoutKit/LayoutKit/UI/Actions/AppActionEventProtocol.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/UI/Actions/AppActionEventProtocol.swift",
   "client/ios/LayoutKit/LayoutKit/UI/Actions/CommonHandlerExtensions.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/UI/Actions/CommonHandlerExtensions.swift",
+  "client/ios/LayoutKit/LayoutKit/UI/Actions/DelayedVisibilityActionView.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/UI/Actions/DelayedVisibilityActionView.swift",
   "client/ios/LayoutKit/LayoutKit/UI/Actions/GalleryEvent/GalleryScrollEventHandling.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/UI/Actions/GalleryEvent/GalleryScrollEventHandling.swift",
   "client/ios/LayoutKit/LayoutKit/UI/Actions/MenuExtensions.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/UI/Actions/MenuExtensions.swift",
   "client/ios/LayoutKit/LayoutKit/UI/Actions/PagerEventHandling.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/UI/Actions/PagerEventHandling.swift",
