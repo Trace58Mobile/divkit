@@ -19065,6 +19065,7 @@
   "visual-editor/src/lib/utils/renameTemplates.test.ts":"divkit/public/visual-editor/src/lib/utils/renameTemplates.test.ts",
   "visual-editor/src/lib/utils/renameTemplates.ts":"divkit/public/visual-editor/src/lib/utils/renameTemplates.ts",
   "visual-editor/src/lib/utils/scrollIntoView.ts":"divkit/public/visual-editor/src/lib/utils/scrollIntoView.ts",
+  "visual-editor/src/lib/utils/simpleThrottle.ts":"divkit/public/visual-editor/src/lib/utils/simpleThrottle.ts",
   "visual-editor/src/lib/utils/sizesToFall.test.ts":"divkit/public/visual-editor/src/lib/utils/sizesToFall.test.ts",
   "visual-editor/src/lib/utils/sizesToFall.ts":"divkit/public/visual-editor/src/lib/utils/sizesToFall.ts",
   "visual-editor/src/lib/utils/snap.test.ts":"divkit/public/visual-editor/src/lib/utils/snap.test.ts",
