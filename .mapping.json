@@ -16988,6 +16988,7 @@
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ChangeSetTransition.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ChangeSetTransition.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ChangeTransition.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ChangeTransition.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/CircleShape.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/CircleShape.kt",
+  "json-builder/kotlin/src/generated/kotlin/divkit/dsl/CloudBackground.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/CloudBackground.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/CollectionItemBuilder.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/CollectionItemBuilder.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ColorAnimator.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ColorAnimator.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/ColorValue.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/ColorValue.kt",
