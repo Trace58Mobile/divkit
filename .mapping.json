@@ -1191,6 +1191,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivViewBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivViewBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivViewCreator.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivViewCreator.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivViewIdProvider.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivViewIdProvider.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/view2/DivViews.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivViews.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivVisibilityActionDispatcher.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivVisibilityActionDispatcher.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivVisibilityActionTracker.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivVisibilityActionTracker.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/DivVisibilityTokenHolder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/DivVisibilityTokenHolder.kt",
