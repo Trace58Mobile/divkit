@@ -11303,6 +11303,7 @@
   "client/ios/DivKit/Actions/OverflowMode.swift":"divkit/public/client/ios/DivKit/Actions/OverflowMode.swift",
   "client/ios/DivKit/Actions/ScrollMode.swift":"divkit/public/client/ios/DivKit/Actions/ScrollMode.swift",
   "client/ios/DivKit/Actions/SetVariableActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/SetVariableActionHandler.swift",
+  "client/ios/DivKit/Actions/ShowTooltipActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/ShowTooltipActionHandler.swift",
   "client/ios/DivKit/Actions/SubmitActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/SubmitActionHandler.swift",
   "client/ios/DivKit/Actions/TimerActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/TimerActionHandler.swift",
   "client/ios/DivKit/Actions/VideoActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/VideoActionHandler.swift",
