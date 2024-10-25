@@ -17813,6 +17813,7 @@
   "test_data/regression_test_data/animations/lottie/lottie_animations.json":"divkit/public/test_data/regression_test_data/animations/lottie/lottie_animations.json",
   "test_data/regression_test_data/animations/lottie/lottie_cycled_animations.json":"divkit/public/test_data/regression_test_data/animations/lottie/lottie_cycled_animations.json",
   "test_data/regression_test_data/animations/lottie/lottie_gallery.json":"divkit/public/test_data/regression_test_data/animations/lottie/lottie_gallery.json",
+  "test_data/regression_test_data/animations/lottie/params.json":"divkit/public/test_data/regression_test_data/animations/lottie/params.json",
   "test_data/regression_test_data/animations/lottie/spinner.json":"divkit/public/test_data/regression_test_data/animations/lottie/spinner.json",
   "test_data/regression_test_data/animations/lottie/spinner_restart_repeat_mode.json":"divkit/public/test_data/regression_test_data/animations/lottie/spinner_restart_repeat_mode.json",
   "test_data/regression_test_data/animations/lottie/spinner_reverse_repeat_mode.json":"divkit/public/test_data/regression_test_data/animations/lottie/spinner_reverse_repeat_mode.json",
