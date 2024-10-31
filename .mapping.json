@@ -17881,6 +17881,7 @@
   "test_data/regression_test_data/div_background_blur.json":"divkit/public/test_data/regression_test_data/div_background_blur.json",
   "test_data/regression_test_data/div_image_blur.json":"divkit/public/test_data/regression_test_data/div_image_blur.json",
   "test_data/regression_test_data/double_slider.json":"divkit/public/test_data/regression_test_data/double_slider.json",
+  "test_data/regression_test_data/enter_key_input.json":"divkit/public/test_data/regression_test_data/enter_key_input.json",
   "test_data/regression_test_data/error_visual_monitor.json":"divkit/public/test_data/regression_test_data/error_visual_monitor.json",
   "test_data/regression_test_data/expression_input_filter.json":"divkit/public/test_data/regression_test_data/expression_input_filter.json",
   "test_data/regression_test_data/expression_input_validator.json":"divkit/public/test_data/regression_test_data/expression_input_validator.json",
