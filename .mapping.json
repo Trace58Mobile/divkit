@@ -17209,6 +17209,7 @@
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/StringValue.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/StringValue.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/StringVariable.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/StringVariable.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/Stroke.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/Stroke.kt",
+  "json-builder/kotlin/src/generated/kotlin/divkit/dsl/Switch.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/Switch.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/Tabs.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/Tabs.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/Text.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/Text.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextAlignmentVertical.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/TextAlignmentVertical.kt",
