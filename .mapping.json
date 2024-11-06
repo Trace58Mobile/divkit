@@ -16943,6 +16943,7 @@
   "compat_data/div-patch.json":"divkit/public/compat_data/div-patch.json",
   "compat_data/div-select.json":"divkit/public/compat_data/div-select.json",
   "compat_data/div-slider.json":"divkit/public/compat_data/div-slider.json",
+  "compat_data/div-switch.json":"divkit/public/compat_data/div-switch.json",
   "compat_data/div-tabs.json":"divkit/public/compat_data/div-tabs.json",
   "compat_data/div-text.json":"divkit/public/compat_data/div-text.json",
   "compat_data/div-video.json":"divkit/public/compat_data/div-video.json",
