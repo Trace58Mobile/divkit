@@ -12410,6 +12410,7 @@
   "client/ios/LayoutKit/LayoutKitTests/Blocks/BlockErrorExtensions.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/BlockErrorExtensions.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/BlockTests+Layout.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/BlockTests+Layout.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/BlockTestsModels.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/BlockTestsModels.swift",
+  "client/ios/LayoutKit/LayoutKitTests/Blocks/BlockTooltipTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/BlockTooltipTests.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/BlockWithFixedWrapContent.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/BlockWithFixedWrapContent.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/ContainerBlockLayoutTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/ContainerBlockLayoutTests.swift",
   "client/ios/LayoutKit/LayoutKitTests/Blocks/ContainerBlockTests.swift":"divkit/public/client/ios/LayoutKit/LayoutKitTests/Blocks/ContainerBlockTests.swift",
