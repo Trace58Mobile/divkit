@@ -1,4 +1,4 @@
-package com.yandex.div.evaluable.multiplatform
+package com.yandex.div.test.expression
 
 import org.json.JSONArray
 import org.json.JSONException
@@ -22,7 +22,7 @@ object MultiplatformTestUtils {
                     JSONObject(file.readText(Charsets.UTF_8))
                 } catch (e: Exception) {
                     errors.add(
-                        TestCaseParsingError(name = null, file = file, json = null, error = e)
+                        TestCaseParsingError(name = null, fileName = file.name, json = null, error = e)
                     )
                     return@forEach
                 }
@@ -31,7 +31,7 @@ object MultiplatformTestUtils {
                     parseAction(file, json)
                 } catch (e: JSONException) {
                     errors.add(
-                        TestCaseParsingError(name = null, file = file, json = null, error = e)
+                        TestCaseParsingError(name = null, fileName = file.name, json = null, error = e)
                     )
                 }
             }

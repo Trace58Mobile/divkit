@@ -1,4 +1,4 @@
-package com.yandex.div.evaluable.multiplatform
+package com.yandex.div.test.expression
 
 class TestCaseOrError<T> private constructor(
     val testCase: T?,

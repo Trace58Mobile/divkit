@@ -1,24 +1,24 @@
-package com.yandex.div.evaluable.multiplatform
+package com.yandex.div.test.expression
 
 import org.json.JSONException
 import org.json.JSONObject
-import java.io.File
 
 class TestCaseParsingError(
     private val name: String?,
-    private val file: File,
+    private val fileName: String,
     private val json: JSONObject?,
     private val error: Exception,
 ) {
-    override fun toString() = name ?: "${file.name}/${error.message?:"?"}"
+    override fun toString() = name ?: "${fileName}/${error.message?:"?"}"
 
+    @Suppress("NewApi")
     fun throwError(): Nothing {
         if (json == null) {
-            throw JSONException("$file parsing failed!", error)
+            throw JSONException("$fileName parsing failed!", error)
         }
         val caseNameOrEmpty = name ?: ""
         throw JSONException(
-            "Case $caseNameOrEmpty parsing failed! (file: $file , json: $json)",
+            "Case $caseNameOrEmpty parsing failed! (file: $fileName , json: $json)",
             error
         )
     }
