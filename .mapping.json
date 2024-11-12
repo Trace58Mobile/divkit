@@ -17496,6 +17496,7 @@
   "schema/div-neighbour-page-size.json":"divkit/public/schema/div-neighbour-page-size.json",
   "schema/div-nine-patch-background.json":"divkit/public/schema/div-nine-patch-background.json",
   "schema/div-number-animator.json":"divkit/public/schema/div-number-animator.json",
+  "schema/div-page-content-size.json":"divkit/public/schema/div-page-content-size.json",
   "schema/div-page-size.json":"divkit/public/schema/div-page-size.json",
   "schema/div-page-transformation-overlap.json":"divkit/public/schema/div-page-transformation-overlap.json",
   "schema/div-page-transformation-slide.json":"divkit/public/schema/div-page-transformation-slide.json",
