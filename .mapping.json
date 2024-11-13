@@ -17190,6 +17190,7 @@
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/NumberValue.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/NumberValue.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/NumberVariable.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/NumberVariable.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/OffsetDestination.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/OffsetDestination.kt",
+  "json-builder/kotlin/src/generated/kotlin/divkit/dsl/PageContentSize.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/PageContentSize.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/PageSize.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/PageSize.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/PageTransformation.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/PageTransformation.kt",
   "json-builder/kotlin/src/generated/kotlin/divkit/dsl/PageTransformationOverlap.kt":"divkit/public/json-builder/kotlin/src/generated/kotlin/divkit/dsl/PageTransformationOverlap.kt",
