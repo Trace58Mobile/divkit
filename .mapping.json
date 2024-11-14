@@ -1489,6 +1489,7 @@
   "client/android/div/src/test/java/com/yandex/div/core/timer/InstantTestTicker.kt":"divkit/public/client/android/div/src/test/java/com/yandex/div/core/timer/InstantTestTicker.kt",
   "client/android/div/src/test/java/com/yandex/div/core/timer/TickerTest.kt":"divkit/public/client/android/div/src/test/java/com/yandex/div/core/timer/TickerTest.kt",
   "client/android/div/src/test/java/com/yandex/div/core/tooltip/DivTooltipControllerTest.kt":"divkit/public/client/android/div/src/test/java/com/yandex/div/core/tooltip/DivTooltipControllerTest.kt",
+  "client/android/div/src/test/java/com/yandex/div/core/util/DivDataApplyPatchTest.kt":"divkit/public/client/android/div/src/test/java/com/yandex/div/core/util/DivDataApplyPatchTest.kt",
   "client/android/div/src/test/java/com/yandex/div/core/util/DivWalkTreeTest.kt":"divkit/public/client/android/div/src/test/java/com/yandex/div/core/util/DivWalkTreeTest.kt",
   "client/android/div/src/test/java/com/yandex/div/core/util/EnableAssertsRule.kt":"divkit/public/client/android/div/src/test/java/com/yandex/div/core/util/EnableAssertsRule.kt",
   "client/android/div/src/test/java/com/yandex/div/core/util/TypeConverterTest.kt":"divkit/public/client/android/div/src/test/java/com/yandex/div/core/util/TypeConverterTest.kt",
