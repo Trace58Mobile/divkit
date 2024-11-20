@@ -4,10 +4,12 @@ import com.yandex.div.core.Disposable
 import com.yandex.div.core.view2.errors.ErrorCollector
 import com.yandex.div.data.Variable
 
-internal class LocalVariableController(
+internal class VariableAndConstantController(
     private val delegate: VariableController,
-    private val localVariables: VariableSource
+    private val constants: ConstantsProvider,
 ) : VariableController {
+
+    override fun get(name: String) = constants.get(name) ?: super.get(name)
 
     override fun subscribeToVariablesChange(
         names: List<String>,
@@ -31,8 +33,7 @@ internal class LocalVariableController(
 
     override fun addSource(source: VariableSource) = delegate.addSource(source)
 
-    override fun getMutableVariable(name: String) =
-        localVariables.getMutableVariable(name) ?: delegate.getMutableVariable(name)
+    override fun getMutableVariable(name: String) = delegate.getMutableVariable(name)
 
     override fun declare(variable: Variable) = delegate.declare(variable)
 
