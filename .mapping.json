@@ -14606,6 +14606,7 @@
   "client/web/divkit/src/expressions/expressions.peggy":"divkit/public/client/web/divkit/src/expressions/expressions.peggy",
   "client/web/divkit/src/expressions/funcs/array.ts":"divkit/public/client/web/divkit/src/expressions/funcs/array.ts",
   "client/web/divkit/src/expressions/funcs/colors.ts":"divkit/public/client/web/divkit/src/expressions/funcs/colors.ts",
+  "client/web/divkit/src/expressions/funcs/customFuncs.ts":"divkit/public/client/web/divkit/src/expressions/funcs/customFuncs.ts",
   "client/web/divkit/src/expressions/funcs/datetime.ts":"divkit/public/client/web/divkit/src/expressions/funcs/datetime.ts",
   "client/web/divkit/src/expressions/funcs/dict.ts":"divkit/public/client/web/divkit/src/expressions/funcs/dict.ts",
   "client/web/divkit/src/expressions/funcs/funcs.ts":"divkit/public/client/web/divkit/src/expressions/funcs/funcs.ts",
