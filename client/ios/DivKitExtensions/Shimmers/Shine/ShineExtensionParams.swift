@@ -1,9 +1,10 @@
 import UIKit
 
+import LayoutKitInterface
 import DivKit
 import VGSL
 
-struct ShineStyle: Equatable {
+struct ShineExtensionParams: Equatable {
   var isEnabled: Bool
   var repetitions: CGFloat
   var interval: CGFloat
@@ -11,25 +12,16 @@ struct ShineStyle: Equatable {
   var duration: CGFloat
   var angle: CGFloat
   var colorsAndLocations: [ColorAndLocation]
+  var onCycleStartActions: [UserInterfaceAction]?
 }
 
-extension ShineStyle {
-  static let `default` = ShineStyle(
-    isEnabled: defaultIsEnabled,
-    repetitions: defaultRepetitions,
-    interval: defaultInterval,
-    beginAfter: defaultBeginAfter,
-    duration: defaultDuration,
-    angle: defaultAngle,
-    colorsAndLocations: defaultColorsAndLocations
-  )
-}
-
-extension ShineStyle {
+extension ShineExtensionParams {
   init(
     dictionary: [String: Any],
-    expressionResolver: ExpressionResolver
+    context: DivBlockModelingContext
   ) throws {
+    let expressionResolver = context.expressionResolver
+
     self.isEnabled = try dictionary.getOptionalBool(
       "is_enabled",
       expressionResolver: expressionResolver
@@ -43,17 +35,17 @@ extension ShineStyle {
     self.interval = try dictionary.getOptionalFloat(
       "interval",
       expressionResolver: expressionResolver
-    )?.msToSeconds ?? defaultInterval
+    ) ?? defaultInterval
 
     self.beginAfter = try dictionary.getOptionalFloat(
       "delay",
       expressionResolver: expressionResolver
-    )?.msToSeconds ?? defaultBeginAfter
+    ) ?? defaultBeginAfter
 
     self.duration = try dictionary.getOptionalFloat(
       "duration",
       expressionResolver: expressionResolver
-    )?.msToSeconds ?? defaultDuration
+    ) ?? defaultDuration
 
     self.angle = try dictionary.getOptionalFloat(
       "angle",
@@ -65,13 +57,23 @@ extension ShineStyle {
       locationsKey: "locations",
       expressionResolver: expressionResolver
     ) ?? defaultColorsAndLocations
+
+    self.onCycleStartActions = dictionary.makeDivActions(
+      for: "on_cycle_start_actions"
+    )?.uiActions(context: context)
   }
 }
 
-extension CGFloat {
-  fileprivate var msToSeconds: CGFloat {
-    self / 1000
-  }
+extension ShineExtensionParams {
+  static let `default` = ShineExtensionParams(
+    isEnabled: defaultIsEnabled,
+    repetitions: defaultRepetitions,
+    interval: defaultInterval,
+    beginAfter: defaultBeginAfter,
+    duration: defaultDuration,
+    angle: defaultAngle,
+    colorsAndLocations: defaultColorsAndLocations
+  )
 }
 
 private let defaultIsEnabled: Bool = true
