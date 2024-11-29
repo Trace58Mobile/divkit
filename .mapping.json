@@ -1323,6 +1323,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/view2/logging/patch/PatchEventReporter.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/logging/patch/PatchEventReporter.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/logging/patch/PatchEventReporterImpl.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/logging/patch/PatchEventReporterImpl.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/logging/patch/PatchEventReporterProvider.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/logging/patch/PatchEventReporterProvider.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/view2/logging/patch/PatchResult.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/logging/patch/PatchResult.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/reuse/ComplexRebindReporter.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/reuse/ComplexRebindReporter.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/reuse/ExistingToken.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/reuse/ExistingToken.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/reuse/InputFocusTracker.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/reuse/InputFocusTracker.kt",
