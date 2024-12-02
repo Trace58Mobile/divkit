@@ -1,11 +1,8 @@
 import 'dart:convert';
 
-import 'package:divkit/divkit.dart';
-
-export 'dart:ui' show Color;
-
-export 'package:divkit/src/core/expression/expression.dart';
-export 'package:divkit/src/core/variable/variable_context.dart';
+import 'package:divkit/src/core/expression/expression.dart';
+import 'package:divkit/src/core/protocol/div_logger.dart';
+import 'package:divkit/src/core/types.dart';
 
 dynamic Function(dynamic source) safeParseNamed(String? name) {
   switch (name) {
@@ -25,10 +22,8 @@ dynamic Function(dynamic source) safeParseNamed(String? name) {
       return safeParseList;
     case 'dict':
       return safeParseMap;
-    case 'error':
-      return safeParseStr;
     default:
-      return safeParseObj;
+      return safeParseMap;
   }
 }
 
@@ -46,94 +41,56 @@ dynamic safeParseTyped(Type type) {
       return safeParseColor;
     case Uri:
       return safeParseUri;
-    case List:
+    case List<dynamic>:
       return safeParseList;
     case Map<String, dynamic>:
       return safeParseMap;
     default:
-      return safeParseObj;
+      return safeParseMap;
   }
 }
 
-Future<void> safeFuturesWait(
-  dynamic list,
-  Function(dynamic) waiter,
-) async {
-  if (list == null) {
-    return;
-  }
-
-  if (list is List<dynamic>) {
-    for (final l in list) {
+List<T>? safeParseObjects<T>(
+  Object? source,
+  T Function(dynamic) mapper, {
+  List<T>? fallback,
+}) {
+  if (source is List) {
+    final result = <T>[];
+    for (final l in source) {
       try {
-        await waiter(l);
+        final res = mapper(l);
+        result.add(res);
       } catch (e, st) {
-        logger.warning("Not wait on $l", error: e, stackTrace: st);
+        logger.warning("Error: ", error: e, stackTrace: st);
       }
     }
+    return result;
   }
+
+  return fallback;
 }
 
-void safeListResolve(
-  dynamic list,
-  Function(dynamic) resolve,
-) async {
-  if (list == null) {
-    return;
-  }
-
-  if (list is List<dynamic>) {
-    for (final l in list) {
-      try {
-        resolve(l);
-      } catch (e, st) {
-        logger.warning("Not resolve $l", error: e, stackTrace: st);
-      }
-    }
-  }
-}
-
-Future<List<T>?> safeListMapAsync<T>(
-  dynamic list,
-  T Function(dynamic) mapper,
-) async =>
-    safeListMap(
-      list,
-      mapper,
-    );
-
-List<T>? safeListMap<T>(
-  dynamic list,
-  T Function(dynamic) mapper,
-) {
-  if (list == null) {
-    return null;
-  }
-
-  final result = <T>[];
-  if (list is List<dynamic>) {
-    for (final l in list) {
-      try {
-        result.add(mapper(l));
-      } catch (e, st) {
-        logger.warning("Error in ${l['type']}", error: e, stackTrace: st);
-      }
-    }
-  }
-
-  return result;
-}
-
-Future<T?> safeParseStrEnumAsync<T>(
-  String? source, {
-  T? Function(String? source)? parse,
-  T? fallback,
-}) async =>
-    safeParseStrEnum(
+Expression<List<T>>? safeParseObjectsExpr<T>(
+  Object? source,
+  T Function(dynamic) mapper, {
+  List<T>? fallback,
+}) {
+  if (source is String && source.contains("@{")) {
+    return ResolvableExpression(
       source,
-      parse: parse,
+      parse: (obj) => safeParseObjects(obj, mapper),
       fallback: fallback,
     );
+  }
+
+  final value = safeParseObjects(source, mapper);
+  if (value != null) {
+    return ValueExpression(value);
+  }
+
+  return fallback != null ? ValueExpression(fallback) : null;
+}
 
 T? safeParseStrEnum<T>(
   String? source, {
@@ -141,17 +98,6 @@ T? safeParseStrEnum<T>(
   T? fallback,
 }) =>
     parse?.call(source) ?? fallback;
-
-Future<Expression<T>?> safeParseStrEnumExprAsync<T>(
-  String? source, {
-  T? Function(String? source)? parse,
-  T? fallback,
-}) async =>
-    safeParseStrEnumExpr(
-      source,
-      parse: parse,
-      fallback: fallback,
-    );
 
 Expression<T>? safeParseStrEnumExpr<T>(
   String? source, {
@@ -161,27 +107,38 @@ Expression<T>? safeParseStrEnumExpr<T>(
   final value = parse?.call(source);
   if (value != null) {
     return ValueExpression(value);
-  }
-
-  if (source?.contains("@{") ?? false) {
+  } else if (source?.contains("@{") ?? false) {
     return ResolvableExpression(
       source,
       parse: (obj) => parse?.call(obj.toString()),
       fallback: fallback,
     );
   }
-
   return fallback != null ? ValueExpression(fallback) : null;
 }
 
-Future<Map<String, dynamic>?> safeParseMapAsync(
-  Object? source, {
-  Map<String, dynamic>? fallback,
-}) async =>
-    safeParseMap(
-      source,
-      fallback: fallback,
-    );
+T? safeParseObject<T>(
+  Obj? source, {
+  T? Function(Obj? source)? parse,
+  T? fallback,
+}) =>
+    parse?.call(source) ?? fallback;
+
+Expression<T>? safeParseObjectExpr<T>(
+  Obj? source, {
+  T? Function(Obj? source)? parse,
+  T? fallback,
+}) {
+  final value = parse?.call(source);
+  if (value != null) {
+    return ValueExpression(value);
+  } else {
+    if (fallback != null) {
+      return ValueExpression(fallback);
+    }
+  }
+  return null;
+}
 
 Map<String, dynamic>? safeParseMap(
   Object? source, {
@@ -189,23 +146,14 @@ Map<String, dynamic>? safeParseMap(
 }) {
   if (source is Map<String, dynamic>) {
     return source;
-  }
-
-  if (source is String) {
+  } else if (source is String) {
     final map = jsonDecode(source);
     if (map is Map<String, dynamic>) {
       return map;
     }
   }
-
   return fallback;
 }
-
-Future<Expression<Map<String, dynamic>>?> safeParseMapExprAsync(
-  Object? source, {
-  Object? fallback,
-}) async =>
-    safeParseMapExpr(source, fallback: fallback);
 
 Expression<Map<String, dynamic>>? safeParseMapExpr(
   Object? source, {
@@ -222,18 +170,8 @@ Expression<Map<String, dynamic>>? safeParseMapExpr(
       return ValueExpression(map);
     }
   }
-
   return null;
 }
-
-Future<List?> safeParseListAsync(
-  Object? source, {
-  List? fallback,
-}) async =>
-    safeParseList(
-      source,
-      fallback: fallback,
-    );
 
 List? safeParseList(
   Object? source, {
@@ -241,26 +179,14 @@ List? safeParseList(
 }) {
   if (source is List) {
     return source;
-  }
-
-  if (source is String) {
+  } else if (source is String) {
     final list = jsonDecode(source);
     if (list is List) {
       return list;
     }
   }
-
   return fallback;
 }
-
-Future<Expression<List>?> safeParseListExprAsync(
-  Object? source, {
-  Object? fallback,
-}) async =>
-    safeParseListExpr(
-      source,
-      fallback: fallback,
-    );
 
 Expression<List>? safeParseListExpr(
   Object? source, {
@@ -279,57 +205,8 @@ Expression<List>? safeParseListExpr(
       }
     }
   }
-
   return null;
 }
-
-Future<T?> safeParseObjAsync<T>(
-  T? source, {
-  T? fallback,
-}) async =>
-    safeParseObj(
-      source,
-      fallback: fallback,
-    );
-
-T? safeParseObj<T>(
-  T? source, {
-  T? fallback,
-}) =>
-    source ?? fallback;
-
-Future<Expression<T>?> safeParseObjExprAsync<T>(
-  T? source, {
-  T? fallback,
-}) async =>
-    safeParseObjExpr(
-      source,
-      fallback: fallback,
-    );
-
-Expression<T>? safeParseObjExpr<T>(
-  T? source, {
-  T? fallback,
-}) {
-  if (source != null) {
-    return ValueExpression(source);
-  } else {
-    if (fallback != null) {
-      return ValueExpression(fallback);
-    }
-  }
-
-  return null;
-}
-
-Future<String?> safeParseStrAsync(
-  Object? source, {
-  String? fallback,
-}) async =>
-    safeParseStr(
-      source,
-      fallback: fallback,
-    );
 
 String? safeParseStr(
   Object? source, {
@@ -337,17 +214,8 @@ String? safeParseStr(
 }) =>
     source?.toString() ?? fallback;
 
-Future<Expression<String>?> safeParseStrExprAsync(
-  String? source, {
-  String? fallback,
-}) async =>
-    safeParseStrExpr(
-      source,
-      fallback: fallback,
-    );
-
 Expression<String>? safeParseStrExpr(
-  String? source, {
+  Object? source, {
   String? fallback,
 }) {
   if (source is String && source.contains("@{")) {
@@ -360,25 +228,16 @@ Expression<String>? safeParseStrExpr(
 
   final value = source;
   if (value != null) {
-    return ValueExpression(value);
+    return ValueExpression(value.toString());
   }
 
   return fallback != null ? ValueExpression(fallback) : null;
 }
 
-Future<Color?> safeParseColorAsync(
-  Object? source,
-) async =>
-    safeParseColor(
-      source,
-    );
-
 Color? safeParseColor(Object? source) {
   if (source is Color) {
     return source;
-  }
-
-  if (source is String) {
+  } else if (source is String) {
     final colorValue = source.substring(1).toUpperCase();
     String? colorArgbHex;
     if (colorValue.length == 3) {
@@ -412,15 +271,6 @@ Color? safeParseColor(Object? source) {
   return null;
 }
 
-Future<Expression<Color>?> safeParseColorExprAsync(
-  Object? source, {
-  Color? fallback,
-}) async =>
-    safeParseColorExpr(
-      source,
-      fallback: fallback,
-    );
-
 Expression<Color>? safeParseColorExpr(
   Object? source, {
   Color? fallback,
@@ -441,13 +291,6 @@ Expression<Color>? safeParseColorExpr(
   return fallback != null ? ValueExpression(fallback) : null;
 }
 
-Future<int?> safeParseIntAsync(
-  Object? source,
-) async =>
-    safeParseInt(
-      source,
-    );
-
 int? safeParseInt(Object? source) {
   if (source is int) {
     return source;
@@ -458,15 +301,6 @@ int? safeParseInt(Object? source) {
   }
   return null;
 }
-
-Future<Expression<int>?> safeParseIntExprAsync(
-  Object? source, {
-  int? fallback,
-}) async =>
-    safeParseIntExpr(
-      source,
-      fallback: fallback,
-    );
 
 Expression<int>? safeParseIntExpr(
   Object? source, {
@@ -488,34 +322,16 @@ Expression<int>? safeParseIntExpr(
   return fallback != null ? ValueExpression(fallback) : null;
 }
 
-Future<double?> safeParseDoubleAsync(
-  Object? source,
-) async =>
-    safeParseDouble(
-      source,
-    );
-
 double? safeParseDouble(Object? source) {
   if (source is double) {
     return source;
-  }
-  if (source is int) {
+  } else if (source is int) {
     return source.toDouble();
-  }
-  if (source is String) {
+  } else if (source is String) {
     return double.tryParse(source);
   }
   return null;
 }
-
-Future<Expression<double>?> safeParseDoubleExprAsync(
-  Object? source, {
-  double? fallback,
-}) async =>
-    safeParseDoubleExpr(
-      source,
-      fallback: fallback,
-    );
 
 Expression<double>? safeParseDoubleExpr(
   Object? source, {
@@ -537,19 +353,10 @@ Expression<double>? safeParseDoubleExpr(
   return fallback != null ? ValueExpression(fallback) : null;
 }
 
-Future<Uri?> safeParseUriAsync(
-  Object? source,
-) async =>
-    safeParseUri(
-      source,
-    );
-
 Uri? safeParseUri(Object? source) {
   if (source is Uri) {
     return source;
-  }
-
-  if (source is String) {
+  } else if (source is String) {
     // The implementation of the parser replaces '+' with a ' ',
     // which is incorrect. Needs to replace the symbol in advance.
     return Uri.tryParse(source.replaceAll('+', '%2B'));
@@ -557,15 +364,6 @@ Uri? safeParseUri(Object? source) {
 
   return null;
 }
-
-Future<Expression<Uri>?> safeParseUriExprAsync(
-  Object? source, {
-  Uri? fallback,
-}) async =>
-    safeParseUriExpr(
-      source,
-      fallback: fallback,
-    );
 
 Expression<Uri>? safeParseUriExpr(
   Object? source, {
@@ -587,36 +385,23 @@ Expression<Uri>? safeParseUriExpr(
   return fallback != null ? ValueExpression(fallback) : null;
 }
 
-Future<bool?> safeParseBoolAsync(
-  Object? source,
-) async =>
-    safeParseBool(
-      source,
-    );
-
 bool? safeParseBool(Object? source) {
   if (source is bool) {
     return source;
-  }
-
-  if (source is int) {
+  } else if (source is int) {
     switch (source) {
       case 1:
         return true;
       case 0:
         return false;
     }
-  }
-
-  if (source is double) {
+  } else if (source is double) {
     if (source == 1.0) {
       return true;
     } else if (source == 0.0) {
       return false;
     }
-  }
-
-  if (source is String) {
+  } else if (source is String) {
     switch (source.toLowerCase()) {
       case 'true':
         return true;
@@ -637,15 +422,6 @@ bool? safeParseBool(Object? source) {
 
   return null;
 }
-
-Future<Expression<bool>?> safeParseBoolExprAsync(
-  Object? source, {
-  bool? fallback,
-}) async =>
-    safeParseBoolExpr(
-      source,
-      fallback: fallback,
-    );
 
 Expression<bool>? safeParseBoolExpr(
   Object? source, {
