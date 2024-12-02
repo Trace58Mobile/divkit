@@ -18207,6 +18207,7 @@
   "test_data/perf_test_data/without_templates.json":"divkit/public/test_data/perf_test_data/without_templates.json",
   "test_data/regression_test_data/README.md":"divkit/public/test_data/regression_test_data/README.md",
   "test_data/regression_test_data/accessibility/auto_types.json":"divkit/public/test_data/regression_test_data/accessibility/auto_types.json",
+  "test_data/regression_test_data/accessibility/checkbox.json":"divkit/public/test_data/regression_test_data/accessibility/checkbox.json",
   "test_data/regression_test_data/accessibility/descriptions.json":"divkit/public/test_data/regression_test_data/accessibility/descriptions.json",
   "test_data/regression_test_data/accessibility/image_and_clickable_range.json":"divkit/public/test_data/regression_test_data/accessibility/image_and_clickable_range.json",
   "test_data/regression_test_data/accessibility/mode/default.json":"divkit/public/test_data/regression_test_data/accessibility/mode/default.json",
