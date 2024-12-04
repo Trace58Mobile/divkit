@@ -19529,6 +19529,7 @@
   "visual-editor/src/lib/components/simple-props/RadioProp.svelte":"divkit/public/visual-editor/src/lib/components/simple-props/RadioProp.svelte",
   "visual-editor/src/lib/components/simple-props/RotationGroupProp.svelte":"divkit/public/visual-editor/src/lib/components/simple-props/RotationGroupProp.svelte",
   "visual-editor/src/lib/components/simple-props/RotationProp.svelte":"divkit/public/visual-editor/src/lib/components/simple-props/RotationProp.svelte",
+  "visual-editor/src/lib/components/simple-props/SelectFontFamilyProp.svelte":"divkit/public/visual-editor/src/lib/components/simple-props/SelectFontFamilyProp.svelte",
   "visual-editor/src/lib/components/simple-props/SelectOptionsItem.svelte":"divkit/public/visual-editor/src/lib/components/simple-props/SelectOptionsItem.svelte",
   "visual-editor/src/lib/components/simple-props/SelectOptionsProp.svelte":"divkit/public/visual-editor/src/lib/components/simple-props/SelectOptionsProp.svelte",
   "visual-editor/src/lib/components/simple-props/SelectProp.svelte":"divkit/public/visual-editor/src/lib/components/simple-props/SelectProp.svelte",
