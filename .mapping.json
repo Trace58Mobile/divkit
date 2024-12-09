@@ -13514,6 +13514,8 @@
   "client/ios/Tests/reference_snapshots/div-grid/content-not-fit-with-paddings_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-grid/content-not-fit-with-paddings_414@3x.png",
   "client/ios/Tests/reference_snapshots/div-grid/corners_radius_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-grid/corners_radius_375@2x.png",
   "client/ios/Tests/reference_snapshots/div-grid/corners_radius_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-grid/corners_radius_414@3x.png",
+  "client/ios/Tests/reference_snapshots/div-grid/empty_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-grid/empty_375@2x.png",
+  "client/ios/Tests/reference_snapshots/div-grid/empty_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-grid/empty_414@3x.png",
   "client/ios/Tests/reference_snapshots/div-grid/examples/example_1_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-grid/examples/example_1_375@2x.png",
   "client/ios/Tests/reference_snapshots/div-grid/examples/example_1_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-grid/examples/example_1_414@3x.png",
   "client/ios/Tests/reference_snapshots/div-grid/examples/example_2_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-grid/examples/example_2_375@2x.png",
