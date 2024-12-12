@@ -1460,6 +1460,7 @@
   "client/android/div/src/main/res/drawable-xxhdpi/ic_more_vert_white_24dp.png":"divkit/public/client/android/div/src/main/res/drawable-xxhdpi/ic_more_vert_white_24dp.png",
   "client/android/div/src/main/res/drawable-xxhdpi/overflow_menu_button.png":"divkit/public/client/android/div/src/main/res/drawable-xxhdpi/overflow_menu_button.png",
   "client/android/div/src/main/res/drawable/button_background.xml":"divkit/public/client/android/div/src/main/res/drawable/button_background.xml",
+  "client/android/div/src/main/res/drawable/cursor_drawable.xml":"divkit/public/client/android/div/src/main/res/drawable/cursor_drawable.xml",
   "client/android/div/src/main/res/drawable/div_button_background.xml":"divkit/public/client/android/div/src/main/res/drawable/div_button_background.xml",
   "client/android/div/src/main/res/drawable/div_gallery_item_border.xml":"divkit/public/client/android/div/src/main/res/drawable/div_gallery_item_border.xml",
   "client/android/div/src/main/res/drawable/error_counter_background.xml":"divkit/public/client/android/div/src/main/res/drawable/error_counter_background.xml",
