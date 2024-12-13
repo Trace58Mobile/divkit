@@ -1335,6 +1335,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/view2/reuse/util/RebindLogUtils.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/reuse/util/RebindLogUtils.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/reuse/util/RebindTokenUtils.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/reuse/util/RebindTokenUtils.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/reuse/util/RebindUtils.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/reuse/util/RebindUtils.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/view2/spannable/BaselineShiftSpan.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/spannable/BaselineShiftSpan.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/spannable/FontFeatureSpan.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/spannable/FontFeatureSpan.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/spannable/FontSizeSpan.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/spannable/FontSizeSpan.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/spannable/LineHeightWithTopOffsetSpan.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/spannable/LineHeightWithTopOffsetSpan.kt",
