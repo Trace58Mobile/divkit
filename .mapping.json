@@ -11735,6 +11735,7 @@
   "client/ios/DivKit/Expressions/Functions/MathOperators.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/MathOperators.swift",
   "client/ios/DivKit/Expressions/Functions/StringFunctions.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/StringFunctions.swift",
   "client/ios/DivKit/Expressions/Functions/ToStringFunctions.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/ToStringFunctions.swift",
+  "client/ios/DivKit/Expressions/Functions/TrigonometricFunctions.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/TrigonometricFunctions.swift",
   "client/ios/DivKit/Expressions/Functions/TryOperator.swift":"divkit/public/client/ios/DivKit/Expressions/Functions/TryOperator.swift",
   "client/ios/DivKit/Expressions/FunctionsProvider.swift":"divkit/public/client/ios/DivKit/Expressions/FunctionsProvider.swift",
   "client/ios/DivKit/Expressions/Serialization/DictionaryExtensions.swift":"divkit/public/client/ios/DivKit/Expressions/Serialization/DictionaryExtensions.swift",
