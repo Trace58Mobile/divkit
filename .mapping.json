@@ -10906,8 +10906,6 @@
   "client/android/ui-test-common/src/main/java/com/yandex/test/util/TestRules.kt":"divkit/public/client/android/ui-test-common/src/main/java/com/yandex/test/util/TestRules.kt",
   "client/android/ui-test-common/src/main/java/com/yandex/test/util/Threads.kt":"divkit/public/client/android/ui-test-common/src/main/java/com/yandex/test/util/Threads.kt",
   "client/android/ui-test-common/src/main/java/com/yandex/test/util/UiAutomator.kt":"divkit/public/client/android/ui-test-common/src/main/java/com/yandex/test/util/UiAutomator.kt",
-  "client/android/unit-test-common/build.gradle":"divkit/public/client/android/unit-test-common/build.gradle",
-  "client/android/unit-test-common/src/main/java/com/yandex/div/test/DivKitGlobalConfigProvider.java":"divkit/public/client/android/unit-test-common/src/main/java/com/yandex/div/test/DivKitGlobalConfigProvider.java",
   "client/android/utils/build.gradle":"divkit/public/client/android/utils/build.gradle",
   "client/android/utils/jacoco.excludes":"divkit/public/client/android/utils/jacoco.excludes",
   "client/android/utils/proguard-rules.pro":"divkit/public/client/android/utils/proguard-rules.pro",
