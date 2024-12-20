@@ -17633,6 +17633,7 @@
   "client/web/divkit/webpack.config.js":"divkit/public/client/web/divkit/webpack.config.js",
   "compat_data/actions.json":"divkit/public/compat_data/actions.json",
   "compat_data/div-accessibility.json":"divkit/public/compat_data/div-accessibility.json",
+  "compat_data/div-actionable.json":"divkit/public/compat_data/div-actionable.json",
   "compat_data/div-base.json":"divkit/public/compat_data/div-base.json",
   "compat_data/div-container.json":"divkit/public/compat_data/div-container.json",
   "compat_data/div-focus.json":"divkit/public/compat_data/div-focus.json",
