@@ -15322,6 +15322,7 @@
   "client/web/divkit/src/expressions/funcs/std.ts":"divkit/public/client/web/divkit/src/expressions/funcs/std.ts",
   "client/web/divkit/src/expressions/funcs/stored.ts":"divkit/public/client/web/divkit/src/expressions/funcs/stored.ts",
   "client/web/divkit/src/expressions/funcs/strings.ts":"divkit/public/client/web/divkit/src/expressions/funcs/strings.ts",
+  "client/web/divkit/src/expressions/funcs/trigonometry.ts":"divkit/public/client/web/divkit/src/expressions/funcs/trigonometry.ts",
   "client/web/divkit/src/expressions/globalVariablesController.ts":"divkit/public/client/web/divkit/src/expressions/globalVariablesController.ts",
   "client/web/divkit/src/expressions/json.ts":"divkit/public/client/web/divkit/src/expressions/json.ts",
   "client/web/divkit/src/expressions/parserCache.ts":"divkit/public/client/web/divkit/src/expressions/parserCache.ts",
