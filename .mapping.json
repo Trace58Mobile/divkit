@@ -13560,6 +13560,7 @@
   "client/ios/LayoutKit/LayoutKit/ClosureIntrinsicCalculator.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/ClosureIntrinsicCalculator.swift",
   "client/ios/LayoutKit/LayoutKit/Exports.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Exports.swift",
   "client/ios/LayoutKit/LayoutKit/GenericViewBlock.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/GenericViewBlock.swift",
+  "client/ios/LayoutKit/LayoutKit/Tooltips/TooltipAnchorView.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Tooltips/TooltipAnchorView.swift",
   "client/ios/LayoutKit/LayoutKit/Tooltips/TooltipFactory.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Tooltips/TooltipFactory.swift",
   "client/ios/LayoutKit/LayoutKit/Tooltips/TooltipManager.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Tooltips/TooltipManager.swift",
   "client/ios/LayoutKit/LayoutKit/Types.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Types.swift",
