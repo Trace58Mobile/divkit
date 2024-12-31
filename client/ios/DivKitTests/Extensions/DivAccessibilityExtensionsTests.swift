@@ -2,7 +2,7 @@
 import VGSL
 import XCTest
 
-final class DivAccessibilityExtentionsTests: XCTestCase {
+final class DivAccessibilityExtensionsTests: XCTestCase {
   func test_resolve_Empty() {
     let element = DivAccessibility()
       .resolve()
