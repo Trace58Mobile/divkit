@@ -12824,7 +12824,6 @@
   "client/ios/DivKit/Variables/DivVariableName.swift":"divkit/public/client/ios/DivKit/Variables/DivVariableName.swift",
   "client/ios/DivKit/Variables/DivVariableStorage.swift":"divkit/public/client/ios/DivKit/Variables/DivVariableStorage.swift",
   "client/ios/DivKit/Variables/DivVariableTracker.swift":"divkit/public/client/ios/DivKit/Variables/DivVariableTracker.swift",
-  "client/ios/DivKit/Variables/DivVariableUpdater.swift":"divkit/public/client/ios/DivKit/Variables/DivVariableUpdater.swift",
   "client/ios/DivKit/Variables/DivVariableValue.swift":"divkit/public/client/ios/DivKit/Variables/DivVariableValue.swift",
   "client/ios/DivKit/Variables/DivVariablesStorage.swift":"divkit/public/client/ios/DivKit/Variables/DivVariablesStorage.swift",
   "client/ios/DivKit/Views/DivBlockProvider.swift":"divkit/public/client/ios/DivKit/Views/DivBlockProvider.swift",
