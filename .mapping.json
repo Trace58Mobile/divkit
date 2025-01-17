@@ -19751,6 +19751,7 @@
   "test_data/regression_test_data/indicator/indicator_with_invisible_items.json":"divkit/public/test_data/regression_test_data/indicator/indicator_with_invisible_items.json",
   "test_data/regression_test_data/indicator/indicator_with_invisible_items_and_infinite_scroll.json":"divkit/public/test_data/regression_test_data/indicator/indicator_with_invisible_items_and_infinite_scroll.json",
   "test_data/regression_test_data/input.json":"divkit/public/test_data/regression_test_data/input.json",
+  "test_data/regression_test_data/input_focus.json":"divkit/public/test_data/regression_test_data/input_focus.json",
   "test_data/regression_test_data/input_inside_pager.json":"divkit/public/test_data/regression_test_data/input_inside_pager.json",
   "test_data/regression_test_data/input_is_enabled.json":"divkit/public/test_data/regression_test_data/input_is_enabled.json",
   "test_data/regression_test_data/input_keyboard_types.json":"divkit/public/test_data/regression_test_data/input_keyboard_types.json",
