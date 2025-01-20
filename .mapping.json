@@ -15590,6 +15590,8 @@
   "client/ios/Tests/reference_snapshots/div-text/text-properties_414@3x_step5.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/text-properties_414@3x_step5.png",
   "client/ios/Tests/reference_snapshots/div-text/text-properties_414@3x_step6.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/text-properties_414@3x_step6.png",
   "client/ios/Tests/reference_snapshots/div-text/text-properties_414@3x_step7.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/text-properties_414@3x_step7.png",
+  "client/ios/Tests/reference_snapshots/div-text/text_range_baseline_offset_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/text_range_baseline_offset_375@2x.png",
+  "client/ios/Tests/reference_snapshots/div-text/text_range_baseline_offset_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/text_range_baseline_offset_414@3x.png",
   "client/ios/Tests/reference_snapshots/div-text/text_range_with_cloud_background_375@2x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/text_range_with_cloud_background_375@2x.png",
   "client/ios/Tests/reference_snapshots/div-text/text_range_with_cloud_background_414@3x.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/text_range_with_cloud_background_414@3x.png",
   "client/ios/Tests/reference_snapshots/div-text/text_range_without_bound_375@2x_step0.png":"divkit/public/client/ios/Tests/reference_snapshots/div-text/text_range_without_bound_375@2x_step0.png",
