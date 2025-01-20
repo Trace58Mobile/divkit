@@ -15854,6 +15854,7 @@
   "client/web/divkit/src/components/tooltip/Tooltip.module.css":"divkit/public/client/web/divkit/src/components/tooltip/Tooltip.module.css",
   "client/web/divkit/src/components/tooltip/Tooltip.svelte":"divkit/public/client/web/divkit/src/components/tooltip/Tooltip.svelte",
   "client/web/divkit/src/components/typeMap.ts":"divkit/public/client/web/divkit/src/components/typeMap.ts",
+  "client/web/divkit/src/components/utilities/Actionable.module.css":"divkit/public/client/web/divkit/src/components/utilities/Actionable.module.css",
   "client/web/divkit/src/components/utilities/Actionable.svelte":"divkit/public/client/web/divkit/src/components/utilities/Actionable.svelte",
   "client/web/divkit/src/components/utilities/Arrows.module.css":"divkit/public/client/web/divkit/src/components/utilities/Arrows.module.css",
   "client/web/divkit/src/components/utilities/DevtoolHolder.svelte":"divkit/public/client/web/divkit/src/components/utilities/DevtoolHolder.svelte",
