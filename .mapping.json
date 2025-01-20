@@ -1005,7 +1005,6 @@
   "client/android/div/jacoco.excludes":"divkit/public/client/android/div/jacoco.excludes",
   "client/android/div/lint.xml":"divkit/public/client/android/div/lint.xml",
   "client/android/div/proguard-rules.pro":"divkit/public/client/android/div/proguard-rules.pro",
-  "client/android/div/src/main/java/androidx/appcompat/widget/LinearLayoutWithCenteredDividers.kt":"divkit/public/client/android/div/src/main/java/androidx/appcompat/widget/LinearLayoutWithCenteredDividers.kt",
   "client/android/div/src/main/java/androidx/recyclerview/widget/DivLinearLayoutManager.kt":"divkit/public/client/android/div/src/main/java/androidx/recyclerview/widget/DivLinearLayoutManager.kt",
   "client/android/div/src/main/java/com/yandex/div/core/DecodeBase64ImageTask.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/DecodeBase64ImageTask.kt",
   "client/android/div/src/main/java/com/yandex/div/core/Div2Context.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/Div2Context.kt",
