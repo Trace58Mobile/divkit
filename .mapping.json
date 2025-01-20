@@ -15813,6 +15813,7 @@
   "client/web/divkit/src/client-devtool.ts":"divkit/public/client/web/divkit/src/client-devtool.ts",
   "client/web/divkit/src/client.ts":"divkit/public/client/web/divkit/src/client.ts",
   "client/web/divkit/src/components.js":"divkit/public/client/web/divkit/src/components.js",
+  "client/web/divkit/src/components/Cls.module.css":"divkit/public/client/web/divkit/src/components/Cls.module.css",
   "client/web/divkit/src/components/Root.module.css":"divkit/public/client/web/divkit/src/components/Root.module.css",
   "client/web/divkit/src/components/Root.svelte":"divkit/public/client/web/divkit/src/components/Root.svelte",
   "client/web/divkit/src/components/container/Container.module.css":"divkit/public/client/web/divkit/src/components/container/Container.module.css",
