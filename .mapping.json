@@ -674,7 +674,6 @@
   "client/android/div-data/src/main/java/com/yandex/div/json/expressions/Expressions.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/json/expressions/Expressions.kt",
   "client/android/div-data/src/main/java/com/yandex/div/json/templates/CachingTemplateProvider.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/json/templates/CachingTemplateProvider.kt",
   "client/android/div-data/src/main/java/com/yandex/div/json/templates/InMemoryTemplateProvider.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/json/templates/InMemoryTemplateProvider.kt",
-  "client/android/div-data/src/main/java/com/yandex/div/json/templates/MainTemplateProvider.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/json/templates/MainTemplateProvider.kt",
   "client/android/div-data/src/main/java/com/yandex/div/json/templates/TemplateProvider.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/json/templates/TemplateProvider.kt",
   "client/android/div-data/src/main/java/com/yandex/div/serialization/BuiltInParser.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/serialization/BuiltInParser.kt",
   "client/android/div-data/src/main/java/com/yandex/div/serialization/Deserializer.kt":"divkit/public/client/android/div-data/src/main/java/com/yandex/div/serialization/Deserializer.kt",
