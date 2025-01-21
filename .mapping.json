@@ -18699,6 +18699,7 @@
   "compat_data/div-switch.json":"divkit/public/compat_data/div-switch.json",
   "compat_data/div-tabs.json":"divkit/public/compat_data/div-tabs.json",
   "compat_data/div-text.json":"divkit/public/compat_data/div-text.json",
+  "compat_data/div-tooltip.json":"divkit/public/compat_data/div-tooltip.json",
   "compat_data/div-video.json":"divkit/public/compat_data/div-video.json",
   "compat_data/expressions.json":"divkit/public/compat_data/expressions.json",
   "compat_data/extensions.json":"divkit/public/compat_data/extensions.json",
