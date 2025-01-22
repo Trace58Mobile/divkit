@@ -19850,6 +19850,7 @@
   "test_data/regression_test_data/timers/endless-timer.json":"divkit/public/test_data/regression_test_data/timers/endless-timer.json",
   "test_data/regression_test_data/timers/typed-common-timer.json":"divkit/public/test_data/regression_test_data/timers/typed-common-timer.json",
   "test_data/regression_test_data/tooltips/tooltip-positions.json":"divkit/public/test_data/regression_test_data/tooltips/tooltip-positions.json",
+  "test_data/regression_test_data/tooltips/tooltip-with-states.json":"divkit/public/test_data/regression_test_data/tooltips/tooltip-with-states.json",
   "test_data/regression_test_data/tooltips/tooltips.json":"divkit/public/test_data/regression_test_data/tooltips/tooltips.json",
   "test_data/regression_test_data/typed-tooltips.json":"divkit/public/test_data/regression_test_data/typed-tooltips.json",
   "test_data/regression_test_data/typed_stored_value.json":"divkit/public/test_data/regression_test_data/typed_stored_value.json",
