@@ -5,9 +5,9 @@ import android.view.View
 import androidx.recyclerview.widget.RecyclerView
 import kotlin.math.roundToInt
 
-internal class PageItemDecoration(
+internal class FixedPageSizeItemDecoration(
     paddings: DivPagerPaddingsHolder,
-    sizeProvider: DivPagerPageSizeProvider,
+    sizeProvider: FixedPageSizeProvider,
     isHorizontal: Boolean,
 ) : RecyclerView.ItemDecoration() {
 
