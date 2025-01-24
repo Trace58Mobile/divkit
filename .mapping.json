@@ -15990,6 +15990,7 @@
   "client/web/divkit/src/utils/borderRadius.ts":"divkit/public/client/web/divkit/src/utils/borderRadius.ts",
   "client/web/divkit/src/utils/changeBoundsTransition.ts":"divkit/public/client/web/divkit/src/utils/changeBoundsTransition.ts",
   "client/web/divkit/src/utils/clamp.ts":"divkit/public/client/web/divkit/src/utils/clamp.ts",
+  "client/web/divkit/src/utils/componentUtils.ts":"divkit/public/client/web/divkit/src/utils/componentUtils.ts",
   "client/web/divkit/src/utils/constStore.ts":"divkit/public/client/web/divkit/src/utils/constStore.ts",
   "client/web/divkit/src/utils/container.ts":"divkit/public/client/web/divkit/src/utils/container.ts",
   "client/web/divkit/src/utils/contenteditable.ts":"divkit/public/client/web/divkit/src/utils/contenteditable.ts",
