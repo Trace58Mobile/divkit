@@ -12665,6 +12665,7 @@
   "client/ios/DivKit/Actions/DivActionURLHandler.swift":"divkit/public/client/ios/DivKit/Actions/DivActionURLHandler.swift",
   "client/ios/DivKit/Actions/DivUrlHandler.swift":"divkit/public/client/ios/DivKit/Actions/DivUrlHandler.swift",
   "client/ios/DivKit/Actions/DivVideoAction.swift":"divkit/public/client/ios/DivKit/Actions/DivVideoAction.swift",
+  "client/ios/DivKit/Actions/DownloadActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/DownloadActionHandler.swift",
   "client/ios/DivKit/Actions/FocusElementActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/FocusElementActionHandler.swift",
   "client/ios/DivKit/Actions/ScrollActionHandler.swift":"divkit/public/client/ios/DivKit/Actions/ScrollActionHandler.swift",
   "client/ios/DivKit/Actions/ScrollMode.swift":"divkit/public/client/ios/DivKit/Actions/ScrollMode.swift",
