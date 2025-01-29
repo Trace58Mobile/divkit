@@ -1233,6 +1233,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivBackgroundBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivBackgroundBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivBaseBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivBaseBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivCollectionAdapter.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivCollectionAdapter.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivCollectionViewHolder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivCollectionViewHolder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivContainerBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivContainerBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivCustomBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivCustomBinder.kt",
   "client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivFocusBinder.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/view2/divs/DivFocusBinder.kt",
