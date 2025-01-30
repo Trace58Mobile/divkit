@@ -11784,6 +11784,7 @@
   "client/android/utils/src/main/java/com/yandex/div/internal/util/NestedHorizontalScrollCompanion.java":"divkit/public/client/android/utils/src/main/java/com/yandex/div/internal/util/NestedHorizontalScrollCompanion.java",
   "client/android/utils/src/main/java/com/yandex/div/internal/util/PermissionUtils.java":"divkit/public/client/android/utils/src/main/java/com/yandex/div/internal/util/PermissionUtils.java",
   "client/android/utils/src/main/java/com/yandex/div/internal/util/SingleThreadExecutor.kt":"divkit/public/client/android/utils/src/main/java/com/yandex/div/internal/util/SingleThreadExecutor.kt",
+  "client/android/utils/src/main/java/com/yandex/div/internal/util/TextViews.kt":"divkit/public/client/android/utils/src/main/java/com/yandex/div/internal/util/TextViews.kt",
   "client/android/utils/src/main/java/com/yandex/div/internal/util/UiThreadHandler.kt":"divkit/public/client/android/utils/src/main/java/com/yandex/div/internal/util/UiThreadHandler.kt",
   "client/android/version.gradle":"divkit/public/client/android/version.gradle",
   "client/android/video-custom/README.md":"divkit/public/client/android/video-custom/README.md",
