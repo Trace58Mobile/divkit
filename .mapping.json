@@ -21355,6 +21355,7 @@
   "visual-editor/src/lib/utils/parseConstraint.ts":"divkit/public/visual-editor/src/lib/utils/parseConstraint.ts",
   "visual-editor/src/lib/utils/range.test.ts":"divkit/public/visual-editor/src/lib/utils/range.test.ts",
   "visual-editor/src/lib/utils/range.ts":"divkit/public/visual-editor/src/lib/utils/range.ts",
+  "visual-editor/src/lib/utils/rectAngleIntersection.ts":"divkit/public/visual-editor/src/lib/utils/rectAngleIntersection.ts",
   "visual-editor/src/lib/utils/renameTemplates.test.ts":"divkit/public/visual-editor/src/lib/utils/renameTemplates.test.ts",
   "visual-editor/src/lib/utils/renameTemplates.ts":"divkit/public/visual-editor/src/lib/utils/renameTemplates.ts",
   "visual-editor/src/lib/utils/scrollIntoView.ts":"divkit/public/visual-editor/src/lib/utils/scrollIntoView.ts",
