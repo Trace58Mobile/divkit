@@ -12858,6 +12858,7 @@
   "client/ios/DivKit/DivBlockModelingContext.swift":"divkit/public/client/ios/DivKit/DivBlockModelingContext.swift",
   "client/ios/DivKit/DivBlockStateStorage.swift":"divkit/public/client/ios/DivKit/DivBlockStateStorage.swift",
   "client/ios/DivKit/DivCardID.swift":"divkit/public/client/ios/DivKit/DivCardID.swift",
+  "client/ios/DivKit/DivCardUpdateReson.swift":"divkit/public/client/ios/DivKit/DivCardUpdateReson.swift",
   "client/ios/DivKit/DivError.swift":"divkit/public/client/ios/DivKit/DivError.swift",
   "client/ios/DivKit/DivErrorsStorage.swift":"divkit/public/client/ios/DivKit/DivErrorsStorage.swift",
   "client/ios/DivKit/DivExtensionHandler.swift":"divkit/public/client/ios/DivKit/DivExtensionHandler.swift",
