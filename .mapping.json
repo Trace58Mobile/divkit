@@ -19660,6 +19660,7 @@
   "site/client/src/types/monacoEnv.d.ts":"divkit/public/site/client/src/types/monacoEnv.d.ts",
   "site/client/src/types/webpack.d.ts":"divkit/public/site/client/src/types/webpack.d.ts",
   "site/client/src/utils/capitalize.ts":"divkit/public/site/client/src/utils/capitalize.ts",
+  "site/client/src/utils/colors.ts":"divkit/public/site/client/src/utils/colors.ts",
   "site/client/src/utils/compareVersions.ts":"divkit/public/site/client/src/utils/compareVersions.ts",
   "site/client/src/utils/const.ts":"divkit/public/site/client/src/utils/const.ts",
   "site/client/src/utils/debounce.ts":"divkit/public/site/client/src/utils/debounce.ts",
