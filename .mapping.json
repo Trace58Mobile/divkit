@@ -21750,6 +21750,7 @@
   "visual-editor/src/lib/utils/stringifyWithLoc.ts":"divkit/public/visual-editor/src/lib/utils/stringifyWithLoc.ts",
   "visual-editor/src/lib/utils/sum.test.ts":"divkit/public/visual-editor/src/lib/utils/sum.test.ts",
   "visual-editor/src/lib/utils/sum.ts":"divkit/public/visual-editor/src/lib/utils/sum.ts",
+  "visual-editor/src/lib/utils/supportsPlainTextOnly.ts":"divkit/public/visual-editor/src/lib/utils/supportsPlainTextOnly.ts",
   "visual-editor/src/lib/utils/tanker.test.ts":"divkit/public/visual-editor/src/lib/utils/tanker.test.ts",
   "visual-editor/src/lib/utils/tanker.ts":"divkit/public/visual-editor/src/lib/utils/tanker.ts",
   "visual-editor/src/lib/utils/tree.ts":"divkit/public/visual-editor/src/lib/utils/tree.ts",
