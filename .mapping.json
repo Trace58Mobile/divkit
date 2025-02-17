@@ -13960,6 +13960,7 @@
   "client/ios/LayoutKit/LayoutKit/Blocks/BlockError.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/BlockError.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/BlockTooltip+Layout.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/BlockTooltip+Layout.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/BlockTooltip.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/BlockTooltip.swift",
+  "client/ios/LayoutKit/LayoutKit/Blocks/BlockTooltipParams.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/BlockTooltipParams.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/BlockWithLayout.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/BlockWithLayout.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/BlockWithTraits.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/BlockWithTraits.swift",
   "client/ios/LayoutKit/LayoutKit/Blocks/BlocksStateExtensions.swift":"divkit/public/client/ios/LayoutKit/LayoutKit/Blocks/BlocksStateExtensions.swift",
