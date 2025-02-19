@@ -16520,7 +16520,6 @@
   "client/web/divkit/src/types/layoutParams.d.ts":"divkit/public/client/web/divkit/src/types/layoutParams.d.ts",
   "client/web/divkit/src/types/orientation.d.ts":"divkit/public/client/web/divkit/src/types/orientation.d.ts",
   "client/web/divkit/src/types/pager.d.ts":"divkit/public/client/web/divkit/src/types/pager.d.ts",
-  "client/web/divkit/src/types/patch.d.ts":"divkit/public/client/web/divkit/src/types/patch.d.ts",
   "client/web/divkit/src/types/select.d.ts":"divkit/public/client/web/divkit/src/types/select.d.ts",
   "client/web/divkit/src/types/separator.d.ts":"divkit/public/client/web/divkit/src/types/separator.d.ts",
   "client/web/divkit/src/types/shape.d.ts":"divkit/public/client/web/divkit/src/types/shape.d.ts",
