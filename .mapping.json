@@ -1400,6 +1400,7 @@
   "client/android/div/src/main/java/com/yandex/div/internal/drawable/RadialGradientDrawable.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/drawable/RadialGradientDrawable.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/drawable/RoundedRectDrawable.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/drawable/RoundedRectDrawable.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/drawable/ScalingDrawable.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/drawable/ScalingDrawable.kt",
+  "client/android/div/src/main/java/com/yandex/div/internal/graphics/Colormap.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/graphics/Colormap.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/spannable/LetterSpacingSpan.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/spannable/LetterSpacingSpan.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/spannable/NoStrikethroughSpan.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/spannable/NoStrikethroughSpan.kt",
   "client/android/div/src/main/java/com/yandex/div/internal/spannable/NoUnderlineSpan.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/internal/spannable/NoUnderlineSpan.kt",
