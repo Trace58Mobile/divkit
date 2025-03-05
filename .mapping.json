@@ -13896,6 +13896,7 @@
   "client/ios/DivKitTests/Actions/MockDivActionHandler.swift":"divkit/public/client/ios/DivKitTests/Actions/MockDivActionHandler.swift",
   "client/ios/DivKitTests/Actions/ScrollActionHandlerTests.swift":"divkit/public/client/ios/DivKitTests/Actions/ScrollActionHandlerTests.swift",
   "client/ios/DivKitTests/Actions/SetStoredValueActionHandlerTests.swift":"divkit/public/client/ios/DivKitTests/Actions/SetStoredValueActionHandlerTests.swift",
+  "client/ios/DivKitTests/Actions/SubmitActionHandlerTests.swift":"divkit/public/client/ios/DivKitTests/Actions/SubmitActionHandlerTests.swift",
   "client/ios/DivKitTests/DivBlockModelingContextTests.swift":"divkit/public/client/ios/DivKitTests/DivBlockModelingContextTests.swift",
   "client/ios/DivKitTests/DivBlockStateStorageTests.swift":"divkit/public/client/ios/DivKitTests/DivBlockStateStorageTests.swift",
   "client/ios/DivKitTests/DivDataParsingTests.swift":"divkit/public/client/ios/DivKitTests/DivDataParsingTests.swift",
