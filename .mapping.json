@@ -13391,6 +13391,7 @@
   "client/ios/DivKit/Extensions/DivTransformExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivTransformExtensions.swift",
   "client/ios/DivKit/Extensions/DivTypedValueExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivTypedValueExtensions.swift",
   "client/ios/DivKit/Extensions/DivVideoExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivVideoExtensions.swift",
+  "client/ios/DivKit/Extensions/DivVisibilityActionBase.swift":"divkit/public/client/ios/DivKit/Extensions/DivVisibilityActionBase.swift",
   "client/ios/DivKit/Extensions/DivVisibilityActionExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivVisibilityActionExtensions.swift",
   "client/ios/DivKit/Extensions/FontFeatureSettingsParser.swift":"divkit/public/client/ios/DivKit/Extensions/FontFeatureSettingsParser.swift",
   "client/ios/DivKit/Extensions/GradientExtentions.swift":"divkit/public/client/ios/DivKit/Extensions/GradientExtentions.swift",
