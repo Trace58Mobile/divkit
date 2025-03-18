@@ -1176,6 +1176,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/util/SparseArrays.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/SparseArrays.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/SynchronizedWeakHashMap.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/SynchronizedWeakHashMap.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/TypeConverter.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/TypeConverter.kt",
+  "client/android/div/src/main/java/com/yandex/div/core/util/ViewProperty.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/ViewProperty.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/Views.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/Views.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/inputfilter/BaseInputFilter.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/inputfilter/BaseInputFilter.kt",
   "client/android/div/src/main/java/com/yandex/div/core/util/inputfilter/ExpressionInputFilter.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/util/inputfilter/ExpressionInputFilter.kt",
