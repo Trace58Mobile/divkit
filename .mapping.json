@@ -13355,6 +13355,7 @@
   "client/ios/DivKit/Extensions/DivAppearanceTransitionExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivAppearanceTransitionExtensions.swift",
   "client/ios/DivKit/Extensions/DivAspectExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivAspectExtensions.swift",
   "client/ios/DivKit/Extensions/DivBackgroundExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivBackgroundExtensions.swift",
+  "client/ios/DivKit/Extensions/DivBase/DivBaseBlockBuilder.swift":"divkit/public/client/ios/DivKit/Extensions/DivBase/DivBaseBlockBuilder.swift",
   "client/ios/DivKit/Extensions/DivBase/DivBaseExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivBase/DivBaseExtensions.swift",
   "client/ios/DivKit/Extensions/DivBlendModeExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivBlendModeExtensions.swift",
   "client/ios/DivKit/Extensions/DivChangeTransitionExtensions.swift":"divkit/public/client/ios/DivKit/Extensions/DivChangeTransitionExtensions.swift",
