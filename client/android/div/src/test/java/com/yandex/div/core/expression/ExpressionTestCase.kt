@@ -1,4 +1,4 @@
-package com.yandex.div.test.expression
+package com.yandex.div.core.expression
 
 import org.json.JSONArray
 import org.json.JSONObject
