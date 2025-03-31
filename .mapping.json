@@ -1028,6 +1028,7 @@
   "client/android/div/src/main/java/com/yandex/div/core/DivRequestExecutor.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/DivRequestExecutor.kt",
   "client/android/div/src/main/java/com/yandex/div/core/DivTooltipRestrictor.java":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/DivTooltipRestrictor.java",
   "client/android/div/src/main/java/com/yandex/div/core/DivViewConfig.java":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/DivViewConfig.java",
+  "client/android/div/src/main/java/com/yandex/div/core/DivViewDataPreloader.kt":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/DivViewDataPreloader.kt",
   "client/android/div/src/main/java/com/yandex/div/core/DivViewFacade.java":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/DivViewFacade.java",
   "client/android/div/src/main/java/com/yandex/div/core/DivVisibilityChangeListener.java":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/DivVisibilityChangeListener.java",
   "client/android/div/src/main/java/com/yandex/div/core/ScrollDirection.java":"divkit/public/client/android/div/src/main/java/com/yandex/div/core/ScrollDirection.java",
